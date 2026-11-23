@@ -370,7 +370,10 @@
    "visiteur": "John Abbott",
    "receveur": "Vanier",
    "lieu": "Collège Vanier",
-   "pointage": null,
+   "pointage": [
+    64,
+    79
+   ],
    "prolongation": false,
    "fichier": "2026-M25.xml"
   },
@@ -382,7 +385,10 @@
    "visiteur": "Outaouais",
    "receveur": "Jean-de-Brébeuf",
    "lieu": "Collège Jean-de-Brébeuf",
-   "pointage": null,
+   "pointage": [
+    45,
+    95
+   ],
    "prolongation": false,
    "fichier": "2026-M26.xml"
   },
@@ -394,7 +400,10 @@
    "visiteur": "Sainte-Foy",
    "receveur": "Thetford",
    "lieu": "Cégep de Thetford",
-   "pointage": null,
+   "pointage": [
+    78,
+    71
+   ],
    "prolongation": false,
    "fichier": "2026-M27.xml"
   },
@@ -406,7 +415,10 @@
    "visiteur": "Sherbrooke",
    "receveur": "Édouard-Montpetit",
    "lieu": "Cégep Édouard-Montpetit",
-   "pointage": null,
+   "pointage": [
+    72,
+    68
+   ],
    "prolongation": false,
    "fichier": "2026-M28.xml"
   },
@@ -418,7 +430,10 @@
    "visiteur": "Ahuntsic",
    "receveur": "Montmorency",
    "lieu": "Collège Montmorency",
-   "pointage": null,
+   "pointage": [
+    66,
+    86
+   ],
    "prolongation": false,
    "fichier": "2026-M29.xml"
   },
@@ -430,7 +445,10 @@
    "visiteur": "Ch.-St-Lambert",
    "receveur": "Dawson",
    "lieu": "Collège Dawson",
-   "pointage": null,
+   "pointage": [
+    61,
+    69
+   ],
    "prolongation": false,
    "fichier": "2026-M30.xml"
   },
@@ -442,7 +460,10 @@
    "visiteur": "Dawson",
    "receveur": "Sherbrooke",
    "lieu": "Cégep de Sherbrooke",
-   "pointage": null,
+   "pointage": [
+    79,
+    89
+   ],
    "prolongation": false,
    "fichier": "2026-M31.xml"
   },
@@ -454,7 +475,10 @@
    "visiteur": "Édouard-Montpetit",
    "receveur": "Sainte-Foy",
    "lieu": "Cégep de Sainte-Foy",
-   "pointage": null,
+   "pointage": [
+    78,
+    76
+   ],
    "prolongation": false,
    "fichier": "2026-M32.xml"
   },
@@ -466,7 +490,10 @@
    "visiteur": "Thetford",
    "receveur": "John Abbott",
    "lieu": "Collège John Abbott",
-   "pointage": null,
+   "pointage": [
+    78,
+    68
+   ],
    "prolongation": false,
    "fichier": "2026-M33.xml"
   },

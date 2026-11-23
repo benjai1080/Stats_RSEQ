@@ -1,0 +1,790 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bbgame source="PrestoSports" version="7.25.0" generated="11/20/2026"> 
+  <venue gameid="" visid="CS" visname="Cégep de Sherbrooke" homeid="LYNX" homename="Cégep Édouard-Montpetit" date="11/20/2026" location="CEM" time="7:00 PM" start="7:00 PM" end="" duration="" delay="" attend="65" schednote="" leaguegame="Y" neutralgame="N" postseason="N"> 
+    <officials text="Yannick Payette, Éric Sigouin, Lee Halverson"/>  
+    <notes/>  
+    <rules prds="4" minutes="10" minutesot="5" fouls="5" qh="Q" overtimeType="OT"/> 
+  </venue>  
+  <status complete="Y" running="F" period="4"/>  
+  <team vh="V" id="CS" name="Cégep de Sherbrooke" code="CCAA131" record="2-2"> 
+    <linescore line="26,17,11,18" score="72"> 
+      <lineprd prd="1" score="26"/>  
+      <lineprd prd="2" score="17"/>  
+      <lineprd prd="3" score="11"/>  
+      <lineprd prd="4" score="18"/> 
+    </linescore>  
+    <totals> 
+      <stats fgm="28" fga="69" fgm3="5" fga3="28" ftm="11" fta="18" tp="72" blk="6" stl="10" ast="15" min="200" oreb="11" dreb="33" treb="44" pf="10" tf="0" to="15" dq="0" deadball="4,2" fgpct="40.6" fg3pct="17.9" ftpct="61.1"/>  
+      <special vh="V" pts_to="11" pts_ch2="4" pts_paint="40" pts_fastb="10" pts_bench="8" ties="0" leads="0" poss_count="0" poss_time="0" score_count="0" score_time="0" large_lead="15" large_lead_t="2nd-09:51"/> 
+    </totals>  
+    <player uni="02" code="02" name="Samson Kuesson Sossou" checkname="SOSSOU,SAMSON KUESSON" gp="1" gs="1" pos="*" playerId="un4o7phlvyhbmsy9"> 
+      <stats oreb="0" dreb="2" treb="2" pf="1" tf="0" to="2" tp="12" fgm="4" fga="11" fgm3="0" fga3="3" ftm="4" fta="5" blk="0" stl="1" ast="2" min="27"/>  
+      <statsbyprd prd="1" fgm="2" fga="4" fgm3="0" fga3="2" ftm="4" fta="4" tp="8" blk="0" stl="1" ast="1" min="8" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="4" fgm3="0" fga3="1" ftm="0" fta="1" tp="2" blk="0" stl="0" ast="1" min="9" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="04" code="04" name="Ngandu François Lushiku" checkname="LUSHIKU,NGANDU FRANÇOIS" gp="1" playerId="k14f30tukq84zvez"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="0"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="07" code="07" name="Alexis Tremblay" checkname="TREMBLAY,ALEXIS" gp="1" gs="1" pos="*" oncourt="Y" playerId="8184lfyq6bqcttwi"> 
+      <stats oreb="2" dreb="8" treb="10" pf="1" tf="0" to="3" tp="9" fgm="4" fga="13" fgm3="1" fga3="8" ftm="0" fta="0" blk="0" stl="1" ast="4" min="30"/>  
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="1" ast="2" min="8" oreb="0" dreb="3" treb="3" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="4" fgm3="0" fga3="3" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="8" oreb="1" dreb="1" treb="2" pf="1" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="4" fgm3="1" fga3="3" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="1" min="7" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="3" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="7" oreb="1" dreb="2" treb="3" pf="0" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="08" code="08" name="Albert Caza" checkname="CAZA,ALBERT" gp="1" gs="1" pos="*" oncourt="Y" playerId="p83gxj2bwmdj356y"> 
+      <stats oreb="0" dreb="4" treb="4" pf="0" tf="0" to="0" tp="19" fgm="7" fga="13" fgm3="0" fga3="1" ftm="5" fta="6" blk="1" stl="2" ast="7" min="33"/>  
+      <statsbyprd prd="1" fgm="2" fga="3" fgm3="0" fga3="0" ftm="1" fta="2" tp="5" blk="0" stl="0" ast="2" min="8" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="2" fga="5" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="3" min="9" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="2" fgm3="0" fga3="0" ftm="1" fta="1" tp="3" blk="1" stl="1" ast="0" min="8" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="2" fga="3" fgm3="0" fga3="1" ftm="3" fta="3" tp="7" blk="0" stl="1" ast="2" min="8" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="09" code="09" name="Laël Longchamp" checkname="LONGCHAMP,LAËL" gp="1" oncourt="Y" playerId="69xtlmpmg3ubzh7j"> 
+      <stats oreb="2" dreb="0" treb="2" pf="0" tf="0" to="2" tp="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="1" fta="3" blk="1" stl="0" ast="0" min="13"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="1" fta="2" tp="1" blk="0" stl="0" ast="0" min="4" oreb="2" dreb="0" treb="2" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="1" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="1" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="10" code="10" name="Drissa Toure" checkname="TOURE,DRISSA" gp="1" gs="1" pos="*" oncourt="Y" playerId="fp1i03skm9zo04ut"> 
+      <stats oreb="0" dreb="2" treb="2" pf="1" tf="0" to="2" tp="18" fgm="7" fga="13" fgm3="3" fga3="9" ftm="1" fta="2" blk="2" stl="2" ast="2" min="32"/>  
+      <statsbyprd prd="1" fgm="1" fga="3" fgm3="1" fga3="3" ftm="0" fta="0" tp="3" blk="1" stl="0" ast="0" min="8" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="2" fga="4" fgm3="1" fga3="3" ftm="0" fta="0" tp="5" blk="0" stl="1" ast="0" min="7" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="2" fgm3="0" fga3="1" ftm="1" fta="2" tp="3" blk="0" stl="0" ast="1" min="9" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="3" fga="4" fgm3="1" fga3="2" ftm="0" fta="0" tp="7" blk="1" stl="1" ast="1" min="8" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="12" code="12" name="Elliot Lemay" checkname="LEMAY,ELLIOT" gp="1" playerId="rf1tmnujsure79xq"> 
+      <stats oreb="1" dreb="1" treb="2" pf="2" tf="0" to="1" tp="7" fgm="3" fga="9" fgm3="1" fga3="4" ftm="0" fta="2" blk="1" stl="2" ast="0" min="23"/>  
+      <statsbyprd prd="1" fgm="1" fga="1" fgm3="1" fga3="1" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="4" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="1" stl="0" ast="0" min="6" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="0" min="6" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="4" fgm3="0" fga3="1" ftm="0" fta="2" tp="2" blk="0" stl="1" ast="0" min="7" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="13" code="13" name="Fenvi-Chama Lemba" checkname="LEMBA,FENVI-CHAMA" gp="1" gs="1" pos="*" oncourt="Y" playerId="tpxrq12eaf57n6fi"> 
+      <stats oreb="3" dreb="8" treb="11" pf="4" tf="0" to="2" tp="6" fgm="3" fga="5" fgm3="0" fga3="0" ftm="0" fta="0" blk="1" stl="2" ast="0" min="24"/>  
+      <statsbyprd prd="1" fgm="2" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="1" ast="0" min="6" oreb="0" dreb="3" treb="3" pf="1" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="2" oreb="2" dreb="0" treb="2" pf="2" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="1" stl="0" ast="0" min="7" oreb="0" dreb="3" treb="3" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="0" min="9" oreb="1" dreb="2" treb="3" pf="1" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="14" code="14" name="Olivier Boulet" checkname="BOULET,OLIVIER" gp="1" playerId="b4g4zzqi5jklrq8d"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="1"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="15" code="15" name="Jordan Mbuyi Mbayi" checkname="MBAYI,JORDAN MBUYI" gp="1" playerId="214bzq97w1qhhf72"> 
+      <stats oreb="0" dreb="2" treb="2" pf="1" tf="0" to="1" tp="0" fgm="0" fga="5" fgm3="0" fga3="3" ftm="0" fta="0" blk="0" stl="0" ast="0" min="17"/>  
+      <statsbyprd prd="1" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="2" fgm3="0" fga3="2" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="TM" code="TM" name="Team" checkname="TEAM" gp="1" playerId=""> 
+      <stats oreb="3" dreb="6" treb="9" pf="0" tf="0" to="2" tp="0"/>  
+      <statsbyprd prd="1" oreb="1" dreb="3" treb="4" pf="0" tf="0" to="1" tp="0" dq="0"/>  
+      <statsbyprd prd="2" oreb="2" dreb="2" treb="4" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="3" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" tp="0" dq="0"/>  
+      <statsbyprd prd="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/> 
+    </player> 
+  </team>  
+  <team vh="H" id="LYNX" name="Cégep Édouard-Montpetit" code="CCAA132" record="3-1"> 
+    <linescore line="13,23,16,16" score="68"> 
+      <lineprd prd="1" score="13"/>  
+      <lineprd prd="2" score="23"/>  
+      <lineprd prd="3" score="16"/>  
+      <lineprd prd="4" score="16"/> 
+    </linescore>  
+    <totals> 
+      <stats fgm="28" fga="72" fgm3="8" fga3="31" ftm="4" fta="10" tp="68" blk="5" stl="6" ast="15" min="201" oreb="12" dreb="33" treb="45" pf="19" tf="1" to="17" dq="1" deadball="5,0" fgpct="38.9" fg3pct="25.8" ftpct="40.0"/>  
+      <special vh="H" pts_to="11" pts_ch2="8" pts_paint="32" pts_fastb="3" pts_bench="29" ties="0" leads="0" poss_count="0" poss_time="0" score_count="0" score_time="0" large_lead="0" large_lead_t="-"/> 
+    </totals>  
+    <player uni="01" code="01" name="Ernesto Antonio St Clair" checkname="CLAIR,ERNESTO ANTONIO ST" gp="1" playerId="84x9fpnnsrm8tr5b"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="0"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="03" code="03" name="Maël Jean-Louis Lajoie" checkname="LAJOIE,MAËL JEAN-LOUIS" gp="1" gs="1" pos="*" playerId="ck10cgclirgdgzz3"> 
+      <stats oreb="1" dreb="2" treb="3" pf="1" tf="0" to="3" tp="5" fgm="2" fga="6" fgm3="1" fga3="5" ftm="0" fta="0" blk="1" stl="0" ast="1" min="19"/>  
+      <statsbyprd prd="1" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="1" stl="0" ast="1" min="8" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="2" fga="4" fgm3="1" fga3="3" ftm="0" fta="0" tp="5" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="2" dq="0"/> 
+    </player>  
+    <player uni="04" code="04" name="Jules Calixte" checkname="CALIXTE,JULES" gp="1" oncourt="Y" playerId="ooetnr5ou8wbls2h"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="6" fgm="2" fga="5" fgm3="2" fga3="5" ftm="0" fta="0" blk="0" stl="0" ast="0" min="12"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="2" fga="4" fgm3="2" fga3="4" ftm="0" fta="0" tp="6" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="6" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="05" code="05" name="Charles Hétu" checkname="HÉTU,CHARLES" gp="1" playerId="srrnfxpfybi0cyu1"> 
+      <stats oreb="1" dreb="0" treb="1" pf="2" tf="0" to="2" tp="3" fgm="1" fga="7" fgm3="1" fga3="5" ftm="0" fta="0" blk="0" stl="1" ast="3" min="24"/>  
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="1" fga3="2" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="6" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="3" fgm3="0" fga3="2" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="0" min="7" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="3" min="6" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="2" dq="0"/> 
+    </player>  
+    <player uni="06" code="06" name="Maliko Tchamsi" checkname="TCHAMSI,MALIKO" gp="1" gs="1" pos="*" oncourt="Y" playerId="6rhww15wv9ilx64t"> 
+      <stats oreb="0" dreb="12" treb="12" pf="1" tf="0" to="2" tp="7" fgm="3" fga="12" fgm3="0" fga3="4" ftm="1" fta="2" blk="2" stl="3" ast="5" min="36"/>  
+      <statsbyprd prd="1" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="10" oreb="0" dreb="3" treb="3" pf="0" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="2" fgm3="0" fga3="1" ftm="1" fta="2" tp="1" blk="1" stl="1" ast="4" min="10" oreb="0" dreb="4" treb="4" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="2" fga="5" fgm3="0" fga3="1" ftm="0" fta="0" tp="4" blk="1" stl="1" ast="0" min="7" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="3" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="1" ast="1" min="9" oreb="0" dreb="4" treb="4" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="07" code="07" name="Jayden Garnier" checkname="GARNIER,JAYDEN" gp="1" playerId="mf0lija76p8lrg3g"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="1"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="08" code="08" name="Erick Timmer" checkname="TIMMER,ERICK" gp="1" playerId="oxju8omzmq77cvux"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="0"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="09" code="09" name="Jushua Lucas" checkname="LUCAS,JUSHUA" gp="1" gs="1" pos="*" oncourt="Y" playerId="xwxzctdnhvsywm4p"> 
+      <stats oreb="1" dreb="2" treb="3" pf="2" tf="0" to="1" tp="6" fgm="3" fga="7" fgm3="0" fga3="1" ftm="0" fta="3" blk="0" stl="1" ast="1" min="25"/>  
+      <statsbyprd prd="1" fgm="1" fga="3" fgm3="0" fga3="0" ftm="0" fta="2" tp="2" blk="0" stl="1" ast="0" min="7" oreb="0" dreb="0" treb="0" pf="2" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="1" tp="2" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="7" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="10" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="10" code="10" name="Adrien Denis Cooren" checkname="COOREN,ADRIEN DENIS" gp="1" playerId="bqu57cr07qxfzkk2"> 
+      <stats oreb="0" dreb="1" treb="1" pf="3" tf="1" to="1" tp="7" fgm="3" fga="6" fgm3="1" fga3="4" ftm="0" fta="1" blk="0" stl="0" ast="3" min="13"/>  
+      <statsbyprd prd="1" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="4" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="1" tf="1" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="2" fga="5" fgm3="1" fga3="4" ftm="0" fta="1" tp="5" blk="0" stl="0" ast="2" min="7" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="12" code="12" name="Isaie Bedard" checkname="BEDARD,ISAIE" gp="1" playerId="smha6eg06ei8bf7s"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="0"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="13" code="13" name="Jean-Thomas Grondin" checkname="GRONDIN,JEAN-THOMAS" gp="1" gs="1" pos="*" oncourt="Y" playerId="ziyuupjc1p4frnnu"> 
+      <stats oreb="2" dreb="5" treb="7" pf="0" tf="0" to="2" tp="15" fgm="5" fga="10" fgm3="2" fga3="3" ftm="3" fta="4" blk="1" stl="0" ast="1" min="25"/>  
+      <statsbyprd prd="1" fgm="2" fga="5" fgm3="0" fga3="1" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="0" min="6" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="1" fta="2" tp="1" blk="0" stl="0" ast="0" min="5" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="2" fgm3="1" fga3="1" ftm="2" fta="2" tp="5" blk="1" stl="0" ast="1" min="4" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="2" fga="3" fgm3="1" fga3="1" ftm="0" fta="0" tp="5" blk="0" stl="0" ast="0" min="10" oreb="0" dreb="3" treb="3" pf="0" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="14" code="14" name="Jed Akeding Masesa" checkname="MASESA,JED AKEDING" gp="1" oncourt="Y" playerId="cbvvaey63bszhvg6"> 
+      <stats oreb="0" dreb="4" treb="4" pf="1" tf="0" to="1" tp="2" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" blk="0" stl="0" ast="0" min="11"/>  
+      <statsbyprd prd="1" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="4" treb="4" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="15" code="15" name="Jayden Sebakinga" checkname="SEBAKINGA,JAYDEN" gp="1" gs="1" pos="*" playerId="yxhm5a5049nfylp0"> 
+      <stats oreb="2" dreb="3" treb="5" pf="4" tf="0" to="3" tp="6" fgm="3" fga="7" fgm3="0" fga3="0" ftm="0" fta="0" blk="1" stl="1" ast="1" min="12"/>  
+      <statsbyprd prd="1" fgm="0" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="1" dreb="1" treb="2" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="2" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="1" min="4" oreb="0" dreb="1" treb="1" pf="2" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="1" stl="1" ast="0" min="3" oreb="1" dreb="1" treb="2" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="21" code="21" name="Moussa Fall" checkname="FALL,MOUSSA" gp="1" playerId="plfh2exwaoa5m773"> 
+      <stats oreb="1" dreb="4" treb="5" pf="5" tf="0" to="1" tp="11" fgm="5" fga="10" fgm3="1" fga3="3" ftm="0" fta="0" blk="0" stl="0" ast="0" min="23" dq="1"/>  
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="6" oreb="0" dreb="1" treb="1" pf="2" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="2" fga="4" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="0" min="8" oreb="1" dreb="1" treb="2" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="2" fga="4" fgm3="1" fga3="2" ftm="0" fta="0" tp="5" blk="0" stl="0" ast="0" min="8" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="TM" code="TM" name="Team" checkname="TEAM" gp="1" playerId=""> 
+      <stats oreb="4" dreb="0" treb="4" pf="0" tf="0" to="1" tp="0"/>  
+      <statsbyprd prd="1" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="2" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" tp="0" dq="0"/>  
+      <statsbyprd prd="4" oreb="2" dreb="0" treb="2" pf="0" tf="0" to="0" tp="0" dq="0"/> 
+    </player> 
+  </team>  
+  <plays format="tokens"> 
+    <period number="1" time="10:00"> 
+      <special vh="V" pts_to="3" pts_ch2="0" pts_paint="12" pts_fastb="2" pts_bench="4" ties="0" leads="0" poss_count="0" poss_time="0" score_count="15" score_time="4579" large_lead="13" large_lead_t="1st-00:02"/>  
+      <special vh="H" pts_to="2" pts_ch2="0" pts_paint="10" pts_fastb="0" pts_bench="7" ties="0" leads="0" poss_count="0" poss_time="0" score_count="6" score_time="1424" large_lead="0" large_lead_t="-"/>  
+      <summary vh="V" fgm="9" fga="17" fgm3="2" fga3="7" ftm="6" fta="8" blk="1" stl="3" ast="5" oreb="3" dreb="7" treb="10" pf="1" tf="0" to="3"/>  
+      <summary vh="H" fgm="6" fga="19" fgm3="1" fga3="7" ftm="0" fta="2" blk="1" stl="1" ast="2" oreb="2" dreb="6" treb="8" pf="7" tf="0" to="4"/>  
+      <play vh="V" time="09:49" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="GOOD" type="JUMPER" paint="Y" vscore="2" hscore="0"/>  
+      <play vh="V" time="09:49" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="ASSIST"/>  
+      <play vh="H" time="09:22" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="09:22" uni="10" team="CS" checkname="TOURE,DRISSA" action="BLOCK"/>  
+      <play vh="V" time="09:22" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="09:17" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="TURNOVER"/>  
+      <play vh="H" time="08:54" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="08:54" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="08:48" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="4" hscore="0"/>  
+      <play vh="V" time="08:48" uni="08" team="CS" checkname="CAZA,ALBERT" action="ASSIST"/>  
+      <play vh="H" time="08:33" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="FOUL"/>  
+      <play vh="H" time="08:33" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="TURNOVER"/>  
+      <play vh="V" time="08:13" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="MISS" type="3PTR"/>  
+      <play vh="H" time="08:13" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="08:01" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="08:01" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="07:58" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="07:58" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="07:51" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="FOUL"/>  
+      <play vh="V" time="07:51" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="GOOD" type="FT" vscore="5" hscore="0"/>  
+      <play vh="V" time="07:51" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="GOOD" type="FT" vscore="6" hscore="0"/>  
+      <play vh="H" time="07:51" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="SUB" type="IN"/>  
+      <play vh="H" time="07:51" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="SUB" type="OUT"/>  
+      <play vh="H" time="07:42" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="GOOD" type="LAYUP" paint="Y" vscore="6" hscore="2"/>  
+      <play vh="V" time="07:15" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="GOOD" type="JUMPER" vscore="8" hscore="2"/>  
+      <play vh="H" time="07:04" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="TURNOVER"/>  
+      <play vh="V" time="07:02" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="STEAL"/>  
+      <play vh="H" time="06:59" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="FOUL"/>  
+      <play vh="V" time="06:56" uni="10" team="CS" checkname="TOURE,DRISSA" action="GOOD" type="3PTR" vscore="11" hscore="2"/>  
+      <play vh="V" time="06:56" uni="08" team="CS" checkname="CAZA,ALBERT" action="ASSIST"/>  
+      <play vh="V" time="06:43" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="FOUL"/>  
+      <play vh="H" time="06:43" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="MISS" type="FT"/>  
+      <play vh="H" time="06:43" uni="TM" team="LYNX" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="06:43" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="MISS" type="FT"/>  
+      <play vh="V" time="06:43" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="06:37" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="GOOD" type="DUNK" paint="Y" vscore="13" hscore="2"/>  
+      <play vh="V" time="06:37" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="ASSIST"/>  
+      <play vh="H" time="06:24" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="GOOD" type="LAYUP" paint="Y" vscore="13" hscore="4"/>  
+      <play vh="V" time="06:05" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="TURNOVER"/>  
+      <play vh="H" time="06:03" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="STEAL"/>  
+      <play vh="H" time="06:00" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="06:00" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="05:58" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="05:58" uni="TM" team="CS" checkname="TEAM" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:58" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="SUB" type="IN"/>  
+      <play vh="V" time="05:58" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="SUB" type="IN"/>  
+      <play vh="V" time="05:58" uni="15" team="CS" checkname="MBAYI,JORDAN MBUYI" action="SUB" type="IN"/>  
+      <play vh="V" time="05:58" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:58" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:58" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:58" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="SUB" type="IN"/>  
+      <play vh="H" time="05:58" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="SUB" type="IN"/>  
+      <play vh="H" time="05:58" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:58" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:54" uni="08" team="CS" checkname="CAZA,ALBERT" action="GOOD" type="LAYUP" paint="Y" vscore="15" hscore="4"/>  
+      <play vh="H" time="05:38" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="MISS" type="3PTR"/>  
+      <play vh="V" time="05:38" uni="TM" team="CS" checkname="TEAM" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:21" uni="10" team="CS" checkname="TOURE,DRISSA" action="MISS" type="3PTR"/>  
+      <play vh="V" time="05:21" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="05:11" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="FOUL"/>  
+      <play vh="H" time="05:11" uni="TM" team="LYNX" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="04:55" uni="08" team="CS" checkname="CAZA,ALBERT" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="04:55" uni="TM" team="CS" checkname="TEAM" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="04:54" uni="TM" team="CS" checkname="TEAM" action="TURNOVER"/>  
+      <play vh="V" time="04:54" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="SUB" type="IN"/>  
+      <play vh="V" time="04:54" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:42" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="04:42" uni="TM" team="LYNX" checkname="TEAM" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="04:38" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="04:38" uni="10" team="CS" checkname="TOURE,DRISSA" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="04:27" uni="10" team="CS" checkname="TOURE,DRISSA" action="TURNOVER"/>  
+      <play vh="H" time="04:17" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="GOOD" type="LAYUP" paint="Y" vscore="15" hscore="6"/>  
+      <play vh="H" time="04:00" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="FOUL"/>  
+      <play vh="V" time="04:00" uni="08" team="CS" checkname="CAZA,ALBERT" action="GOOD" type="FT" vscore="16" hscore="6"/>  
+      <play vh="V" time="04:00" uni="08" team="CS" checkname="CAZA,ALBERT" action="MISS" type="FT"/>  
+      <play vh="V" time="04:00" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="04:00" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="SUB" type="IN"/>  
+      <play vh="V" time="04:00" uni="10" team="CS" checkname="TOURE,DRISSA" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:00" uni="14" team="LYNX" checkname="MASESA,JED AKEDING" action="SUB" type="IN"/>  
+      <play vh="H" time="04:00" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:55" uni="15" team="CS" checkname="MBAYI,JORDAN MBUYI" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="03:55" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="03:49" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="MISS" type="3PTR"/>  
+      <play vh="H" time="03:49" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="03:37" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="TURNOVER"/>  
+      <play vh="V" time="03:36" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="STEAL"/>  
+      <play vh="V" time="03:27" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="MISS" type="3PTR"/>  
+      <play vh="H" time="03:27" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="03:16" uni="14" team="LYNX" checkname="MASESA,JED AKEDING" action="MISS" type="3PTR"/>  
+      <play vh="V" time="03:16" uni="TM" team="CS" checkname="TEAM" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="03:12" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="SUB" type="IN"/>  
+      <play vh="V" time="03:12" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:03" uni="08" team="CS" checkname="CAZA,ALBERT" action="GOOD" type="JUMPER" paint="Y" vscore="18" hscore="6"/>  
+      <play vh="H" time="02:46" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="GOOD" type="3PTR" vscore="18" hscore="9"/>  
+      <play vh="H" time="02:46" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="ASSIST"/>  
+      <play vh="H" time="02:28" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="FOUL"/>  
+      <play vh="V" time="02:28" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="GOOD" type="FT" vscore="19" hscore="9"/>  
+      <play vh="V" time="02:28" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="MISS" type="FT"/>  
+      <play vh="H" time="02:28" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="02:28" uni="10" team="CS" checkname="TOURE,DRISSA" action="SUB" type="IN"/>  
+      <play vh="V" time="02:28" uni="14" team="CS" checkname="BOULET,OLIVIER" action="SUB" type="IN"/>  
+      <play vh="V" time="02:28" uni="15" team="CS" checkname="MBAYI,JORDAN MBUYI" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:28" uni="08" team="CS" checkname="CAZA,ALBERT" action="SUB" type="OUT"/>  
+      <play vh="H" time="02:28" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="SUB" type="IN"/>  
+      <play vh="H" time="02:28" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="SUB" type="OUT"/>  
+      <play vh="H" time="02:12" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="GOOD" type="LAYUP" paint="Y" vscore="19" hscore="11"/>  
+      <play vh="H" time="02:02" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="FOUL"/>  
+      <play vh="V" time="02:02" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="GOOD" type="FT" vscore="20" hscore="11"/>  
+      <play vh="V" time="02:02" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="GOOD" type="FT" vscore="21" hscore="11"/>  
+      <play vh="V" time="02:02" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="SUB" type="IN"/>  
+      <play vh="V" time="02:02" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="SUB" type="IN"/>  
+      <play vh="V" time="02:02" uni="14" team="CS" checkname="BOULET,OLIVIER" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:02" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="SUB" type="OUT"/>  
+      <play vh="H" time="02:02" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="SUB" type="IN"/>  
+      <play vh="H" time="02:02" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="SUB" type="IN"/>  
+      <play vh="H" time="02:02" uni="14" team="LYNX" checkname="MASESA,JED AKEDING" action="SUB" type="OUT"/>  
+      <play vh="H" time="02:02" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:55" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="01:55" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:41" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="GOOD" type="LAYUP" paint="Y" vscore="23" hscore="11"/>  
+      <play vh="H" time="01:27" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="MISS" type="3PTR"/>  
+      <play vh="V" time="01:27" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:07" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="01:07" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="BLOCK"/>  
+      <play vh="H" time="01:07" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:56" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="TURNOVER"/>  
+      <play vh="V" time="00:55" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="STEAL"/>  
+      <play vh="V" time="00:53" uni="10" team="CS" checkname="TOURE,DRISSA" action="MISS" type="3PTR"/>  
+      <play vh="H" time="00:53" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:23" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="GOOD" type="JUMPER" paint="Y" vscore="23" hscore="13"/>  
+      <play vh="H" time="00:23" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="ASSIST"/>  
+      <play vh="V" time="00:02" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="GOOD" type="3PTR" vscore="26" hscore="13"/>  
+      <play vh="V" time="00:02" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="ASSIST"/>  
+      <play vh="H" time="00:00" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="MISS" type="3PTR"/>  
+      <play vh="H" time="00:00" uni="TM" team="LYNX" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <clock time="00:00"/> 
+    </period>  
+    <period number="2" time="10:00"> 
+      <special vh="V" pts_to="0" pts_ch2="2" pts_paint="12" pts_fastb="2" pts_bench="2" ties="0" leads="0" poss_count="0" poss_time="0" score_count="8" score_time="2055" large_lead="15" large_lead_t="2nd-09:51"/>  
+      <special vh="H" pts_to="7" pts_ch2="8" pts_paint="6" pts_fastb="3" pts_bench="10" ties="0" leads="0" poss_count="0" poss_time="0" score_count="11" score_time="3513" large_lead="0" large_lead_t="-"/>  
+      <summary vh="V" fgm="8" fga="21" fgm3="1" fga3="8" ftm="0" fta="1" blk="2" stl="1" ast="4" oreb="3" dreb="7" treb="10" pf="4" tf="0" to="5"/>  
+      <summary vh="H" fgm="9" fga="21" fgm3="3" fga3="11" ftm="2" fta="5" blk="1" stl="2" ast="5" oreb="3" dreb="8" treb="11" pf="5" tf="0" to="2"/>  
+      <play vh="V" time="10:00" uni="15" team="CS" checkname="MBAYI,JORDAN MBUYI" action="SUB" type="IN"/>  
+      <play vh="V" time="10:00" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="SUB" type="IN"/>  
+      <play vh="V" time="10:00" uni="10" team="CS" checkname="TOURE,DRISSA" action="SUB" type="OUT"/>  
+      <play vh="V" time="10:00" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="SUB" type="OUT"/>  
+      <play vh="H" time="10:00" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="SUB" type="IN"/>  
+      <play vh="H" time="10:00" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="SUB" type="IN"/>  
+      <play vh="H" time="10:00" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="SUB" type="OUT"/>  
+      <play vh="H" time="10:00" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="SUB" type="OUT"/>  
+      <play vh="V" time="09:51" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="GOOD" type="LAYUP" paint="Y" vscore="28" hscore="13"/>  
+      <play vh="V" time="09:51" uni="08" team="CS" checkname="CAZA,ALBERT" action="ASSIST"/>  
+      <play vh="H" time="09:33" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="MISS" type="3PTR"/>  
+      <play vh="V" time="09:33" uni="15" team="CS" checkname="MBAYI,JORDAN MBUYI" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="09:21" uni="08" team="CS" checkname="CAZA,ALBERT" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="09:21" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="09:19" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="MISS" type="3PTR"/>  
+      <play vh="H" time="09:19" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="09:06" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="MISS" type="3PTR"/>  
+      <play vh="H" time="09:06" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="09:01" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="FOUL"/>  
+      <play vh="H" time="09:01" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="GOOD" type="FT" vscore="28" hscore="14"/>  
+      <play vh="H" time="09:01" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="MISS" type="FT"/>  
+      <play vh="V" time="09:01" uni="15" team="CS" checkname="MBAYI,JORDAN MBUYI" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="08:38" uni="08" team="CS" checkname="CAZA,ALBERT" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="08:38" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="08:35" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="08:35" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="08:29" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="08:29" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="BLOCK"/>  
+      <play vh="H" time="08:29" uni="TM" team="LYNX" checkname="TEAM" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="08:27" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="SUB" type="IN"/>  
+      <play vh="V" time="08:27" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="SUB" type="IN"/>  
+      <play vh="V" time="08:27" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="SUB" type="OUT"/>  
+      <play vh="V" time="08:27" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="SUB" type="OUT"/>  
+      <play vh="H" time="08:27" uni="04" team="LYNX" checkname="CALIXTE,JULES" action="SUB" type="IN"/>  
+      <play vh="H" time="08:27" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="SUB" type="IN"/>  
+      <play vh="H" time="08:27" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="08:27" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="SUB" type="OUT"/>  
+      <play vh="H" time="08:22" uni="04" team="LYNX" checkname="CALIXTE,JULES" action="GOOD" type="3PTR" vscore="28" hscore="17"/>  
+      <play vh="H" time="08:22" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="ASSIST"/>  
+      <play vh="V" time="07:52" uni="08" team="CS" checkname="CAZA,ALBERT" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="07:52" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="07:44" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="FOUL"/>  
+      <play vh="H" time="07:44" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="MISS" type="FT"/>  
+      <play vh="H" time="07:44" uni="TM" team="LYNX" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="07:44" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="GOOD" type="FT" vscore="28" hscore="18"/>  
+      <play vh="V" time="07:44" uni="15" team="CS" checkname="MBAYI,JORDAN MBUYI" action="TURNOVER"/>  
+      <play vh="H" time="07:34" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="07:34" uni="TM" team="CS" checkname="TEAM" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="07:19" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="TURNOVER"/>  
+      <play vh="V" time="07:19" uni="TM" team="CS" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="07:19" uni="10" team="CS" checkname="TOURE,DRISSA" action="SUB" type="IN"/>  
+      <play vh="V" time="07:19" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="SUB" type="IN"/>  
+      <play vh="V" time="07:19" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="SUB" type="OUT"/>  
+      <play vh="V" time="07:19" uni="08" team="CS" checkname="CAZA,ALBERT" action="SUB" type="OUT"/>  
+      <play vh="H" time="07:00" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="GOOD" type="JUMPER" paint="Y" vscore="28" hscore="20"/>  
+      <play vh="V" time="06:50" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="MISS" type="3PTR"/>  
+      <play vh="H" time="06:50" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="06:30" uni="04" team="LYNX" checkname="CALIXTE,JULES" action="MISS" type="3PTR"/>  
+      <play vh="H" time="06:30" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="06:21" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="GOOD" type="JUMPER" vscore="28" hscore="22"/>  
+      <play vh="V" time="06:03" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="TURNOVER"/>  
+      <play vh="H" time="06:02" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="STEAL"/>  
+      <play vh="H" time="05:54" uni="04" team="LYNX" checkname="CALIXTE,JULES" action="GOOD" type="3PTR" vscore="28" hscore="25"/>  
+      <play vh="H" time="05:54" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="ASSIST"/>  
+      <play vh="V" time="05:54" uni="TM" team="CS" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="05:54" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="SUB" type="IN"/>  
+      <play vh="V" time="05:54" uni="08" team="CS" checkname="CAZA,ALBERT" action="SUB" type="IN"/>  
+      <play vh="V" time="05:54" uni="15" team="CS" checkname="MBAYI,JORDAN MBUYI" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:54" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:47" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="GOOD" type="LAYUP" paint="Y" vscore="30" hscore="25"/>  
+      <play vh="V" time="05:47" uni="08" team="CS" checkname="CAZA,ALBERT" action="ASSIST"/>  
+      <play vh="H" time="05:33" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="ASSIST"/>  
+      <play vh="H" time="05:33" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="ASSIST"/>  
+      <play vh="H" time="05:33" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="GOOD" type="JUMPER" vscore="30" hscore="27"/>  
+      <play vh="V" time="05:23" uni="10" team="CS" checkname="TOURE,DRISSA" action="MISS" type="3PTR"/>  
+      <play vh="V" time="05:23" uni="TM" team="CS" checkname="TEAM" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="05:19" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="FOUL"/>  
+      <play vh="V" time="05:09" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="SUB" type="IN"/>  
+      <play vh="V" time="05:09" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:07" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="TURNOVER"/>  
+      <play vh="H" time="04:54" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="04:54" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="04:52" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="GOOD" type="JUMPER" paint="Y" vscore="30" hscore="29"/>  
+      <play vh="V" time="04:43" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="GOOD" type="JUMPER" paint="Y" vscore="32" hscore="29"/>  
+      <play vh="H" time="04:34" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="FOUL"/>  
+      <play vh="H" time="04:34" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="TURNOVER"/>  
+      <play vh="H" time="04:34" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="SUB" type="IN"/>  
+      <play vh="H" time="04:34" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:23" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="MISS" type="3PTR"/>  
+      <play vh="H" time="04:23" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="04:14" uni="04" team="LYNX" checkname="CALIXTE,JULES" action="MISS" type="3PTR"/>  
+      <play vh="V" time="04:14" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="04:05" uni="10" team="CS" checkname="TOURE,DRISSA" action="GOOD" type="3PTR" vscore="35" hscore="29"/>  
+      <play vh="V" time="04:05" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="ASSIST"/>  
+      <play vh="H" time="03:47" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="MISS" type="3PTR"/>  
+      <play vh="V" time="03:47" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="03:39" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="03:39" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="BLOCK"/>  
+      <play vh="V" time="03:39" uni="TM" team="CS" checkname="TEAM" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="03:37" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="SUB" type="IN"/>  
+      <play vh="H" time="03:37" uni="04" team="LYNX" checkname="CALIXTE,JULES" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:35" uni="08" team="CS" checkname="CAZA,ALBERT" action="GOOD" type="JUMPER" paint="Y" vscore="37" hscore="29"/>  
+      <play vh="H" time="03:21" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="03:21" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="BLOCK"/>  
+      <play vh="V" time="03:21" uni="08" team="CS" checkname="CAZA,ALBERT" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="03:10" uni="08" team="CS" checkname="CAZA,ALBERT" action="GOOD" type="JUMPER" paint="Y" vscore="39" hscore="29"/>  
+      <play vh="H" time="03:09" uni="TM" team="LYNX" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="03:09" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="SUB" type="IN"/>  
+      <play vh="V" time="03:09" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:51" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="FOUL"/>  
+      <play vh="H" time="02:49" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="02:49" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="02:39" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="FOUL"/>  
+      <play vh="H" time="02:39" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="SUB" type="IN"/>  
+      <play vh="H" time="02:39" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:28" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="GOOD" type="JUMPER" vscore="41" hscore="29"/>  
+      <play vh="H" time="02:11" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="GOOD" type="JUMPER" vscore="41" hscore="31"/>  
+      <play vh="H" time="01:54" uni="14" team="LYNX" checkname="MASESA,JED AKEDING" action="SUB" type="IN"/>  
+      <play vh="H" time="01:54" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="SUB" type="OUT"/>  
+      <play vh="V" time="01:48" uni="10" team="CS" checkname="TOURE,DRISSA" action="MISS" type="3PTR"/>  
+      <play vh="V" time="01:48" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="01:42" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="TURNOVER"/>  
+      <play vh="H" time="01:41" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="STEAL"/>  
+      <play vh="H" time="01:34" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="TURNOVER"/>  
+      <play vh="V" time="01:32" uni="10" team="CS" checkname="TOURE,DRISSA" action="STEAL"/>  
+      <play vh="V" time="01:26" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="MISS" type="3PTR"/>  
+      <play vh="H" time="01:26" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="01:14" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="GOOD" type="3PTR" fastb="Y" vscore="41" hscore="34"/>  
+      <play vh="H" time="01:07" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="FOUL"/>  
+      <play vh="H" time="01:07" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="FOUL" type="TECH"/>  
+      <play vh="H" time="01:07" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="FOUL"/>  
+      <play vh="V" time="01:07" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="MISS" type="FT"/>  
+      <play vh="V" time="01:07" uni="TM" team="CS" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="01:07" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="SUB" type="IN"/>  
+      <play vh="H" time="01:07" uni="07" team="LYNX" checkname="GARNIER,JAYDEN" action="SUB" type="IN"/>  
+      <play vh="H" time="01:07" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:07" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:54" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="00:54" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:46" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="00:46" uni="TM" team="CS" checkname="TEAM" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="00:36" uni="10" team="CS" checkname="TOURE,DRISSA" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="43" hscore="34"/>  
+      <play vh="V" time="00:36" uni="08" team="CS" checkname="CAZA,ALBERT" action="ASSIST"/>  
+      <play vh="H" time="00:21" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="GOOD" type="LAYUP" paint="Y" vscore="43" hscore="36"/>  
+      <play vh="H" time="00:21" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="ASSIST"/>  
+      <play vh="V" time="00:21" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="FOUL"/>  
+      <play vh="V" time="00:21" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="SUB" type="IN"/>  
+      <play vh="V" time="00:21" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:19" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="MISS" type="FT"/>  
+      <play vh="V" time="00:19" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="00:00" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="MISS" type="3PTR"/>  
+      <play vh="H" time="00:00" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:00" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="MISS" type="3PTR"/>  
+      <play vh="H" time="00:00" uni="TM" team="LYNX" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <clock time="00:00"/> 
+    </period>  
+    <period number="3" time="10:00"> 
+      <special vh="V" pts_to="2" pts_ch2="0" pts_paint="6" pts_fastb="2" pts_bench="0" ties="0" leads="0" poss_count="0" poss_time="0" score_count="6" score_time="2211" large_lead="13" large_lead_t="3rd-05:43"/>  
+      <special vh="H" pts_to="2" pts_ch2="0" pts_paint="6" pts_fastb="0" pts_bench="7" ties="0" leads="0" poss_count="0" poss_time="0" score_count="8" score_time="2027" large_lead="0" large_lead_t="-"/>  
+      <summary vh="V" fgm="4" fga="15" fgm3="1" fga3="7" ftm="2" fta="3" blk="2" stl="2" ast="2" oreb="0" dreb="6" treb="6" pf="3" tf="0" to="3"/>  
+      <summary vh="H" fgm="6" fga="16" fgm3="2" fga3="5" ftm="2" fta="2" blk="3" stl="2" ast="5" oreb="3" dreb="10" treb="13" pf="2" tf="0" to="4"/>  
+      <play vh="H" time="10:00" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="SUB" type="IN"/>  
+      <play vh="H" time="10:00" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="SUB" type="OUT"/>  
+      <play vh="H" time="09:52" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="GOOD" type="JUMPER" paint="Y" vscore="43" hscore="38"/>  
+      <play vh="H" time="09:52" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="ASSIST"/>  
+      <play vh="V" time="09:33" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="09:33" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="BLOCK"/>  
+      <play vh="H" time="09:33" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="09:10" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="09:10" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="09:00" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="GOOD" type="3PTR" vscore="46" hscore="38"/>  
+      <play vh="V" time="09:00" uni="10" team="CS" checkname="TOURE,DRISSA" action="ASSIST"/>  
+      <play vh="H" time="08:41" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="GOOD" type="LAYUP" paint="Y" vscore="46" hscore="40"/>  
+      <play vh="V" time="08:30" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="GOOD" type="LAYUP" paint="Y" vscore="48" hscore="40"/>  
+      <play vh="H" time="08:14" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="08:14" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="BLOCK"/>  
+      <play vh="H" time="08:14" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="08:09" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="08:09" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="08:07" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="SUB" type="IN"/>  
+      <play vh="H" time="08:07" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="SUB" type="OUT"/>  
+      <play vh="V" time="07:51" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="TURNOVER"/>  
+      <play vh="H" time="07:49" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="STEAL"/>  
+      <play vh="H" time="07:49" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="TURNOVER"/>  
+      <play vh="V" time="07:49" uni="15" team="CS" checkname="MBAYI,JORDAN MBUYI" action="SUB" type="IN"/>  
+      <play vh="V" time="07:49" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="SUB" type="OUT"/>  
+      <play vh="V" time="07:39" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="MISS" type="3PTR"/>  
+      <play vh="H" time="07:39" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="07:18" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="07:18" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="07:03" uni="10" team="CS" checkname="TOURE,DRISSA" action="MISS" type="3PTR"/>  
+      <play vh="H" time="07:03" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="06:41" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="06:41" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="06:30" uni="08" team="CS" checkname="CAZA,ALBERT" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="06:30" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="BLOCK"/>  
+      <play vh="H" time="06:30" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="06:18" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="TURNOVER"/>  
+      <play vh="V" time="06:17" uni="08" team="CS" checkname="CAZA,ALBERT" action="STEAL"/>  
+      <play vh="V" time="06:11" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="ASSIST"/>  
+      <play vh="V" time="06:11" uni="10" team="CS" checkname="TOURE,DRISSA" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="50" hscore="40"/>  
+      <play vh="H" time="05:56" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="MISS" type="3PTR"/>  
+      <play vh="H" time="05:56" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="05:45" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="MISS" type="3PTR"/>  
+      <play vh="V" time="05:45" uni="08" team="CS" checkname="CAZA,ALBERT" action="BLOCK"/>  
+      <play vh="V" time="05:45" uni="TM" team="CS" checkname="TEAM" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:45" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="SUB" type="IN"/>  
+      <play vh="V" time="05:45" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="SUB" type="IN"/>  
+      <play vh="V" time="05:45" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:45" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:43" uni="08" team="CS" checkname="CAZA,ALBERT" action="GOOD" type="LAYUP" paint="Y" vscore="52" hscore="40"/>  
+      <play vh="H" time="05:43" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="FOUL"/>  
+      <play vh="V" time="05:43" uni="08" team="CS" checkname="CAZA,ALBERT" action="GOOD" type="FT" vscore="53" hscore="40"/>  
+      <play vh="H" time="05:43" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="SUB" type="IN"/>  
+      <play vh="H" time="05:43" uni="04" team="LYNX" checkname="CALIXTE,JULES" action="SUB" type="IN"/>  
+      <play vh="H" time="05:43" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:43" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:30" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="GOOD" type="JUMPER" paint="Y" vscore="53" hscore="42"/>  
+      <play vh="H" time="05:30" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="ASSIST"/>  
+      <play vh="V" time="05:15" uni="10" team="CS" checkname="TOURE,DRISSA" action="TURNOVER"/>  
+      <play vh="H" time="05:14" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="STEAL"/>  
+      <play vh="H" time="05:07" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="05:07" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="05:03" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="05:03" uni="08" team="CS" checkname="CAZA,ALBERT" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="04:49" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="SUB" type="IN"/>  
+      <play vh="V" time="04:49" uni="08" team="CS" checkname="CAZA,ALBERT" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:49" uni="14" team="LYNX" checkname="MASESA,JED AKEDING" action="SUB" type="IN"/>  
+      <play vh="H" time="04:49" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:28" uni="15" team="CS" checkname="MBAYI,JORDAN MBUYI" action="MISS" type="3PTR"/>  
+      <play vh="V" time="04:28" uni="TM" team="CS" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="04:28" uni="TM" team="CS" checkname="TEAM" action="TURNOVER"/>  
+      <play vh="H" time="04:14" uni="14" team="LYNX" checkname="MASESA,JED AKEDING" action="GOOD" type="JUMPER" vscore="53" hscore="44"/>  
+      <play vh="H" time="04:14" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="ASSIST"/>  
+      <play vh="V" time="04:01" uni="15" team="CS" checkname="MBAYI,JORDAN MBUYI" action="MISS" type="3PTR"/>  
+      <play vh="H" time="04:01" uni="14" team="LYNX" checkname="MASESA,JED AKEDING" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="03:42" uni="10" team="CS" checkname="TOURE,DRISSA" action="FOUL"/>  
+      <play vh="H" time="03:42" uni="TM" team="LYNX" checkname="TEAM" action="TURNOVER"/>  
+      <play vh="V" time="03:42" uni="08" team="CS" checkname="CAZA,ALBERT" action="SUB" type="IN"/>  
+      <play vh="V" time="03:42" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="SUB" type="IN"/>  
+      <play vh="V" time="03:42" uni="15" team="CS" checkname="MBAYI,JORDAN MBUYI" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:42" uni="10" team="CS" checkname="TOURE,DRISSA" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:29" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="TURNOVER"/>  
+      <play vh="H" time="03:16" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="TURNOVER"/>  
+      <play vh="V" time="03:15" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="STEAL"/>  
+      <play vh="V" time="03:08" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="03:08" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="BLOCK"/>  
+      <play vh="H" time="03:08" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="03:01" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="FOUL"/>  
+      <play vh="V" time="03:01" uni="10" team="CS" checkname="TOURE,DRISSA" action="SUB" type="IN"/>  
+      <play vh="V" time="03:01" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="SUB" type="IN"/>  
+      <play vh="V" time="03:01" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:01" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="SUB" type="OUT"/>  
+      <play vh="H" time="03:01" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="SUB" type="IN"/>  
+      <play vh="H" time="03:01" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="SUB" type="OUT"/>  
+      <play vh="H" time="02:47" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="02:47" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="02:21" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="MISS" type="3PTR"/>  
+      <play vh="H" time="02:21" uni="14" team="LYNX" checkname="MASESA,JED AKEDING" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="02:06" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="GOOD" type="3PTR" vscore="53" hscore="47"/>  
+      <play vh="H" time="02:06" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="ASSIST"/>  
+      <play vh="H" time="01:44" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="FOUL"/>  
+      <play vh="V" time="01:44" uni="10" team="CS" checkname="TOURE,DRISSA" action="MISS" type="FT"/>  
+      <play vh="V" time="01:44" uni="TM" team="CS" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="01:44" uni="10" team="CS" checkname="TOURE,DRISSA" action="GOOD" type="FT" vscore="54" hscore="47"/>  
+      <play vh="H" time="01:44" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="SUB" type="IN"/>  
+      <play vh="H" time="01:44" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:42" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="SUB" type="IN"/>  
+      <play vh="H" time="01:42" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="01:27" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="FOUL"/>  
+      <play vh="H" time="01:27" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="GOOD" type="FT" vscore="54" hscore="48"/>  
+      <play vh="H" time="01:27" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="GOOD" type="FT" vscore="54" hscore="49"/>  
+      <play vh="V" time="01:08" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="MISS" type="3PTR"/>  
+      <play vh="H" time="01:08" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:58" uni="14" team="LYNX" checkname="MASESA,JED AKEDING" action="TURNOVER"/>  
+      <play vh="V" time="00:58" uni="14" team="CS" checkname="BOULET,OLIVIER" action="SUB" type="IN"/>  
+      <play vh="V" time="00:58" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="SUB" type="IN"/>  
+      <play vh="V" time="00:58" uni="08" team="CS" checkname="CAZA,ALBERT" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:58" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:38" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="00:38" uni="14" team="LYNX" checkname="MASESA,JED AKEDING" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:30" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="GOOD" type="3PTR" vscore="54" hscore="52"/>  
+      <play vh="H" time="00:30" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="ASSIST"/>  
+      <play vh="V" time="00:00" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="00:00" uni="14" team="LYNX" checkname="MASESA,JED AKEDING" action="REBOUND" type="DEF"/>  
+      <clock time="00:00"/> 
+    </period>  
+    <period number="4" time="10:00"> 
+      <special vh="V" pts_to="6" pts_ch2="2" pts_paint="10" pts_fastb="4" pts_bench="2" ties="0" leads="0" poss_count="0" poss_time="0" score_count="10" score_time="2597" large_lead="8" large_lead_t="4th-06:54"/>  
+      <special vh="H" pts_to="0" pts_ch2="0" pts_paint="10" pts_fastb="0" pts_bench="5" ties="0" leads="0" poss_count="0" poss_time="0" score_count="8" score_time="1828" large_lead="0" large_lead_t="-"/>  
+      <summary vh="V" fgm="7" fga="16" fgm3="1" fga3="6" ftm="3" fta="6" blk="1" stl="4" ast="4" oreb="2" dreb="7" treb="9" pf="2" tf="0" to="2"/>  
+      <summary vh="H" fgm="7" fga="16" fgm3="2" fga3="8" ftm="0" fta="1" blk="0" stl="1" ast="3" oreb="0" dreb="9" treb="9" pf="5" tf="0" to="6"/>  
+      <play vh="V" time="10:00" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="SUB" type="IN"/>  
+      <play vh="V" time="10:00" uni="15" team="CS" checkname="MBAYI,JORDAN MBUYI" action="SUB" type="IN"/>  
+      <play vh="V" time="10:00" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="SUB" type="IN"/>  
+      <play vh="V" time="10:00" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="SUB" type="OUT"/>  
+      <play vh="V" time="10:00" uni="10" team="CS" checkname="TOURE,DRISSA" action="SUB" type="OUT"/>  
+      <play vh="V" time="10:00" uni="08" team="CS" checkname="CAZA,ALBERT" action="SUB" type="OUT"/>  
+      <play vh="H" time="10:00" uni="04" team="LYNX" checkname="CALIXTE,JULES" action="SUB" type="IN"/>  
+      <play vh="H" time="10:00" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="SUB" type="IN"/>  
+      <play vh="H" time="10:00" uni="14" team="LYNX" checkname="MASESA,JED AKEDING" action="SUB" type="IN"/>  
+      <play vh="H" time="10:00" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="SUB" type="OUT"/>  
+      <play vh="H" time="10:00" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="SUB" type="OUT"/>  
+      <play vh="H" time="10:00" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="SUB" type="OUT"/>  
+      <play vh="H" time="09:42" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="09:42" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="09:25" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="09:25" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="09:09" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="TURNOVER"/>  
+      <play vh="H" time="09:09" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="SUB" type="IN"/>  
+      <play vh="H" time="09:09" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="SUB" type="IN"/>  
+      <play vh="H" time="09:09" uni="14" team="LYNX" checkname="MASESA,JED AKEDING" action="SUB" type="OUT"/>  
+      <play vh="H" time="09:09" uni="04" team="LYNX" checkname="CALIXTE,JULES" action="SUB" type="OUT"/>  
+      <play vh="V" time="09:00" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="TURNOVER"/>  
+      <play vh="H" time="08:58" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="STEAL"/>  
+      <play vh="H" time="08:48" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="TURNOVER"/>  
+      <play vh="V" time="08:48" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="SUB" type="IN"/>  
+      <play vh="V" time="08:48" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="SUB" type="OUT"/>  
+      <play vh="H" time="08:34" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="FOUL"/>  
+      <play vh="V" time="08:34" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="MISS" type="FT"/>  
+      <play vh="V" time="08:34" uni="TM" team="CS" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="08:34" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="MISS" type="FT"/>  
+      <play vh="H" time="08:34" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="08:20" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="TURNOVER"/>  
+      <play vh="V" time="08:18" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="STEAL"/>  
+      <play vh="V" time="08:18" uni="08" team="CS" checkname="CAZA,ALBERT" action="SUB" type="IN"/>  
+      <play vh="V" time="08:18" uni="10" team="CS" checkname="TOURE,DRISSA" action="SUB" type="IN"/>  
+      <play vh="V" time="08:18" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="SUB" type="OUT"/>  
+      <play vh="V" time="08:18" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="07:51" uni="10" team="CS" checkname="TOURE,DRISSA" action="GOOD" type="JUMPER" paint="Y" vscore="56" hscore="52"/>  
+      <play vh="V" time="07:51" uni="08" team="CS" checkname="CAZA,ALBERT" action="ASSIST"/>  
+      <play vh="H" time="07:41" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="TURNOVER"/>  
+      <play vh="V" time="07:40" uni="08" team="CS" checkname="CAZA,ALBERT" action="STEAL"/>  
+      <play vh="H" time="07:36" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="FOUL"/>  
+      <play vh="H" time="07:36" uni="TM" team="LYNX" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="07:36" uni="08" team="CS" checkname="CAZA,ALBERT" action="GOOD" type="FT" vscore="57" hscore="52"/>  
+      <play vh="V" time="07:36" uni="08" team="CS" checkname="CAZA,ALBERT" action="GOOD" type="FT" vscore="58" hscore="52"/>  
+      <play vh="H" time="07:36" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="SUB" type="IN"/>  
+      <play vh="H" time="07:36" uni="03" team="LYNX" checkname="LAJOIE,MAËL JEAN-LOUIS" action="SUB" type="OUT"/>  
+      <play vh="H" time="07:24" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="MISS" type="3PTR"/>  
+      <play vh="H" time="07:24" uni="TM" team="LYNX" checkname="TEAM" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="07:14" uni="15" team="CS" checkname="MBAYI,JORDAN MBUYI" action="FOUL"/>  
+      <play vh="H" time="07:09" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="07:09" uni="TM" team="LYNX" checkname="TEAM" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="07:03" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="07:03" uni="10" team="CS" checkname="TOURE,DRISSA" action="BLOCK"/>  
+      <play vh="V" time="07:03" uni="10" team="CS" checkname="TOURE,DRISSA" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="06:54" uni="08" team="CS" checkname="CAZA,ALBERT" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="60" hscore="52"/>  
+      <play vh="H" time="06:38" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="TURNOVER"/>  
+      <play vh="V" time="06:37" uni="10" team="CS" checkname="TOURE,DRISSA" action="STEAL"/>  
+      <play vh="V" time="06:26" uni="08" team="CS" checkname="CAZA,ALBERT" action="MISS" type="3PTR"/>  
+      <play vh="H" time="06:26" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="06:16" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="06:16" uni="08" team="CS" checkname="CAZA,ALBERT" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:55" uni="15" team="CS" checkname="MBAYI,JORDAN MBUYI" action="MISS" type="3PTR"/>  
+      <play vh="H" time="05:55" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="05:43" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="GOOD" type="3PTR" vscore="60" hscore="55"/>  
+      <play vh="H" time="05:43" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="ASSIST"/>  
+      <play vh="V" time="05:15" uni="15" team="CS" checkname="MBAYI,JORDAN MBUYI" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="05:15" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="05:00" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="GOOD" type="3PTR" vscore="60" hscore="58"/>  
+      <play vh="H" time="05:00" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="ASSIST"/>  
+      <play vh="V" time="04:56" uni="TM" team="CS" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="04:53" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="SUB" type="IN"/>  
+      <play vh="V" time="04:53" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="SUB" type="IN"/>  
+      <play vh="V" time="04:53" uni="15" team="CS" checkname="MBAYI,JORDAN MBUYI" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:53" uni="02" team="CS" checkname="SOSSOU,SAMSON KUESSON" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:53" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="SUB" type="IN"/>  
+      <play vh="H" time="04:53" uni="05" team="LYNX" checkname="HÉTU,CHARLES" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:39" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="MISS" type="3PTR"/>  
+      <play vh="V" time="04:39" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="04:28" uni="10" team="CS" checkname="TOURE,DRISSA" action="MISS" type="3PTR"/>  
+      <play vh="H" time="04:28" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="04:10" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="04:10" uni="08" team="CS" checkname="CAZA,ALBERT" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="04:08" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="FOUL"/>  
+      <play vh="H" time="04:08" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="SUB" type="IN"/>  
+      <play vh="H" time="04:08" uni="21" team="LYNX" checkname="FALL,MOUSSA" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:53" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="GOOD" type="LAYUP" paint="Y" vscore="62" hscore="58"/>  
+      <play vh="V" time="03:53" uni="10" team="CS" checkname="TOURE,DRISSA" action="ASSIST"/>  
+      <play vh="H" time="03:33" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="GOOD" type="LAYUP" paint="Y" vscore="62" hscore="60"/>  
+      <play vh="V" time="03:20" uni="10" team="CS" checkname="TOURE,DRISSA" action="GOOD" type="3PTR" vscore="65" hscore="60"/>  
+      <play vh="V" time="03:20" uni="08" team="CS" checkname="CAZA,ALBERT" action="ASSIST"/>  
+      <play vh="H" time="03:07" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="GOOD" type="LAYUP" paint="Y" vscore="65" hscore="62"/>  
+      <play vh="H" time="03:07" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="ASSIST"/>  
+      <play vh="V" time="02:53" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="02:53" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="02:42" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="GOOD" type="JUMPER" vscore="67" hscore="62"/>  
+      <play vh="H" time="02:25" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="TURNOVER"/>  
+      <play vh="V" time="02:24" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="STEAL"/>  
+      <play vh="V" time="02:20" uni="10" team="CS" checkname="TOURE,DRISSA" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="69" hscore="62"/>  
+      <play vh="V" time="02:20" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="ASSIST"/>  
+      <play vh="H" time="01:56" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="GOOD" type="LAYUP" paint="Y" vscore="69" hscore="64"/>  
+      <play vh="V" time="01:40" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="TURNOVER"/>  
+      <play vh="H" time="01:31" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="01:31" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:05" uni="08" team="CS" checkname="CAZA,ALBERT" action="GOOD" type="LAYUP" paint="Y" vscore="71" hscore="64"/>  
+      <play vh="H" time="01:03" uni="TM" team="LYNX" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="H" time="01:03" uni="14" team="LYNX" checkname="MASESA,JED AKEDING" action="SUB" type="IN"/>  
+      <play vh="H" time="01:03" uni="15" team="LYNX" checkname="SEBAKINGA,JAYDEN" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:58" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="GOOD" type="JUMPER" paint="Y" vscore="71" hscore="66"/>  
+      <play vh="V" time="00:58" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="FOUL"/>  
+      <play vh="H" time="00:58" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="MISS" type="FT"/>  
+      <play vh="V" time="00:58" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="00:41" uni="07" team="CS" checkname="TREMBLAY,ALEXIS" action="MISS" type="3PTR"/>  
+      <play vh="H" time="00:41" uni="13" team="LYNX" checkname="GRONDIN,JEAN-THOMAS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:29" uni="09" team="LYNX" checkname="LUCAS,JUSHUA" action="GOOD" type="LAYUP" paint="Y" vscore="71" hscore="68"/>  
+      <play vh="H" time="00:22" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="FOUL"/>  
+      <play vh="H" time="00:22" uni="04" team="LYNX" checkname="CALIXTE,JULES" action="SUB" type="IN"/>  
+      <play vh="H" time="00:22" uni="10" team="LYNX" checkname="COOREN,ADRIEN DENIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:19" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="00:19" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:02" uni="04" team="LYNX" checkname="CALIXTE,JULES" action="MISS" type="3PTR"/>  
+      <play vh="V" time="00:02" uni="13" team="CS" checkname="LEMBA,FENVI-CHAMA" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:00" uni="14" team="LYNX" checkname="MASESA,JED AKEDING" action="FOUL"/>  
+      <play vh="V" time="00:00" uni="08" team="CS" checkname="CAZA,ALBERT" action="GOOD" type="FT" vscore="72" hscore="68"/>  
+      <play vh="V" time="00:00" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="MISS" type="FT"/>  
+      <play vh="H" time="00:00" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:00" uni="06" team="LYNX" checkname="TCHAMSI,MALIKO" action="MISS" type="3PTR"/>  
+      <play vh="H" time="00:00" uni="TM" team="LYNX" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="00:00" uni="09" team="CS" checkname="LONGCHAMP,LAËL" action="SUB" type="IN"/>  
+      <play vh="V" time="00:00" uni="12" team="CS" checkname="LEMAY,ELLIOT" action="SUB" type="OUT"/>  
+      <clock time="00:00"/> 
+    </period> 
+  </plays> 
+</bbgame>
+
+
