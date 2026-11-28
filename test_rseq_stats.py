@@ -1,4 +1,5 @@
 """Tests du rejeu RSEQ : python3 -m unittest"""
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -189,6 +190,25 @@ class FeuillesAbimees(unittest.TestCase):
 
 
 class Saison(unittest.TestCase):
+    def test_initiales_et_coquilles(self):
+        self.assertTrue(saison.given_compatible(["m"], ["maliko"]))
+        self.assertTrue(saison.given_compatible(["a-d"], ["adrien", "denis"]))
+        self.assertTrue(saison.given_compatible(["m", "jean-louis"], ["mael", "jean-louis"]))
+        self.assertTrue(saison.given_compatible(["jushua"], ["joshua"]))
+        self.assertTrue(saison.given_compatible(["j"], ["jean-thomas"]))
+        self.assertFalse(saison.given_compatible(["emile"], ["etienne"]))
+
+    def test_regroupement_2026_2027(self):
+        cal = json.loads((XML_M03.parent / "calendrier.json").read_text(encoding="utf-8"))
+        games = [g for g in diffusion.replay(cal, XML_M03.parent)
+                 if rs.norm(g[1].teams[g[2]].name) == "edouard-montpetit"]
+        alias = saison.build_aliases(games)
+        self.assertEqual(alias["m tchamsi"], "maliko tchamsi")
+        self.assertEqual(alias["a-d cooren"], "adrien denis cooren")
+        self.assertEqual(alias["m jean-louis lajoie"], "mael jean-louis lajoie")
+        s = saison.Season("Édouard-Montpetit", games)
+        self.assertEqual(s.gp["maliko tchamsi"], len(s.games))
+
     def test_noms_proches(self):
         self.assertTrue(saison.close("bucovesan", "bukovesan"))
         self.assertFalse(saison.close("smyth", "smith"))       # trop court pour une faute de frappe
