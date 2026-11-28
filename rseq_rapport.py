@@ -206,7 +206,7 @@ def efficiency_section(v):
     return table(heads, rows)
 
 
-SHOT_KINDS = [("LAYUP", "Lay-up"), ("DUNK", "Smash"), ("JUMPER", "Tir 2 pts"), ("3PT", "3 pts")]
+SHOT_KINDS = [("LAYUP", "Lay-up"), ("DUNK", "Dunk"), ("JUMPER", "Tir 2 pts"), ("3PT", "3 pts")]
 
 
 def tagged(*boxes):
