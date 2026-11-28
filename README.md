@@ -43,7 +43,7 @@ Le workflow [`.github/workflows/mise-a-jour.yml`](.github/workflows/mise-a-jour.
 - **le lundi** : il récupère les matchs de la semaine écoulée ;
 - **les jours suivants**, tant qu'un match d'Édouard-Montpetit joué avant ce lundi n'a pas encore sa feuille ou son résultat. Il abandonne après 21 jours.
 
-Quand il trouve du nouveau, il régénère `docs/` et commite sur `main`. GitHub Pages republie alors le site. Pour forcer une mise à jour : onglet Actions → « Mise à jour du site » → *Run workflow* (case « Reconstruire »).
+Quand il trouve du nouveau, il régénère `docs/` et commite sur `main`. GitHub Pages republie alors le site. Pour forcer une mise à jour : bouton **Mettre à jour maintenant** en haut du site, ou onglet Actions → « Mise à jour du site ». Dans les deux cas : *Run workflow*, case « Reconstruire », puis *Run workflow*. Le bouton du site ouvre seulement cette page de GitHub. Lancer la mise à jour demande d'être connecté avec les droits sur le dépôt : un site public ne peut pas la déclencher lui-même sans contenir une clé que tout visiteur pourrait copier.
 
 ```bash
 python3 rseq_diffusion.py "Édouard-Montpetit"                   # reconstruit docs/ maintenant

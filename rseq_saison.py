@@ -501,6 +501,10 @@ def reliability_section(season):
 SEASON_CSS = """
 .picker{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
 .picker label{color:#C9D3E3;font-size:.85rem}
+.maj{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin-top:8px}
+.maj-btn{display:inline-block;padding:4px 12px;border:1px solid var(--gold);border-radius:14px;color:var(--gold) !important;
+text-decoration:none;font-size:.82rem;font-weight:600}
+.maj-btn:hover{background:var(--gold);color:var(--navy) !important}
 .picker select{font:inherit;font-size:.95rem;padding:6px 10px;border-radius:8px;border:1px solid var(--gold);
 background:#fff;color:var(--navy);max-width:100%}
 .gamehead{background:var(--navy2);color:#fff;border-radius:10px;padding:12px 14px;margin-top:14px}
