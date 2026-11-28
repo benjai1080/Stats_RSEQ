@@ -1,0 +1,770 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bbgame source="PrestoSports" version="7.25.0" generated="11/27/2026"> 
+  <venue gameid="" visid="SAINTE-F" visname="Sainte-Foy" homeid="AHUNTSIC" homename="Ahuntsic" date="11/27/2026" location="Ahuntisc" time="9:00 PM" start="9:00 PM" end="" duration="" delay="" attend="0" schednote="" leaguegame="N" neutralgame="N" postseason="N"> 
+    <officials text=",,"/>  
+    <notes/>  
+    <rules prds="4" minutes="10" minutesot="5" fouls="5" qh="Q" overtimeType="OT"/> 
+  </venue>  
+  <status complete="Y" running="F" period="4"/>  
+  <team vh="V" id="SAINTE-F" name="Sainte-Foy" code="CCAA100" record=""> 
+    <linescore line="17,19,22,17" score="75"> 
+      <lineprd prd="1" score="17"/>  
+      <lineprd prd="2" score="19"/>  
+      <lineprd prd="3" score="22"/>  
+      <lineprd prd="4" score="17"/> 
+    </linescore>  
+    <totals> 
+      <stats fgm="32" fga="67" fgm3="4" fga3="21" ftm="7" fta="11" tp="75" blk="3" stl="8" ast="7" min="200" oreb="13" dreb="18" treb="31" pf="17" tf="0" to="30" dq="0" deadball="2,10" fgpct="47.8" fg3pct="19.0" ftpct="63.6"/>  
+      <special vh="V" pts_to="14" pts_ch2="15" pts_paint="54" pts_fastb="0" pts_bench="4" ties="1" leads="4" poss_count="0" poss_time="0" score_count="0" score_time="0" large_lead="5" large_lead_t="4th-09:52"/> 
+    </totals>  
+    <player uni="0" code="0" name="Nathanael " checkname=",NATHANAEL" gp="1" playerId=""> 
+      <stats oreb="1" dreb="0" treb="1" pf="1" tf="0" to="1" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="4"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" oreb="1" dreb="0" treb="1" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="2" code="2" name="Alpha Sadate " checkname=",ALPHA SADATE" gp="1" playerId=""> 
+      <stats oreb="0" dreb="1" treb="1" pf="0" tf="0" to="2" tp="2" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" blk="0" stl="1" ast="0" min="13"/>  
+      <statsbyprd prd="1" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="2" dq="0"/> 
+    </player>  
+    <player uni="3" code="3" name="Raphael Kasiba " checkname=",RAPHAEL KASIBA" gp="1" playerId=""> 
+      <stats oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" tp="2" fgm="1" fga="6" fgm3="0" fga3="2" ftm="0" fta="2" blk="0" stl="1" ast="1" min="21"/>  
+      <statsbyprd prd="1" fgm="0" fga="3" fgm3="0" fga3="1" ftm="0" fta="2" tp="0" blk="0" stl="0" ast="0" min="8" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="1" ast="1" min="8" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="4" code="4" name="Harold kurtis " checkname=",HAROLD KURTIS" gp="1" playerId=""> 
+      <stats oreb="1" dreb="0" treb="1" pf="0" tf="0" to="1" tp="0" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="10"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="5" code="5" name="Xavier " checkname=",XAVIER" gp="1" playerId=""> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="4"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="6" code="6" name="Édouard " checkname=",ÉDOUARD" gp="1" gs="1" pos="*" oncourt="Y" playerId=""> 
+      <stats oreb="0" dreb="3" treb="3" pf="4" tf="0" to="6" tp="5" fgm="1" fga="2" fgm3="1" fga3="2" ftm="2" fta="2" blk="0" stl="0" ast="1" min="26"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="2" fta="2" tp="2" blk="0" stl="0" ast="1" min="10" oreb="0" dreb="2" treb="2" pf="1" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="1" fgm3="1" fga3="1" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="7" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="7" oreb="0" dreb="1" treb="1" pf="2" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="7" code="7" name="William " checkname=",WILLIAM" gp="1" playerId=""> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="2" tp="0" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="9"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="8" code="8" name="Francis " checkname=",FRANCIS" gp="1" gs="1" pos="*" oncourt="Y" playerId=""> 
+      <stats oreb="0" dreb="2" treb="2" pf="3" tf="0" to="2" tp="9" fgm="4" fga="11" fgm3="1" fga3="5" ftm="0" fta="0" blk="0" stl="1" ast="0" min="25"/>  
+      <statsbyprd prd="1" fgm="0" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="9" oreb="0" dreb="0" treb="0" pf="2" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="2" fga="5" fgm3="0" fga3="3" ftm="0" fta="0" tp="4" blk="0" stl="1" ast="0" min="6" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="2" fgm3="1" fga3="2" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="7" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="10" code="10" name="Nick Iluanga " checkname=",NICK ILUANGA" gp="1" gs="1" pos="*" oncourt="Y" playerId=""> 
+      <stats oreb="1" dreb="3" treb="4" pf="2" tf="0" to="3" tp="10" fgm="5" fga="9" fgm3="0" fga3="1" ftm="0" fta="1" blk="0" stl="1" ast="2" min="24"/>  
+      <statsbyprd prd="1" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="1" min="5" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="2" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="0" min="7" oreb="1" dreb="0" treb="1" pf="2" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="2" fga="4" fgm3="0" fga3="0" ftm="0" fta="1" tp="4" blk="0" stl="0" ast="1" min="10" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="11" code="11" name="Tresor " checkname=",TRESOR" gp="1" gs="1" pos="*" oncourt="Y" playerId=""> 
+      <stats oreb="6" dreb="5" treb="11" pf="3" tf="0" to="7" tp="30" fgm="13" fga="19" fgm3="0" fga3="2" ftm="4" fta="5" blk="2" stl="0" ast="0" min="30"/>  
+      <statsbyprd prd="1" fgm="5" fga="7" fgm3="0" fga3="0" ftm="1" fta="1" tp="11" blk="0" stl="0" ast="0" min="10" oreb="2" dreb="2" treb="4" pf="1" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="2" fgm="3" fga="4" fgm3="0" fga3="1" ftm="2" fta="2" tp="8" blk="0" stl="0" ast="0" min="6" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="3" fgm="3" fga="4" fgm3="0" fga3="0" ftm="0" fta="0" tp="6" blk="0" stl="0" ast="0" min="8" oreb="3" dreb="2" treb="5" pf="0" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="4" fgm="2" fga="4" fgm3="0" fga3="1" ftm="1" fta="2" tp="5" blk="2" stl="0" ast="0" min="6" oreb="1" dreb="0" treb="1" pf="2" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="12" code="12" name="Almamy Bob " checkname=",ALMAMY BOB" gp="1" playerId=""> 
+      <stats oreb="0" dreb="1" treb="1" pf="0" tf="0" to="3" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="3"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="13" code="13" name="Mirko " checkname=",MIRKO" gp="1" playerId=""> 
+      <stats oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" tp="0" fgm="0" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="2"/>  
+      <statsbyprd prd="1" fgm="0" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="14" code="14" name="Aldrick " checkname=",ALDRICK" gp="1" gs="1" pos="*" oncourt="Y" playerId=""> 
+      <stats oreb="3" dreb="3" treb="6" pf="3" tf="0" to="2" tp="17" fgm="7" fga="14" fgm3="2" fga3="8" ftm="1" fta="1" blk="1" stl="4" ast="3" min="29"/>  
+      <statsbyprd prd="1" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="1" stl="0" ast="0" min="4" oreb="2" dreb="0" treb="2" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="3" fga="5" fgm3="1" fga3="3" ftm="0" fta="0" tp="7" blk="0" stl="1" ast="0" min="10" oreb="0" dreb="0" treb="0" pf="2" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="2" fga="6" fgm3="0" fga3="3" ftm="1" fta="1" tp="5" blk="0" stl="3" ast="3" min="10" oreb="1" dreb="3" treb="4" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="2" fgm3="1" fga3="2" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="TM" code="TM" name="Team" checkname="TEAM" gp="1" playerId=""> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0"/>  
+      <statsbyprd prd="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/> 
+    </player> 
+  </team>  
+  <team vh="H" id="AHUNTSIC" name="Ahuntsic" code="CCAA102" record=""> 
+    <linescore line="23,24,8,23" score="78"> 
+      <lineprd prd="1" score="23"/>  
+      <lineprd prd="2" score="24"/>  
+      <lineprd prd="3" score="8"/>  
+      <lineprd prd="4" score="23"/> 
+    </linescore>  
+    <totals> 
+      <stats fgm="28" fga="74" fgm3="6" fga3="30" ftm="16" fta="22" tp="78" blk="2" stl="14" ast="14" min="200" oreb="13" dreb="22" treb="35" pf="12" tf="0" to="21" dq="0" deadball="7,2" fgpct="37.8" fg3pct="20.0" ftpct="72.7"/>  
+      <special vh="H" pts_to="34" pts_ch2="11" pts_paint="44" pts_fastb="0" pts_bench="25" ties="2" leads="4" poss_count="0" poss_time="0" score_count="0" score_time="0" large_lead="13" large_lead_t="2nd-01:28"/> 
+    </totals>  
+    <player uni="4" code="4" name="Antoine Samson" checkname="SAMSON,ANTOINE" gp="1" gs="1" pos="*" playerId="cm0zpebij6yjxe49"> 
+      <stats oreb="0" dreb="0" treb="0" pf="1" tf="0" to="4" tp="4" fgm="2" fga="9" fgm3="0" fga3="4" ftm="0" fta="0" blk="0" stl="2" ast="3" min="20"/>  
+      <statsbyprd prd="1" fgm="2" fga="6" fgm3="0" fga3="2" ftm="0" fta="0" tp="4" blk="0" stl="1" ast="1" min="10" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="2" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="3" fgm3="0" fga3="2" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="7" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="5" code="5" name="Daniel Kalonga Mwamba" checkname="MWAMBA,DANIEL KALONGA" gp="1" playerId="sxi7btodiq82hx34"> 
+      <stats oreb="0" dreb="2" treb="2" pf="1" tf="0" to="2" tp="0" fgm="0" fga="3" fgm3="0" fga3="2" ftm="0" fta="0" blk="0" stl="1" ast="3" min="13"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="1" min="4" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="1" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="3" fgm3="0" fga3="2" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="3" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="6" code="6" name="Raphaël Amuri" checkname="AMURI,RAPHAËL" gp="1" gs="1" pos="*" oncourt="Y" playerId="hg89nutjyy9x00r0"> 
+      <stats oreb="4" dreb="3" treb="7" pf="1" tf="0" to="4" tp="25" fgm="8" fga="16" fgm3="2" fga3="5" ftm="7" fta="8" blk="1" stl="2" ast="1" min="36"/>  
+      <statsbyprd prd="1" fgm="4" fga="5" fgm3="2" fga3="3" ftm="0" fta="0" tp="10" blk="0" stl="1" ast="0" min="7" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="3" fga="6" fgm3="0" fga3="2" ftm="0" fta="0" tp="6" blk="0" stl="0" ast="1" min="9" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="10" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="4" fgm3="0" fga3="0" ftm="7" fta="8" tp="9" blk="1" stl="1" ast="0" min="10" oreb="3" dreb="2" treb="5" pf="0" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="7" code="7" name="Xavier Joseph" checkname="JOSEPH,XAVIER" gp="0" playerId="oj2vq4f1l4ctxudt"/>  
+    <player uni="8" code="8" name="Christ Emmanuel Dadié" checkname="DADIÉ,CHRIST EMMANUEL" gp="1" oncourt="Y" playerId="oidmman1xl1b6yp3"> 
+      <stats oreb="3" dreb="1" treb="4" pf="1" tf="0" to="1" tp="19" fgm="8" fga="11" fgm3="0" fga3="0" ftm="3" fta="4" blk="0" stl="1" ast="1" min="26"/>  
+      <statsbyprd prd="1" fgm="2" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="0" min="5" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="4" fga="6" fgm3="0" fga3="0" ftm="2" fta="2" tp="10" blk="0" stl="1" ast="0" min="7" oreb="1" dreb="0" treb="1" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="1" fta="2" tp="1" blk="0" stl="0" ast="0" min="7" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="2" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="1" min="7" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="9" code="9" name="Adam El Aslami" checkname="ASLAMI,ADAM EL" gp="1" gs="1" pos="*" playerId="qz7k2vcomlhn9bes"> 
+      <stats oreb="3" dreb="0" treb="3" pf="1" tf="0" to="1" tp="0" fgm="0" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="11"/>  
+      <statsbyprd prd="1" fgm="0" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" oreb="2" dreb="0" treb="2" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="10" code="10" name="Osazee Joshua Iyamu" checkname="IYAMU,OSAZEE JOSHUA" gp="1" playerId="c2kfcmcswvbm0jyp"> 
+      <stats oreb="0" dreb="2" treb="2" pf="1" tf="0" to="2" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="3"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="2" treb="2" pf="1" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="11" code="11" name="Achraf Jean Aubin Zoure" checkname="ZOURE,ACHRAF JEAN AUBIN" gp="0" playerId="tkz7uz7e53e512pg"/>  
+    <player uni="12" code="12" name="Jose Francisco Vilna" checkname="VILNA,JOSE FRANCISCO" gp="1" gs="1" pos="*" oncourt="Y" playerId="ddtv9guxuuw6yb96"> 
+      <stats oreb="0" dreb="8" treb="8" pf="3" tf="0" to="4" tp="13" fgm="4" fga="8" fgm3="1" fga3="4" ftm="4" fta="6" blk="1" stl="5" ast="3" min="29"/>  
+      <statsbyprd prd="1" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="1" stl="0" ast="2" min="7" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="2" fgm3="0" fga3="1" ftm="1" fta="2" tp="3" blk="0" stl="5" ast="0" min="8" oreb="0" dreb="2" treb="2" pf="2" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="2" fga="4" fgm3="1" fga3="2" ftm="2" fta="2" tp="7" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="2" treb="2" pf="1" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="1" fgm3="0" fga3="0" ftm="1" fta="2" tp="3" blk="0" stl="0" ast="1" min="9" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="13" code="13" name="Chriss-Mattéo Anovil" checkname="ANOVIL,CHRISS-MATTÉO" gp="1" playerId="ig2mwambkgex02uu"> 
+      <stats oreb="1" dreb="1" treb="2" pf="1" tf="0" to="2" tp="2" fgm="1" fga="9" fgm3="0" fga3="5" ftm="0" fta="0" blk="0" stl="1" ast="1" min="14"/>  
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="6" fgm3="0" fga3="4" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="1" min="6" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="15" code="15" name="Nicolas Corneau" checkname="CORNEAU,NICOLAS" gp="1" gs="1" pos="*" oncourt="Y" playerId="ciqss95fcganuye7"> 
+      <stats oreb="2" dreb="2" treb="4" pf="2" tf="0" to="1" tp="11" fgm="4" fga="11" fgm3="3" fga3="8" ftm="0" fta="0" blk="0" stl="1" ast="1" min="31"/>  
+      <statsbyprd prd="1" fgm="1" fga="4" fgm3="1" fga3="2" ftm="0" fta="0" tp="3" blk="0" stl="1" ast="1" min="7" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="2" fgm3="1" fga3="2" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="8" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="6" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="2" fga="5" fgm3="1" fga3="4" ftm="0" fta="0" tp="5" blk="0" stl="0" ast="0" min="10" oreb="2" dreb="0" treb="2" pf="2" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="16" code="16" name="Alexis Perreault" checkname="PERREAULT,ALEXIS" gp="1" playerId="alavjtby8a8q0svz"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="2"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="18" code="18" name="Juvesny Vilaire Michaud" checkname="MICHAUD,JUVESNY VILAIRE" gp="1" oncourt="Y" playerId="4fbxx1m3so45h25m"> 
+      <stats oreb="0" dreb="3" treb="3" pf="0" tf="0" to="0" tp="4" fgm="1" fga="4" fgm3="0" fga3="2" ftm="2" fta="4" blk="0" stl="1" ast="1" min="15"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="1" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="2" fta="2" tp="2" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="2" fgm3="0" fga3="2" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="2" tp="2" blk="0" stl="0" ast="0" min="9" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="21" code="21" name="Cheick Fofana" checkname="FOFANA,CHEICK" gp="0" playerId="zds4i9fmnmpbkn5b"/>  
+    <player uni="TM" code="TM" name="Team" checkname="TEAM" gp="1" playerId=""> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0"/>  
+      <statsbyprd prd="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/> 
+    </player> 
+  </team>  
+  <plays format="tokens"> 
+    <period number="1" time="10:00"> 
+      <special vh="V" pts_to="0" pts_ch2="4" pts_paint="16" pts_fastb="0" pts_bench="2" ties="1" leads="3" poss_count="0" poss_time="0" score_count="8" score_time="2271" large_lead="1" large_lead_t="1st-05:56"/>  
+      <special vh="H" pts_to="13" pts_ch2="2" pts_paint="14" pts_fastb="0" pts_bench="6" ties="0" leads="3" poss_count="0" poss_time="0" score_count="10" score_time="2735" large_lead="6" large_lead_t="1st-00:36"/>  
+      <summary vh="V" fgm="8" fga="17" fgm3="0" fga3="1" ftm="1" fta="3" blk="1" stl="0" ast="0" oreb="6" dreb="6" treb="12" pf="2" tf="0" to="9"/>  
+      <summary vh="H" fgm="10" fga="22" fgm3="3" fga3="8" ftm="0" fta="0" blk="1" stl="5" ast="6" oreb="3" dreb="4" treb="7" pf="2" tf="0" to="4"/>  
+      <play vh="V" time="09:47" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="TURNOVER"/>  
+      <play vh="H" time="09:32" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="GOOD" type="LAYUP" paint="Y" vscore="0" hscore="2"/>  
+      <play vh="V" time="09:15" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="09:15" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="09:09" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="TURNOVER"/>  
+      <play vh="V" time="08:55" uni="11" team="SAINTE-F" checkname=",TRESOR" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="08:55" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="08:49" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="MISS" type="3PTR"/>  
+      <play vh="V" time="08:49" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="08:35" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="GOOD" type="LAYUP" paint="Y" vscore="2" hscore="2"/>  
+      <play vh="H" time="08:23" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="TURNOVER"/>  
+      <play vh="V" time="08:15" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="TURNOVER"/>  
+      <play vh="H" time="08:14" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="STEAL"/>  
+      <play vh="H" time="08:09" uni="9" team="AHUNTSIC" checkname="ASLAMI,ADAM EL" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="08:09" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="08:05" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="TURNOVER"/>  
+      <play vh="H" time="08:02" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="STEAL"/>  
+      <play vh="H" time="08:01" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="GOOD" type="DUNK" paint="Y" vscore="2" hscore="4"/>  
+      <play vh="H" time="08:01" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="ASSIST"/>  
+      <play vh="V" time="08:01" uni="3" team="SAINTE-F" checkname=",RAPHAEL KASIBA" action="SUB" type="IN"/>  
+      <play vh="V" time="08:01" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="SUB" type="OUT"/>  
+      <play vh="V" time="07:47" uni="11" team="SAINTE-F" checkname=",TRESOR" action="TURNOVER"/>  
+      <play vh="V" time="07:47" uni="2" team="SAINTE-F" checkname=",ALPHA SADATE" action="SUB" type="IN"/>  
+      <play vh="V" time="07:47" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="SUB" type="OUT"/>  
+      <play vh="H" time="07:39" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="07:39" uni="9" team="AHUNTSIC" checkname="ASLAMI,ADAM EL" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="07:36" uni="9" team="AHUNTSIC" checkname="ASLAMI,ADAM EL" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="07:36" uni="11" team="SAINTE-F" checkname=",TRESOR" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="07:28" uni="11" team="SAINTE-F" checkname=",TRESOR" action="FOUL"/>  
+      <play vh="H" time="07:28" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="GOOD" type="3PTR" vscore="2" hscore="7"/>  
+      <play vh="H" time="07:28" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="ASSIST"/>  
+      <play vh="V" time="07:10" uni="2" team="SAINTE-F" checkname=",ALPHA SADATE" action="GOOD" type="LAYUP" paint="Y" vscore="4" hscore="7"/>  
+      <play vh="H" time="06:51" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="06:51" uni="9" team="AHUNTSIC" checkname="ASLAMI,ADAM EL" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="06:46" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="06:46" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="BLOCK"/>  
+      <play vh="H" time="06:46" uni="TM" team="AHUNTSIC" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="06:41" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="MISS" type="3PTR"/>  
+      <play vh="V" time="06:41" uni="TM" team="SAINTE-F" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="06:32" uni="7" team="SAINTE-F" checkname=",WILLIAM" action="SUB" type="IN"/>  
+      <play vh="V" time="06:32" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:32" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="SUB" type="IN"/>  
+      <play vh="H" time="06:32" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="SUB" type="OUT"/>  
+      <play vh="V" time="06:31" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="TURNOVER"/>  
+      <play vh="H" time="06:26" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="06:26" uni="2" team="SAINTE-F" checkname=",ALPHA SADATE" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="06:17" uni="3" team="SAINTE-F" checkname=",RAPHAEL KASIBA" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="06:17" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="06:13" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="GOOD" type="LAYUP" paint="Y" vscore="6" hscore="7"/>  
+      <play vh="H" time="06:08" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="MISS" type="3PTR"/>  
+      <play vh="V" time="06:08" uni="11" team="SAINTE-F" checkname=",TRESOR" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:56" uni="11" team="SAINTE-F" checkname=",TRESOR" action="GOOD" type="LAYUP" paint="Y" vscore="8" hscore="7"/>  
+      <play vh="H" time="05:37" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="TURNOVER"/>  
+      <play vh="V" time="05:37" uni="13" team="SAINTE-F" checkname=",MIRKO" action="SUB" type="IN"/>  
+      <play vh="V" time="05:37" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:37" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="SUB" type="IN"/>  
+      <play vh="H" time="05:37" uni="9" team="AHUNTSIC" checkname="ASLAMI,ADAM EL" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:20" uni="3" team="SAINTE-F" checkname=",RAPHAEL KASIBA" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="05:20" uni="11" team="SAINTE-F" checkname=",TRESOR" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="05:18" uni="11" team="SAINTE-F" checkname=",TRESOR" action="TURNOVER"/>  
+      <play vh="H" time="05:09" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="05:09" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="05:06" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="GOOD" type="LAYUP" paint="Y" vscore="8" hscore="9"/>  
+      <play vh="V" time="04:53" uni="11" team="SAINTE-F" checkname=",TRESOR" action="GOOD" type="LAYUP" paint="Y" vscore="10" hscore="9"/>  
+      <play vh="H" time="04:35" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="GOOD" type="LAYUP" paint="Y" vscore="10" hscore="11"/>  
+      <play vh="H" time="04:35" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="ASSIST"/>  
+      <play vh="V" time="04:20" uni="13" team="SAINTE-F" checkname=",MIRKO" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="04:20" uni="13" team="SAINTE-F" checkname=",MIRKO" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="04:17" uni="13" team="SAINTE-F" checkname=",MIRKO" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="04:17" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="04:13" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="GOOD" type="3PTR" vscore="10" hscore="14"/>  
+      <play vh="H" time="04:13" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="ASSIST"/>  
+      <play vh="V" time="03:54" uni="3" team="SAINTE-F" checkname=",RAPHAEL KASIBA" action="MISS" type="3PTR"/>  
+      <play vh="V" time="03:54" uni="11" team="SAINTE-F" checkname=",TRESOR" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="03:51" uni="11" team="SAINTE-F" checkname=",TRESOR" action="GOOD" type="LAYUP" paint="Y" vscore="12" hscore="14"/>  
+      <play vh="V" time="03:39" uni="0" team="SAINTE-F" checkname=",NATHANAEL" action="SUB" type="IN"/>  
+      <play vh="V" time="03:39" uni="13" team="SAINTE-F" checkname=",MIRKO" action="SUB" type="OUT"/>  
+      <play vh="H" time="03:39" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="SUB" type="IN"/>  
+      <play vh="H" time="03:39" uni="5" team="AHUNTSIC" checkname="MWAMBA,DANIEL KALONGA" action="SUB" type="IN"/>  
+      <play vh="H" time="03:39" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="03:39" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="SUB" type="OUT"/>  
+      <play vh="H" time="03:28" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="GOOD" type="LAYUP" paint="Y" vscore="12" hscore="16"/>  
+      <play vh="H" time="03:16" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="FOUL"/>  
+      <play vh="V" time="03:16" uni="11" team="SAINTE-F" checkname=",TRESOR" action="GOOD" type="LAYUP" paint="Y" vscore="14" hscore="16"/>  
+      <play vh="V" time="03:16" uni="11" team="SAINTE-F" checkname=",TRESOR" action="GOOD" type="FT" vscore="15" hscore="16"/>  
+      <play vh="V" time="03:16" uni="11" team="SAINTE-F" checkname=",TRESOR" action="GOOD" type="LAYUP" paint="Y" vscore="17" hscore="16"/>  
+      <play vh="H" time="03:16" uni="TM" team="AHUNTSIC" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="03:16" uni="12" team="SAINTE-F" checkname=",ALMAMY BOB" action="SUB" type="IN"/>  
+      <play vh="V" time="03:16" uni="2" team="SAINTE-F" checkname=",ALPHA SADATE" action="SUB" type="OUT"/>  
+      <play vh="H" time="02:14" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="TURNOVER"/>  
+      <play vh="V" time="02:08" uni="0" team="SAINTE-F" checkname=",NATHANAEL" action="FOUL"/>  
+      <play vh="H" time="01:55" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="01:55" uni="12" team="SAINTE-F" checkname=",ALMAMY BOB" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:38" uni="12" team="SAINTE-F" checkname=",ALMAMY BOB" action="TURNOVER"/>  
+      <play vh="H" time="01:37" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="STEAL"/>  
+      <play vh="H" time="01:35" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="GOOD" type="LAYUP" paint="Y" vscore="17" hscore="18"/>  
+      <play vh="V" time="01:19" uni="7" team="SAINTE-F" checkname=",WILLIAM" action="TURNOVER"/>  
+      <play vh="H" time="01:17" uni="5" team="AHUNTSIC" checkname="MWAMBA,DANIEL KALONGA" action="STEAL"/>  
+      <play vh="V" time="01:11" uni="5" team="SAINTE-F" checkname=",XAVIER" action="SUB" type="IN"/>  
+      <play vh="V" time="01:11" uni="7" team="SAINTE-F" checkname=",WILLIAM" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:11" uni="18" team="AHUNTSIC" checkname="MICHAUD,JUVESNY VILAIRE" action="SUB" type="IN"/>  
+      <play vh="H" time="01:11" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:01" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="GOOD" type="LAYUP" paint="Y" vscore="17" hscore="20"/>  
+      <play vh="H" time="01:01" uni="18" team="AHUNTSIC" checkname="MICHAUD,JUVESNY VILAIRE" action="ASSIST"/>  
+      <play vh="V" time="00:46" uni="11" team="SAINTE-F" checkname=",TRESOR" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="00:46" uni="0" team="SAINTE-F" checkname=",NATHANAEL" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="00:41" uni="0" team="SAINTE-F" checkname=",NATHANAEL" action="TURNOVER"/>  
+      <play vh="H" time="00:41" uni="18" team="AHUNTSIC" checkname="MICHAUD,JUVESNY VILAIRE" action="STEAL"/>  
+      <play vh="H" time="00:36" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="GOOD" type="3PTR" vscore="17" hscore="23"/>  
+      <play vh="H" time="00:36" uni="5" team="AHUNTSIC" checkname="MWAMBA,DANIEL KALONGA" action="ASSIST"/>  
+      <play vh="H" time="00:10" uni="5" team="AHUNTSIC" checkname="MWAMBA,DANIEL KALONGA" action="FOUL"/>  
+      <play vh="V" time="00:10" uni="3" team="SAINTE-F" checkname=",RAPHAEL KASIBA" action="MISS" type="FT"/>  
+      <play vh="V" time="00:10" uni="3" team="SAINTE-F" checkname=",RAPHAEL KASIBA" action="MISS" type="FT"/>  
+      <play vh="V" time="00:10" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="00:10" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="H" time="00:10" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="SUB" type="IN"/>  
+      <play vh="H" time="00:10" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:10" uni="18" team="AHUNTSIC" checkname="MICHAUD,JUVESNY VILAIRE" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:07" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="00:07" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="BLOCK"/>  
+      <play vh="H" time="00:07" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:01" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="MISS" type="3PTR"/>  
+      <play vh="V" time="00:01" uni="TM" team="SAINTE-F" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <clock time="00:00"/> 
+    </period>  
+    <period number="2" time="10:00"> 
+      <special vh="V" pts_to="4" pts_ch2="0" pts_paint="10" pts_fastb="0" pts_bench="0" ties="0" leads="0" poss_count="0" poss_time="0" score_count="11" score_time="3079" large_lead="0" large_lead_t="-"/>  
+      <special vh="H" pts_to="12" pts_ch2="4" pts_paint="16" pts_fastb="0" pts_bench="12" ties="0" leads="0" poss_count="0" poss_time="0" score_count="15" score_time="4892" large_lead="13" large_lead_t="2nd-01:28"/>  
+      <summary vh="V" fgm="7" fga="13" fgm3="1" fga3="5" ftm="4" fta="4" blk="0" stl="2" ast="2" oreb="0" dreb="4" treb="4" pf="5" tf="0" to="9"/>  
+      <summary vh="H" fgm="9" fga="18" fgm3="1" fga3="6" ftm="5" fta="6" blk="0" stl="7" ast="4" oreb="2" dreb="6" treb="8" pf="5" tf="0" to="6"/>  
+      <play vh="H" time="09:49" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="TURNOVER"/>  
+      <play vh="V" time="09:38" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="09:38" uni="5" team="AHUNTSIC" checkname="MWAMBA,DANIEL KALONGA" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="09:26" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="MISS" type="3PTR"/>  
+      <play vh="V" time="09:26" uni="TM" team="SAINTE-F" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="09:05" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="GOOD" type="LAYUP" paint="Y" vscore="19" hscore="23"/>  
+      <play vh="V" time="08:52" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="FOUL"/>  
+      <play vh="H" time="08:52" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="GOOD" type="FT" vscore="19" hscore="24"/>  
+      <play vh="H" time="08:52" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="GOOD" type="FT" vscore="19" hscore="25"/>  
+      <play vh="V" time="08:52" uni="5" team="SAINTE-F" checkname=",XAVIER" action="SUB" type="IN"/>  
+      <play vh="V" time="08:52" uni="11" team="SAINTE-F" checkname=",TRESOR" action="SUB" type="OUT"/>  
+      <play vh="H" time="08:52" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="SUB" type="IN"/>  
+      <play vh="H" time="08:52" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="SUB" type="IN"/>  
+      <play vh="H" time="08:52" uni="18" team="AHUNTSIC" checkname="MICHAUD,JUVESNY VILAIRE" action="SUB" type="IN"/>  
+      <play vh="H" time="08:52" uni="5" team="AHUNTSIC" checkname="MWAMBA,DANIEL KALONGA" action="SUB" type="IN"/>  
+      <play vh="H" time="08:52" uni="9" team="AHUNTSIC" checkname="ASLAMI,ADAM EL" action="SUB" type="OUT"/>  
+      <play vh="H" time="08:52" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="SUB" type="OUT"/>  
+      <play vh="H" time="08:52" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="08:52" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="SUB" type="OUT"/>  
+      <play vh="V" time="08:44" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="TURNOVER"/>  
+      <play vh="H" time="08:32" uni="18" team="AHUNTSIC" checkname="MICHAUD,JUVESNY VILAIRE" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="08:32" uni="TM" team="AHUNTSIC" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="08:31" uni="11" team="SAINTE-F" checkname=",TRESOR" action="SUB" type="IN"/>  
+      <play vh="V" time="08:31" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="SUB" type="OUT"/>  
+      <play vh="H" time="08:29" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="GOOD" type="LAYUP" paint="Y" vscore="19" hscore="27"/>  
+      <play vh="H" time="08:29" uni="5" team="AHUNTSIC" checkname="MWAMBA,DANIEL KALONGA" action="ASSIST"/>  
+      <play vh="V" time="08:06" uni="11" team="SAINTE-F" checkname=",TRESOR" action="GOOD" type="JUMPER" vscore="21" hscore="27"/>  
+      <play vh="V" time="07:56" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="FOUL"/>  
+      <play vh="H" time="07:51" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="TURNOVER"/>  
+      <play vh="H" time="07:49" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="FOUL"/>  
+      <play vh="H" time="07:49" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="SUB" type="IN"/>  
+      <play vh="H" time="07:49" uni="5" team="AHUNTSIC" checkname="MWAMBA,DANIEL KALONGA" action="SUB" type="OUT"/>  
+      <play vh="V" time="07:37" uni="5" team="SAINTE-F" checkname=",XAVIER" action="TURNOVER"/>  
+      <play vh="H" time="07:36" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="STEAL"/>  
+      <play vh="H" time="07:30" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="07:30" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="07:26" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="GOOD" type="LAYUP" paint="Y" vscore="21" hscore="29"/>  
+      <play vh="V" time="07:22" uni="11" team="SAINTE-F" checkname=",TRESOR" action="TURNOVER"/>  
+      <play vh="H" time="07:21" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="STEAL"/>  
+      <play vh="H" time="07:19" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="TURNOVER"/>  
+      <play vh="V" time="07:19" uni="4" team="SAINTE-F" checkname=",HAROLD KURTIS" action="SUB" type="IN"/>  
+      <play vh="V" time="07:19" uni="5" team="SAINTE-F" checkname=",XAVIER" action="SUB" type="OUT"/>  
+      <play vh="H" time="07:11" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="FOUL"/>  
+      <play vh="V" time="07:11" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="GOOD" type="FT" vscore="22" hscore="29"/>  
+      <play vh="V" time="07:11" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="GOOD" type="FT" vscore="23" hscore="29"/>  
+      <play vh="H" time="06:59" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="FOUL"/>  
+      <play vh="V" time="06:59" uni="TM" team="SAINTE-F" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="H" time="06:47" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="H" time="06:47" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:24" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="GOOD" type="LAYUP" paint="Y" vscore="23" hscore="31"/>  
+      <play vh="V" time="06:15" uni="11" team="SAINTE-F" checkname=",TRESOR" action="GOOD" type="LAYUP" paint="Y" vscore="25" hscore="31"/>  
+      <play vh="H" time="05:57" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="05:57" uni="11" team="SAINTE-F" checkname=",TRESOR" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:42" uni="11" team="SAINTE-F" checkname=",TRESOR" action="TURNOVER"/>  
+      <play vh="H" time="05:41" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="STEAL"/>  
+      <play vh="H" time="05:38" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="GOOD" type="LAYUP" paint="Y" vscore="25" hscore="33"/>  
+      <play vh="V" time="05:23" uni="4" team="SAINTE-F" checkname=",HAROLD KURTIS" action="TURNOVER"/>  
+      <play vh="H" time="05:22" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="STEAL"/>  
+      <play vh="H" time="05:20" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="GOOD" type="LAYUP" paint="Y" vscore="25" hscore="35"/>  
+      <play vh="V" time="05:11" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="GOOD" type="3PTR" vscore="28" hscore="35"/>  
+      <play vh="V" time="05:11" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="ASSIST"/>  
+      <play vh="H" time="04:51" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="04:51" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="04:46" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="GOOD" type="LAYUP" paint="Y" vscore="28" hscore="37"/>  
+      <play vh="V" time="04:36" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="MISS" type="3PTR"/>  
+      <play vh="H" time="04:36" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="04:18" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="FOUL"/>  
+      <play vh="H" time="04:18" uni="18" team="AHUNTSIC" checkname="MICHAUD,JUVESNY VILAIRE" action="GOOD" type="FT" vscore="28" hscore="38"/>  
+      <play vh="H" time="04:18" uni="18" team="AHUNTSIC" checkname="MICHAUD,JUVESNY VILAIRE" action="GOOD" type="FT" vscore="28" hscore="39"/>  
+      <play vh="V" time="04:18" uni="2" team="SAINTE-F" checkname=",ALPHA SADATE" action="SUB" type="IN"/>  
+      <play vh="V" time="04:18" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="SUB" type="IN"/>  
+      <play vh="V" time="04:18" uni="4" team="SAINTE-F" checkname=",HAROLD KURTIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:18" uni="11" team="SAINTE-F" checkname=",TRESOR" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:18" uni="16" team="AHUNTSIC" checkname="PERREAULT,ALEXIS" action="SUB" type="IN"/>  
+      <play vh="H" time="04:18" uni="10" team="AHUNTSIC" checkname="IYAMU,OSAZEE JOSHUA" action="SUB" type="IN"/>  
+      <play vh="H" time="04:18" uni="18" team="AHUNTSIC" checkname="MICHAUD,JUVESNY VILAIRE" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:18" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:10" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="MISS" type="3PTR"/>  
+      <play vh="H" time="04:10" uni="10" team="AHUNTSIC" checkname="IYAMU,OSAZEE JOSHUA" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="03:51" uni="10" team="AHUNTSIC" checkname="IYAMU,OSAZEE JOSHUA" action="TURNOVER"/>  
+      <play vh="V" time="03:48" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="GOOD" type="LAYUP" paint="Y" vscore="30" hscore="39"/>  
+      <play vh="H" time="03:41" uni="10" team="AHUNTSIC" checkname="IYAMU,OSAZEE JOSHUA" action="FOUL"/>  
+      <play vh="V" time="03:31" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="03:31" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="03:27" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="TURNOVER"/>  
+      <play vh="V" time="03:26" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="STEAL"/>  
+      <play vh="V" time="03:24" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="TURNOVER"/>  
+      <play vh="H" time="03:20" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="STEAL"/>  
+      <play vh="H" time="03:18" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="GOOD" type="3PTR" vscore="30" hscore="42"/>  
+      <play vh="H" time="03:18" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="ASSIST"/>  
+      <play vh="V" time="03:06" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="MISS" type="3PTR"/>  
+      <play vh="H" time="03:06" uni="10" team="AHUNTSIC" checkname="IYAMU,OSAZEE JOSHUA" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="03:04" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="FOUL"/>  
+      <play vh="H" time="02:41" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="MISS" type="3PTR"/>  
+      <play vh="V" time="02:41" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="02:36" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="GOOD" type="DUNK" paint="Y" vscore="32" hscore="42"/>  
+      <play vh="V" time="02:36" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="ASSIST"/>  
+      <play vh="H" time="02:21" uni="10" team="AHUNTSIC" checkname="IYAMU,OSAZEE JOSHUA" action="TURNOVER"/>  
+      <play vh="V" time="02:20" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="STEAL"/>  
+      <play vh="V" time="02:18" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="TURNOVER"/>  
+      <play vh="H" time="02:18" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="STEAL"/>  
+      <play vh="V" time="02:14" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="FOUL"/>  
+      <play vh="H" time="02:14" uni="TM" team="AHUNTSIC" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="H" time="02:14" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="MISS" type="FT"/>  
+      <play vh="H" time="02:14" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="GOOD" type="FT" vscore="32" hscore="43"/>  
+      <play vh="H" time="02:14" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="SUB" type="IN"/>  
+      <play vh="H" time="02:14" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="SUB" type="IN"/>  
+      <play vh="H" time="02:14" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="SUB" type="OUT"/>  
+      <play vh="H" time="02:14" uni="16" team="AHUNTSIC" checkname="PERREAULT,ALEXIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:02" uni="11" team="SAINTE-F" checkname=",TRESOR" action="MISS" type="3PTR"/>  
+      <play vh="H" time="02:02" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="01:49" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="01:49" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="01:28" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="GOOD" type="DUNK" paint="Y" vscore="32" hscore="45"/>  
+      <play vh="H" time="01:28" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="ASSIST"/>  
+      <play vh="V" time="01:22" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="TURNOVER"/>  
+      <play vh="H" time="01:21" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="STEAL"/>  
+      <play vh="V" time="01:17" uni="12" team="SAINTE-F" checkname=",ALMAMY BOB" action="TURNOVER"/>  
+      <play vh="V" time="01:06" uni="11" team="SAINTE-F" checkname=",TRESOR" action="SUB" type="IN"/>  
+      <play vh="V" time="01:06" uni="5" team="SAINTE-F" checkname=",XAVIER" action="SUB" type="IN"/>  
+      <play vh="V" time="01:06" uni="3" team="SAINTE-F" checkname=",RAPHAEL KASIBA" action="SUB" type="IN"/>  
+      <play vh="V" time="01:06" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="01:06" uni="2" team="SAINTE-F" checkname=",ALPHA SADATE" action="SUB" type="OUT"/>  
+      <play vh="V" time="01:06" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:06" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="SUB" type="IN"/>  
+      <play vh="H" time="01:06" uni="10" team="AHUNTSIC" checkname="IYAMU,OSAZEE JOSHUA" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:53" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="MISS" type="3PTR"/>  
+      <play vh="V" time="00:53" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:49" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="FOUL"/>  
+      <play vh="V" time="00:49" uni="11" team="SAINTE-F" checkname=",TRESOR" action="GOOD" type="FT" vscore="33" hscore="45"/>  
+      <play vh="V" time="00:49" uni="11" team="SAINTE-F" checkname=",TRESOR" action="GOOD" type="FT" vscore="34" hscore="45"/>  
+      <play vh="H" time="00:49" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="SUB" type="IN"/>  
+      <play vh="H" time="00:49" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:20" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="GOOD" type="LAYUP" paint="Y" vscore="34" hscore="47"/>  
+      <play vh="H" time="00:20" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="ASSIST"/>  
+      <play vh="V" time="00:18" uni="11" team="SAINTE-F" checkname=",TRESOR" action="GOOD" type="LAYUP" paint="Y" vscore="36" hscore="47"/>  
+      <play vh="H" time="00:13" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="MISS" type="3PTR"/>  
+      <play vh="V" time="00:13" uni="TM" team="SAINTE-F" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <clock time="00:00"/> 
+    </period>  
+    <period number="3" time="10:00"> 
+      <special vh="V" pts_to="8" pts_ch2="11" pts_paint="18" pts_fastb="0" pts_bench="0" ties="0" leads="1" poss_count="0" poss_time="0" score_count="12" score_time="3908" large_lead="3" large_lead_t="3rd-00:19"/>  
+      <special vh="H" pts_to="2" pts_ch2="0" pts_paint="2" pts_fastb="0" pts_bench="1" ties="0" leads="0" poss_count="0" poss_time="0" score_count="5" score_time="2118" large_lead="11" large_lead_t="3rd-09:54"/>  
+      <summary vh="V" fgm="10" fga="22" fgm3="1" fga3="8" ftm="1" fta="1" blk="0" stl="4" ast="3" oreb="6" dreb="5" treb="11" pf="3" tf="0" to="5"/>  
+      <summary vh="H" fgm="2" fga="17" fgm3="1" fga3="10" ftm="3" fta="4" blk="0" stl="1" ast="1" oreb="2" dreb="5" treb="7" pf="2" tf="0" to="7"/>  
+      <play vh="V" time="09:54" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="09:54" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="09:41" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="GOOD" type="3PTR" vscore="39" hscore="47"/>  
+      <play vh="V" time="09:41" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="ASSIST"/>  
+      <play vh="H" time="09:16" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="GOOD" type="3PTR" vscore="39" hscore="50"/>  
+      <play vh="H" time="09:08" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="FOUL"/>  
+      <play vh="V" time="08:58" uni="11" team="SAINTE-F" checkname=",TRESOR" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="08:58" uni="TM" team="AHUNTSIC" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="08:56" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="FOUL"/>  
+      <play vh="H" time="08:33" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="08:33" uni="TM" team="AHUNTSIC" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="08:31" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="SUB" type="IN"/>  
+      <play vh="H" time="08:31" uni="9" team="AHUNTSIC" checkname="ASLAMI,ADAM EL" action="SUB" type="OUT"/>  
+      <play vh="H" time="08:19" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="TURNOVER"/>  
+      <play vh="V" time="08:14" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="STEAL"/>  
+      <play vh="V" time="08:14" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="GOOD" type="LAYUP" paint="Y" vscore="41" hscore="50"/>  
+      <play vh="V" time="08:14" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="ASSIST"/>  
+      <play vh="V" time="08:14" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="FOUL"/>  
+      <play vh="H" time="08:14" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="GOOD" type="FT" vscore="41" hscore="51"/>  
+      <play vh="H" time="08:14" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="GOOD" type="FT" vscore="41" hscore="52"/>  
+      <play vh="H" time="08:14" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="SUB" type="IN"/>  
+      <play vh="H" time="08:14" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="SUB" type="OUT"/>  
+      <play vh="V" time="08:00" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="MISS" type="3PTR"/>  
+      <play vh="H" time="08:00" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="07:50" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="MISS" type="3PTR"/>  
+      <play vh="H" time="07:50" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="07:36" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="TURNOVER"/>  
+      <play vh="V" time="07:32" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="MISS" type="3PTR"/>  
+      <play vh="V" time="07:32" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="07:29" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="GOOD" type="LAYUP" paint="Y" vscore="43" hscore="52"/>  
+      <play vh="V" time="07:29" uni="4" team="SAINTE-F" checkname=",HAROLD KURTIS" action="SUB" type="IN"/>  
+      <play vh="V" time="07:29" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="SUB" type="OUT"/>  
+      <play vh="V" time="07:14" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="07:14" uni="4" team="SAINTE-F" checkname=",HAROLD KURTIS" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="07:08" uni="4" team="SAINTE-F" checkname=",HAROLD KURTIS" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="07:08" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="06:58" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="TURNOVER"/>  
+      <play vh="V" time="06:57" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="STEAL"/>  
+      <play vh="V" time="06:52" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="GOOD" type="LAYUP" paint="Y" vscore="45" hscore="52"/>  
+      <play vh="H" time="06:52" uni="TM" team="AHUNTSIC" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="H" time="06:43" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="MISS" type="3PTR"/>  
+      <play vh="H" time="06:43" uni="TM" team="AHUNTSIC" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="06:27" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="MISS" type="3PTR"/>  
+      <play vh="V" time="06:27" uni="TM" team="SAINTE-F" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="06:24" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="FOUL"/>  
+      <play vh="V" time="06:24" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="GOOD" type="FT" vscore="46" hscore="52"/>  
+      <play vh="V" time="06:18" uni="11" team="SAINTE-F" checkname=",TRESOR" action="TURNOVER"/>  
+      <play vh="H" time="06:07" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="MISS" type="3PTR"/>  
+      <play vh="V" time="06:07" uni="TM" team="SAINTE-F" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="05:46" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="GOOD" type="LAYUP" paint="Y" vscore="48" hscore="52"/>  
+      <play vh="V" time="05:46" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="ASSIST"/>  
+      <play vh="H" time="05:32" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="TURNOVER"/>  
+      <play vh="V" time="05:29" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="TURNOVER"/>  
+      <play vh="H" time="05:29" uni="5" team="AHUNTSIC" checkname="MWAMBA,DANIEL KALONGA" action="SUB" type="IN"/>  
+      <play vh="H" time="05:29" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="SUB" type="IN"/>  
+      <play vh="H" time="05:29" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:29" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:17" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="MISS" type="3PTR"/>  
+      <play vh="V" time="05:17" uni="TM" team="SAINTE-F" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="05:14" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="05:14" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:09" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="FOUL"/>  
+      <play vh="H" time="05:09" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="GOOD" type="FT" vscore="48" hscore="53"/>  
+      <play vh="H" time="05:09" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="MISS" type="FT"/>  
+      <play vh="V" time="05:09" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="04:57" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="MISS" type="3PTR"/>  
+      <play vh="V" time="04:57" uni="11" team="SAINTE-F" checkname=",TRESOR" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="04:55" uni="11" team="SAINTE-F" checkname=",TRESOR" action="GOOD" type="LAYUP" paint="Y" vscore="50" hscore="53"/>  
+      <play vh="H" time="04:41" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="04:41" uni="11" team="SAINTE-F" checkname=",TRESOR" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="04:30" uni="11" team="SAINTE-F" checkname=",TRESOR" action="TURNOVER"/>  
+      <play vh="H" time="04:29" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="STEAL"/>  
+      <play vh="H" time="04:25" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="GOOD" type="LAYUP" paint="Y" vscore="50" hscore="55"/>  
+      <play vh="H" time="04:25" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="ASSIST"/>  
+      <play vh="V" time="04:22" uni="7" team="SAINTE-F" checkname=",WILLIAM" action="SUB" type="IN"/>  
+      <play vh="V" time="04:22" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="SUB" type="IN"/>  
+      <play vh="V" time="04:22" uni="3" team="SAINTE-F" checkname=",RAPHAEL KASIBA" action="SUB" type="IN"/>  
+      <play vh="V" time="04:22" uni="4" team="SAINTE-F" checkname=",HAROLD KURTIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:22" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:22" uni="11" team="SAINTE-F" checkname=",TRESOR" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:02" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="MISS" type="3PTR"/>  
+      <play vh="H" time="04:02" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="03:59" uni="5" team="AHUNTSIC" checkname="MWAMBA,DANIEL KALONGA" action="TURNOVER"/>  
+      <play vh="V" time="03:59" uni="TM" team="SAINTE-F" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="03:17" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="TURNOVER"/>  
+      <play vh="H" time="03:08" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="03:08" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="03:01" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="GOOD" type="LAYUP" paint="Y" vscore="52" hscore="55"/>  
+      <play vh="H" time="02:38" uni="18" team="AHUNTSIC" checkname="MICHAUD,JUVESNY VILAIRE" action="MISS" type="3PTR"/>  
+      <play vh="H" time="02:38" uni="TM" team="AHUNTSIC" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="02:36" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="MISS" type="3PTR"/>  
+      <play vh="V" time="02:36" uni="TM" team="SAINTE-F" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="02:36" uni="2" team="SAINTE-F" checkname=",ALPHA SADATE" action="SUB" type="IN"/>  
+      <play vh="V" time="02:36" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:23" uni="7" team="SAINTE-F" checkname=",WILLIAM" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="02:23" uni="18" team="AHUNTSIC" checkname="MICHAUD,JUVESNY VILAIRE" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="02:13" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="TURNOVER"/>  
+      <play vh="V" time="02:10" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="STEAL"/>  
+      <play vh="V" time="01:59" uni="7" team="SAINTE-F" checkname=",WILLIAM" action="TURNOVER"/>  
+      <play vh="H" time="01:59" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="MISS" type="3PTR"/>  
+      <play vh="V" time="01:59" uni="11" team="SAINTE-F" checkname=",TRESOR" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:59" uni="2" team="SAINTE-F" checkname=",ALPHA SADATE" action="MISS" type="3PTR"/>  
+      <play vh="V" time="01:59" uni="11" team="SAINTE-F" checkname=",TRESOR" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="01:59" uni="11" team="SAINTE-F" checkname=",TRESOR" action="SUB" type="IN"/>  
+      <play vh="V" time="01:59" uni="7" team="SAINTE-F" checkname=",WILLIAM" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:59" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="SUB" type="IN"/>  
+      <play vh="H" time="01:59" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="SUB" type="OUT"/>  
+      <play vh="V" time="01:58" uni="11" team="SAINTE-F" checkname=",TRESOR" action="GOOD" type="LAYUP" paint="Y" vscore="54" hscore="55"/>  
+      <play vh="H" time="01:47" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="SUB" type="IN"/>  
+      <play vh="H" time="01:47" uni="9" team="AHUNTSIC" checkname="ASLAMI,ADAM EL" action="SUB" type="IN"/>  
+      <play vh="H" time="01:47" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="H" time="01:47" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:47" uni="13" team="AHUNTSIC" checkname="ANOVIL,CHRISS-MATTÉO" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:47" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:42" uni="18" team="AHUNTSIC" checkname="MICHAUD,JUVESNY VILAIRE" action="MISS" type="3PTR"/>  
+      <play vh="H" time="00:42" uni="TM" team="AHUNTSIC" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="00:41" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="00:41" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="00:38" uni="3" team="SAINTE-F" checkname=",RAPHAEL KASIBA" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="00:38" uni="11" team="SAINTE-F" checkname=",TRESOR" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="00:35" uni="11" team="SAINTE-F" checkname=",TRESOR" action="GOOD" type="LAYUP" paint="Y" vscore="56" hscore="55"/>  
+      <play vh="H" time="00:22" uni="9" team="AHUNTSIC" checkname="ASLAMI,ADAM EL" action="TURNOVER"/>  
+      <play vh="V" time="00:21" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="STEAL"/>  
+      <play vh="V" time="00:19" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="GOOD" type="DUNK" paint="Y" vscore="58" hscore="55"/>  
+      <play vh="H" time="00:10" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="00:10" uni="9" team="AHUNTSIC" checkname="ASLAMI,ADAM EL" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="00:05" uni="9" team="AHUNTSIC" checkname="ASLAMI,ADAM EL" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="00:05" uni="TM" team="SAINTE-F" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <clock time="00:00"/> 
+    </period>  
+    <period number="4" time="10:00"> 
+      <special vh="V" pts_to="2" pts_ch2="0" pts_paint="10" pts_fastb="0" pts_bench="2" ties="0" leads="0" poss_count="0" poss_time="0" score_count="8" score_time="2544" large_lead="5" large_lead_t="4th-09:52"/>  
+      <special vh="H" pts_to="7" pts_ch2="5" pts_paint="12" pts_fastb="0" pts_bench="6" ties="2" leads="1" poss_count="0" poss_time="0" score_count="14" score_time="4228" large_lead="7" large_lead_t="4th-04:24"/>  
+      <summary vh="V" fgm="7" fga="15" fgm3="2" fga3="7" ftm="1" fta="3" blk="2" stl="2" ast="2" oreb="1" dreb="3" treb="4" pf="7" tf="0" to="7"/>  
+      <summary vh="H" fgm="7" fga="17" fgm3="1" fga3="6" ftm="8" fta="12" blk="1" stl="1" ast="3" oreb="6" dreb="7" treb="13" pf="3" tf="0" to="4"/>  
+      <play vh="H" time="09:55" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="TURNOVER"/>  
+      <play vh="V" time="09:54" uni="3" team="SAINTE-F" checkname=",RAPHAEL KASIBA" action="STEAL"/>  
+      <play vh="V" time="09:52" uni="3" team="SAINTE-F" checkname=",RAPHAEL KASIBA" action="GOOD" type="LAYUP" paint="Y" vscore="60" hscore="55"/>  
+      <play vh="H" time="09:49" uni="5" team="AHUNTSIC" checkname="MWAMBA,DANIEL KALONGA" action="SUB" type="IN"/>  
+      <play vh="H" time="09:49" uni="4" team="AHUNTSIC" checkname="SAMSON,ANTOINE" action="SUB" type="OUT"/>  
+      <play vh="H" time="09:29" uni="5" team="AHUNTSIC" checkname="MWAMBA,DANIEL KALONGA" action="MISS" type="3PTR"/>  
+      <play vh="V" time="09:29" uni="TM" team="SAINTE-F" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="09:12" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="MISS" type="3PTR"/>  
+      <play vh="V" time="09:12" uni="TM" team="SAINTE-F" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="08:48" uni="5" team="AHUNTSIC" checkname="MWAMBA,DANIEL KALONGA" action="MISS" type="3PTR"/>  
+      <play vh="H" time="08:48" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="08:47" uni="5" team="AHUNTSIC" checkname="MWAMBA,DANIEL KALONGA" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="08:47" uni="11" team="SAINTE-F" checkname=",TRESOR" action="BLOCK"/>  
+      <play vh="H" time="08:47" uni="TM" team="AHUNTSIC" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="08:47" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="GOOD" type="LAYUP" paint="Y" vscore="60" hscore="57"/>  
+      <play vh="H" time="08:45" uni="5" team="AHUNTSIC" checkname="MWAMBA,DANIEL KALONGA" action="ASSIST"/>  
+      <play vh="V" time="08:34" uni="11" team="SAINTE-F" checkname=",TRESOR" action="TURNOVER"/>  
+      <play vh="V" time="08:34" uni="11" team="SAINTE-F" checkname=",TRESOR" action="FOUL"/>  
+      <play vh="H" time="08:34" uni="18" team="AHUNTSIC" checkname="MICHAUD,JUVESNY VILAIRE" action="MISS" type="FT"/>  
+      <play vh="H" time="08:34" uni="18" team="AHUNTSIC" checkname="MICHAUD,JUVESNY VILAIRE" action="MISS" type="FT"/>  
+      <play vh="H" time="08:34" uni="18" team="AHUNTSIC" checkname="MICHAUD,JUVESNY VILAIRE" action="SUB" type="IN"/>  
+      <play vh="H" time="08:34" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="SUB" type="OUT"/>  
+      <play vh="V" time="08:23" uni="3" team="SAINTE-F" checkname=",RAPHAEL KASIBA" action="SUB" type="IN"/>  
+      <play vh="V" time="08:23" uni="2" team="SAINTE-F" checkname=",ALPHA SADATE" action="SUB" type="IN"/>  
+      <play vh="V" time="08:23" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="08:23" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="SUB" type="OUT"/>  
+      <play vh="V" time="08:14" uni="2" team="SAINTE-F" checkname=",ALPHA SADATE" action="TURNOVER"/>  
+      <play vh="H" time="07:55" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="07:55" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="07:45" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="GOOD" type="LAYUP" paint="Y" vscore="62" hscore="57"/>  
+      <play vh="H" time="07:45" uni="9" team="AHUNTSIC" checkname="ASLAMI,ADAM EL" action="FOUL"/>  
+      <play vh="V" time="07:45" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="MISS" type="FT"/>  
+      <play vh="V" time="07:45" uni="11" team="SAINTE-F" checkname=",TRESOR" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="07:43" uni="11" team="SAINTE-F" checkname=",TRESOR" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="07:43" uni="5" team="AHUNTSIC" checkname="MWAMBA,DANIEL KALONGA" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="07:37" uni="5" team="AHUNTSIC" checkname="MWAMBA,DANIEL KALONGA" action="TURNOVER"/>  
+      <play vh="V" time="07:35" uni="2" team="SAINTE-F" checkname=",ALPHA SADATE" action="STEAL"/>  
+      <play vh="V" time="07:23" uni="11" team="SAINTE-F" checkname=",TRESOR" action="MISS" type="3PTR"/>  
+      <play vh="H" time="07:23" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="07:11" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="SUB" type="IN"/>  
+      <play vh="H" time="07:11" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="SUB" type="IN"/>  
+      <play vh="H" time="07:11" uni="9" team="AHUNTSIC" checkname="ASLAMI,ADAM EL" action="SUB" type="OUT"/>  
+      <play vh="H" time="07:11" uni="5" team="AHUNTSIC" checkname="MWAMBA,DANIEL KALONGA" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:48" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="06:48" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="06:46" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="GOOD" type="LAYUP" paint="Y" vscore="62" hscore="59"/>  
+      <play vh="V" time="06:44" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="TURNOVER"/>  
+      <play vh="H" time="06:44" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="STEAL"/>  
+      <play vh="V" time="06:44" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="FOUL"/>  
+      <play vh="H" time="06:44" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="GOOD" type="FT" vscore="62" hscore="60"/>  
+      <play vh="H" time="06:44" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="GOOD" type="FT" vscore="62" hscore="61"/>  
+      <play vh="V" time="06:44" uni="7" team="SAINTE-F" checkname=",WILLIAM" action="SUB" type="IN"/>  
+      <play vh="V" time="06:44" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="SUB" type="IN"/>  
+      <play vh="V" time="06:44" uni="2" team="SAINTE-F" checkname=",ALPHA SADATE" action="SUB" type="OUT"/>  
+      <play vh="V" time="06:44" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:34" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="FOUL"/>  
+      <play vh="V" time="06:34" uni="11" team="SAINTE-F" checkname=",TRESOR" action="GOOD" type="FT" vscore="63" hscore="61"/>  
+      <play vh="V" time="06:34" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="MISS" type="3PTR"/>  
+      <play vh="H" time="06:34" uni="18" team="AHUNTSIC" checkname="MICHAUD,JUVESNY VILAIRE" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="06:33" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="MISS" type="3PTR"/>  
+      <play vh="H" time="06:33" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="06:33" uni="11" team="SAINTE-F" checkname=",TRESOR" action="FOUL"/>  
+      <play vh="H" time="06:33" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="GOOD" type="FT" vscore="63" hscore="62"/>  
+      <play vh="H" time="06:33" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="GOOD" type="FT" vscore="63" hscore="63"/>  
+      <play vh="V" time="06:23" uni="12" team="SAINTE-F" checkname=",ALMAMY BOB" action="TURNOVER"/>  
+      <play vh="V" time="05:59" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="GOOD" type="LAYUP" paint="Y" vscore="65" hscore="63"/>  
+      <play vh="H" time="05:47" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="GOOD" type="LAYUP" paint="Y" vscore="65" hscore="65"/>  
+      <play vh="V" time="05:42" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="TURNOVER"/>  
+      <play vh="H" time="05:38" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="GOOD" type="LAYUP" paint="Y" vscore="65" hscore="67"/>  
+      <play vh="V" time="05:35" uni="TM" team="SAINTE-F" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="05:30" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="TURNOVER"/>  
+      <play vh="V" time="05:18" uni="3" team="SAINTE-F" checkname=",RAPHAEL KASIBA" action="FOUL"/>  
+      <play vh="H" time="05:16" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="GOOD" type="3PTR" vscore="65" hscore="70"/>  
+      <play vh="H" time="05:04" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="TURNOVER"/>  
+      <play vh="V" time="05:04" uni="2" team="SAINTE-F" checkname=",ALPHA SADATE" action="TURNOVER"/>  
+      <play vh="V" time="04:59" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="SUB" type="IN"/>  
+      <play vh="V" time="04:59" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="SUB" type="IN"/>  
+      <play vh="V" time="04:59" uni="4" team="SAINTE-F" checkname=",HAROLD KURTIS" action="SUB" type="IN"/>  
+      <play vh="V" time="04:59" uni="7" team="SAINTE-F" checkname=",WILLIAM" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:59" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:59" uni="11" team="SAINTE-F" checkname=",TRESOR" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:33" uni="3" team="SAINTE-F" checkname=",RAPHAEL KASIBA" action="MISS" type="3PTR"/>  
+      <play vh="H" time="04:33" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="04:24" uni="18" team="AHUNTSIC" checkname="MICHAUD,JUVESNY VILAIRE" action="GOOD" type="LAYUP" paint="Y" vscore="65" hscore="72"/>  
+      <play vh="H" time="04:24" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="ASSIST"/>  
+      <play vh="V" time="04:02" uni="11" team="SAINTE-F" checkname=",TRESOR" action="GOOD" type="LAYUP" paint="Y" vscore="67" hscore="72"/>  
+      <play vh="V" time="04:02" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="ASSIST"/>  
+      <play vh="H" time="03:51" uni="8" team="AHUNTSIC" checkname="DADIÉ,CHRIST EMMANUEL" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="03:51" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="03:49" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="03:49" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="03:49" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="FOUL"/>  
+      <play vh="H" time="03:49" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="MISS" type="FT"/>  
+      <play vh="H" time="03:49" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="GOOD" type="FT" vscore="67" hscore="73"/>  
+      <play vh="V" time="03:49" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="SUB" type="IN"/>  
+      <play vh="V" time="03:49" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:42" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="GOOD" type="3PTR" vscore="70" hscore="73"/>  
+      <play vh="V" time="03:42" uni="3" team="SAINTE-F" checkname=",RAPHAEL KASIBA" action="ASSIST"/>  
+      <play vh="H" time="03:29" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="GOOD" type="DUNK" paint="Y" vscore="70" hscore="75"/>  
+      <play vh="H" time="03:29" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="ASSIST"/>  
+      <play vh="V" time="03:14" uni="11" team="SAINTE-F" checkname=",TRESOR" action="GOOD" type="LAYUP" paint="Y" vscore="72" hscore="75"/>  
+      <play vh="H" time="03:14" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="FOUL"/>  
+      <play vh="V" time="03:14" uni="11" team="SAINTE-F" checkname=",TRESOR" action="MISS" type="FT"/>  
+      <play vh="H" time="03:14" uni="18" team="AHUNTSIC" checkname="MICHAUD,JUVESNY VILAIRE" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="03:13" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="TURNOVER"/>  
+      <play vh="V" time="02:01" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="02:01" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="BLOCK"/>  
+      <play vh="H" time="02:01" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="01:49" uni="TM" team="AHUNTSIC" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="H" time="01:45" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="01:45" uni="11" team="SAINTE-F" checkname=",TRESOR" action="BLOCK"/>  
+      <play vh="H" time="01:45" uni="15" team="AHUNTSIC" checkname="CORNEAU,NICOLAS" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="01:39" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="01:39" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:21" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="01:21" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:19" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="FOUL"/>  
+      <play vh="H" time="01:19" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="GOOD" type="FT" vscore="72" hscore="76"/>  
+      <play vh="H" time="01:19" uni="12" team="AHUNTSIC" checkname="VILNA,JOSE FRANCISCO" action="MISS" type="FT"/>  
+      <play vh="V" time="01:19" uni="10" team="SAINTE-F" checkname=",NICK ILUANGA" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:19" uni="8" team="SAINTE-F" checkname=",FRANCIS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="01:19" uni="TM" team="SAINTE-F" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="01:17" uni="TM" team="SAINTE-F" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="01:16" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="GOOD" type="3PTR" vscore="75" hscore="76"/>  
+      <play vh="V" time="00:32" uni="6" team="SAINTE-F" checkname=",ÉDOUARD" action="FOUL"/>  
+      <play vh="H" time="00:32" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="GOOD" type="FT" vscore="75" hscore="77"/>  
+      <play vh="H" time="00:32" uni="6" team="AHUNTSIC" checkname="AMURI,RAPHAËL" action="GOOD" type="FT" vscore="75" hscore="78"/>  
+      <play vh="V" time="00:32" uni="11" team="SAINTE-F" checkname=",TRESOR" action="SUB" type="IN"/>  
+      <play vh="V" time="00:32" uni="14" team="SAINTE-F" checkname=",ALDRICK" action="SUB" type="IN"/>  
+      <play vh="V" time="00:32" uni="4" team="SAINTE-F" checkname=",HAROLD KURTIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:32" uni="3" team="SAINTE-F" checkname=",RAPHAEL KASIBA" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:01" uni="TM" team="SAINTE-F" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="H" time="00:01" uni="TM" team="AHUNTSIC" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <clock time="00:00"/> 
+    </period> 
+  </plays> 
+</bbgame>

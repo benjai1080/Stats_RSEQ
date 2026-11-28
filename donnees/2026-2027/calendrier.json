@@ -387,7 +387,7 @@
    "lieu": "Collège Jean-de-Brébeuf",
    "pointage": [
     45,
-    95
+    96
    ],
    "prolongation": false,
    "fichier": "2026-M26.xml"
@@ -505,7 +505,10 @@
    "visiteur": "John Abbott",
    "receveur": "Jean-de-Brébeuf",
    "lieu": "Collège Jean-de-Brébeuf",
-   "pointage": null,
+   "pointage": [
+    56,
+    87
+   ],
    "prolongation": false,
    "fichier": "2026-M34.xml"
   },
@@ -517,7 +520,10 @@
    "visiteur": "Montmorency",
    "receveur": "Thetford",
    "lieu": "Cégep de Thetford",
-   "pointage": null,
+   "pointage": [
+    71,
+    52
+   ],
    "prolongation": false,
    "fichier": "2026-M35.xml"
   },
@@ -529,7 +535,10 @@
    "visiteur": "Sherbrooke",
    "receveur": "Ch.-St-Lambert",
    "lieu": "Coll. Champlain Saint-Lambert",
-   "pointage": null,
+   "pointage": [
+    68,
+    98
+   ],
    "prolongation": false,
    "fichier": "2026-M36.xml"
   },
@@ -541,7 +550,10 @@
    "visiteur": "Édouard-Montpetit",
    "receveur": "Dawson",
    "lieu": "Collège Dawson",
-   "pointage": null,
+   "pointage": [
+    73,
+    80
+   ],
    "prolongation": false,
    "fichier": "2026-M37.xml"
   },
@@ -553,7 +565,10 @@
    "visiteur": "Sainte-Foy",
    "receveur": "Ahuntsic",
    "lieu": "Collège Ahuntsic",
-   "pointage": null,
+   "pointage": [
+    75,
+    78
+   ],
    "prolongation": false,
    "fichier": "2026-M38.xml"
   },
@@ -565,7 +580,10 @@
    "visiteur": "Vanier",
    "receveur": "Outaouais",
    "lieu": "Cégep de l'Outaouais",
-   "pointage": null,
+   "pointage": [
+    88,
+    62
+   ],
    "prolongation": false,
    "fichier": "2026-M39.xml"
   },

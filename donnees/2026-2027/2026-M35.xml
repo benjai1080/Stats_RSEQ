@@ -1,0 +1,728 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bbgame source="PrestoSports" version="7.25.0" generated="11/27/2026"> 
+  <venue gameid="" visid="MOMO" visname="Collège Montmorency" homeid="THE" homename="Cégep de Thetford" date="11/27/2026" location="Thetford Mines, QC (CAPS)" time="07:30 PM" start="07:30 PM" end="09:05 PM" duration="01:35" delay="" attend="42" schednote="" leaguegame="Y" neutralgame="N" postseason="N"> 
+    <officials text="Greg Southward, Brent Loach, Dany Raschella"/>  
+    <notes/>  
+    <rules prds="4" minutes="10" minutesot="5" fouls="5" qh="Q" overtimeType="OT"/> 
+  </venue>  
+  <status complete="Y" running="F" period="4"/>  
+  <team vh="V" id="MOMO" name="Collège Montmorency" code="CCAA107" record="5-1, 5-1"> 
+    <linescore line="23,16,14,18" score="71"> 
+      <lineprd prd="1" score="23"/>  
+      <lineprd prd="2" score="16"/>  
+      <lineprd prd="3" score="14"/>  
+      <lineprd prd="4" score="18"/> 
+    </linescore>  
+    <totals> 
+      <stats fgm="31" fga="72" fgm3="4" fga3="20" ftm="5" fta="10" tp="71" blk="4" stl="3" ast="20" min="200" oreb="19" dreb="31" treb="50" pf="16" tf="0" to="16" dq="0" deadball="4,0" fgpct="43.1" fg3pct="20.0" ftpct="50.0"/>  
+      <special vh="V" pts_to="28" pts_ch2="22" pts_paint="44" pts_fastb="6" pts_bench="22" ties="0" leads="2" poss_count="0" poss_time="0" score_count="0" score_time="0" large_lead="21" large_lead_t="4th-00:57"/> 
+    </totals>  
+    <player uni="00" code="00" name="Nicolas Guay-Paquet" checkname="GUAY-PAQUET,NICOLAS" gp="1" playerId="so1md9i6zc2b9c6p"> 
+      <stats oreb="1" dreb="0" treb="1" pf="1" tf="0" to="0" tp="4" fgm="2" fga="7" fgm3="0" fga3="2" ftm="0" fta="0" blk="1" stl="0" ast="1" min="12"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="1" stl="0" ast="1" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="5" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="4" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="01" code="01" name="Mohamed Takrouni" checkname="TAKROUNI,MOHAMED" gp="1" playerId="uiy0oqcf30ansvjk"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="0"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="02" code="02" name="Batiste Percher" checkname="PERCHER,BATISTE" gp="1" playerId="189iy1zu6gq7yvs0"> 
+      <stats oreb="1" dreb="0" treb="1" pf="1" tf="0" to="2" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="2" blk="0" stl="0" ast="3" min="11"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="2" min="3" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="2" tp="0" blk="0" stl="0" ast="0" min="3" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="03" code="03" name="Tristan Houle" checkname="HOULE,TRISTAN" gp="1" playerId="v7daxgm2o3fp9e6w"> 
+      <stats oreb="0" dreb="2" treb="2" pf="0" tf="0" to="1" tp="6" fgm="2" fga="8" fgm3="2" fga3="6" ftm="0" fta="0" blk="0" stl="0" ast="1" min="13"/>  
+      <statsbyprd prd="1" fgm="2" fga="3" fgm3="2" fga3="2" ftm="0" fta="0" tp="6" blk="0" stl="0" ast="1" min="4" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="2" fgm3="0" fga3="2" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="04" code="04" name="Joel Shakamay" checkname="SHAKAMAY,JOEL" gp="1" playerId="0d1ncuvrqexrp0m6"> 
+      <stats oreb="1" dreb="0" treb="1" pf="1" tf="0" to="1" tp="2" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" blk="1" stl="0" ast="1" min="12"/>  
+      <statsbyprd prd="1" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="1" stl="0" ast="0" min="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="5" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="05" code="05" name="Naythan Sincere" checkname="SINCERE,NAYTHAN" gp="1" gs="1" pos="*" oncourt="Y" playerId="t9fj488e5ehloa9t"> 
+      <stats oreb="1" dreb="2" treb="3" pf="2" tf="0" to="2" tp="6" fgm="3" fga="7" fgm3="0" fga3="1" ftm="0" fta="0" blk="0" stl="0" ast="3" min="29"/>  
+      <statsbyprd prd="1" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="8" oreb="1" dreb="2" treb="3" pf="0" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="3" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="7" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="2" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="1" min="9" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="06" code="06" name="Mathis Beauchamp" checkname="BEAUCHAMP,MATHIS" gp="1" gs="1" pos="*" oncourt="Y" playerId="63axxb54swc349hk"> 
+      <stats oreb="4" dreb="5" treb="9" pf="4" tf="0" to="0" tp="17" fgm="8" fga="17" fgm3="1" fga3="4" ftm="0" fta="0" blk="0" stl="2" ast="4" min="30"/>  
+      <statsbyprd prd="1" fgm="2" fga="5" fgm3="0" fga3="1" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="0" min="6" oreb="1" dreb="0" treb="1" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="3" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="8" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="4" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="9" oreb="1" dreb="1" treb="2" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="4" fga="5" fgm3="1" fga3="2" ftm="0" fta="0" tp="9" blk="0" stl="2" ast="2" min="7" oreb="1" dreb="3" treb="4" pf="2" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="08" code="08" name="Benjamin Grahic" checkname="GRAHIC,BENJAMIN" gp="1" gs="1" pos="*" oncourt="Y" playerId="0ykytamhinpf43e4"> 
+      <stats oreb="2" dreb="8" treb="10" pf="2" tf="0" to="3" tp="13" fgm="5" fga="10" fgm3="0" fga3="0" ftm="3" fta="6" blk="1" stl="0" ast="4" min="26"/>  
+      <statsbyprd prd="1" fgm="3" fga="6" fgm3="0" fga3="0" ftm="0" fta="0" tp="6" blk="1" stl="0" ast="1" min="7" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="2" fga="2" fgm3="0" fga3="0" ftm="0" fta="2" tp="4" blk="0" stl="0" ast="1" min="6" oreb="0" dreb="3" treb="3" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="7" oreb="1" dreb="2" treb="3" pf="1" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="2" fgm3="0" fga3="0" ftm="3" fta="4" tp="3" blk="0" stl="0" ast="1" min="6" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="09" code="09" name="Trully Madimba" checkname="MADIMBA,TRULLY" gp="1" playerId="ywvkjfgq4ty0ekxi"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="0"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="11" code="11" name="Arie Mugisha" checkname="MUGISHA,ARIE" gp="1" playerId="3xut5qcz2yu3x9yt"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="0"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="12" code="12" name="John Devalis" checkname="DEVALIS,JOHN" gp="1" gs="1" pos="*" oncourt="Y" playerId="padw9vd0qt4gv9uy"> 
+      <stats oreb="3" dreb="8" treb="11" pf="2" tf="0" to="3" tp="6" fgm="3" fga="10" fgm3="0" fga3="2" ftm="0" fta="0" blk="1" stl="0" ast="0" min="25"/>  
+      <statsbyprd prd="1" fgm="0" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="1" stl="0" ast="0" min="7" oreb="1" dreb="5" treb="6" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="2" fga="4" fgm3="0" fga3="1" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="0" min="7" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="4" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="10" oreb="1" dreb="2" treb="3" pf="0" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="13" code="13" name="Isaac Riahi" checkname="RIAHI,ISAAC" gp="1" gs="1" pos="*" oncourt="Y" playerId="bfk32vyrqttsz45b"> 
+      <stats oreb="1" dreb="2" treb="3" pf="3" tf="0" to="1" tp="7" fgm="2" fga="7" fgm3="1" fga3="5" ftm="2" fta="2" blk="0" stl="1" ast="1" min="28"/>  
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="1" fga3="2" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="7" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="6" oreb="0" dreb="1" treb="1" pf="2" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="3" fgm3="0" fga3="2" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="1" min="9" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="2" fgm3="0" fga3="1" ftm="2" fta="2" tp="4" blk="0" stl="0" ast="0" min="6" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="24" code="24" name="Cedric Kalombo" checkname="KALOMBO,CEDRIC" gp="1" playerId="3wqdnf9jxhpcjuk3"> 
+      <stats oreb="1" dreb="3" treb="4" pf="0" tf="0" to="0" tp="10" fgm="5" fga="5" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="2" min="14"/>  
+      <statsbyprd prd="1" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="3" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" tp="6" blk="0" stl="0" ast="0" min="4" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="3" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="4" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="TM" code="TM" name="Team" checkname="TEAM" gp="1" playerId=""> 
+      <stats oreb="4" dreb="1" treb="5" pf="0" tf="0" to="3" tp="0"/>  
+      <statsbyprd prd="1" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="3" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="4" oreb="3" dreb="0" treb="3" pf="0" tf="0" to="3" tp="0" dq="0"/> 
+    </player> 
+  </team>  
+  <team vh="H" id="THE" name="Cégep de Thetford" code="CCAA153" record="4-3, 4-3"> 
+    <linescore line="11,12,19,10" score="52"> 
+      <lineprd prd="1" score="11"/>  
+      <lineprd prd="2" score="12"/>  
+      <lineprd prd="3" score="19"/>  
+      <lineprd prd="4" score="10"/> 
+    </linescore>  
+    <totals> 
+      <stats fgm="21" fga="58" fgm3="5" fga3="18" ftm="5" fta="13" tp="52" blk="2" stl="6" ast="13" min="201" oreb="8" dreb="22" treb="30" pf="13" tf="0" to="19" dq="0" deadball="6,0" fgpct="36.2" fg3pct="27.8" ftpct="38.5"/>  
+      <special vh="H" pts_to="12" pts_ch2="4" pts_paint="26" pts_fastb="0" pts_bench="11" ties="0" leads="1" poss_count="0" poss_time="0" score_count="0" score_time="0" large_lead="4" large_lead_t="1st-08:38"/> 
+    </totals>  
+    <player uni="02" code="02" name="Belive Zouzou-Mpembe" checkname="ZOUZOU-MPEMBE,BELIVE" gp="1" gs="1" pos="*" oncourt="Y" playerId="ljvn6348nkr3fwrb"> 
+      <stats oreb="1" dreb="2" treb="3" pf="1" tf="0" to="2" tp="12" fgm="4" fga="13" fgm3="2" fga3="6" ftm="2" fta="2" blk="0" stl="0" ast="2" min="36"/>  
+      <statsbyprd prd="1" fgm="1" fga="7" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="10" oreb="0" dreb="2" treb="2" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="1" fgm3="1" fga3="1" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="1" min="8" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="3" fgm3="1" fga3="3" ftm="2" fta="2" tp="5" blk="0" stl="0" ast="0" min="10" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="8" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="05" code="05" name="Gabriel Bouchard" checkname="BOUCHARD,GABRIEL" gp="1" gs="1" pos="*" playerId="iu5hfp4mi6wtqbtt"> 
+      <stats oreb="0" dreb="3" treb="3" pf="2" tf="0" to="2" tp="7" fgm="3" fga="4" fgm3="1" fga3="1" ftm="0" fta="2" blk="0" stl="0" ast="1" min="27"/>  
+      <statsbyprd prd="1" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="2" tp="2" blk="0" stl="0" ast="1" min="7" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="2" fgm3="1" fga3="1" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="7" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="6" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="7" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="06" code="06" name="Jeremie Gibon" checkname="GIBON,JEREMIE" gp="1" gs="1" pos="*" oncourt="Y" playerId="eseno555r4yjyu52"> 
+      <stats oreb="0" dreb="4" treb="4" pf="2" tf="0" to="2" tp="6" fgm="2" fga="11" fgm3="0" fga3="2" ftm="2" fta="4" blk="0" stl="3" ast="5" min="37"/>  
+      <statsbyprd prd="1" fgm="1" fga="3" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="2" ast="1" min="10" oreb="0" dreb="2" treb="2" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="2" tp="0" blk="0" stl="0" ast="2" min="9" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="5" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="1" ast="2" min="9" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="2" fgm3="0" fga3="0" ftm="2" fta="2" tp="2" blk="0" stl="0" ast="0" min="9" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="2" dq="0"/> 
+    </player>  
+    <player uni="07" code="07" name="Ismael Diallo" checkname="DIALLO,ISMAEL" gp="1" gs="1" pos="*" oncourt="Y" playerId="nty7w6pr0no4lpbt"> 
+      <stats oreb="2" dreb="1" treb="3" pf="2" tf="0" to="4" tp="6" fgm="2" fga="8" fgm3="1" fga3="5" ftm="1" fta="4" blk="0" stl="1" ast="3" min="36"/>  
+      <statsbyprd prd="1" fgm="0" fga="2" fgm3="0" fga3="1" ftm="1" fta="2" tp="1" blk="0" stl="1" ast="0" min="9" oreb="1" dreb="0" treb="1" pf="1" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="7" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="2" fgm3="1" fga3="2" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="2" min="10" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="2" tp="0" blk="0" stl="0" ast="1" min="10" oreb="1" dreb="1" treb="2" pf="1" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="08" code="08" name="Ismael (II) Diallo" checkname="DIALLO,ISMAEL (II)" gp="1" playerId="n6fv4zv65oxxrlic"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="0"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="11" code="11" name="Malik Amir Nagnin Ouattara" checkname="OUATTARA,MALIK AMIR NAGNIN" gp="1" oncourt="Y" playerId="um1p30ujnr0fapz8"> 
+      <stats oreb="1" dreb="5" treb="6" pf="3" tf="0" to="1" tp="11" fgm="5" fga="9" fgm3="1" fga3="4" ftm="0" fta="1" blk="0" stl="0" ast="0" min="29"/>  
+      <statsbyprd prd="1" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="9" oreb="0" dreb="4" treb="4" pf="2" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="3" fga="4" fgm3="1" fga3="2" ftm="0" fta="1" tp="7" blk="0" stl="0" ast="0" min="8" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="8" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="12" code="12" name="Logan Oluwafikunayomi Mogaji" checkname="MOGAJI,LOGAN OLUWAFIKUNAYOMI" gp="1" playerId="fjrnot87pfghmkg1"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="0"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="15" code="15" name="Louis Villiard" checkname="VILLIARD,LOUIS" gp="1" playerId="wl8vvzdindmvoesw"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="0"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="22" code="22" name="Cameron Mekou-Girard" checkname="MEKOU-GIRARD,CAMERON" gp="1" gs="1" pos="*" oncourt="Y" playerId="khl8sw1vvk2kmksg"> 
+      <stats oreb="2" dreb="5" treb="7" pf="3" tf="0" to="3" tp="10" fgm="5" fga="13" fgm3="0" fga3="0" ftm="0" fta="0" blk="2" stl="2" ast="2" min="36"/>  
+      <statsbyprd prd="1" fgm="1" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="1" ast="0" min="10" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="2" fga="4" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="1" ast="2" min="10" oreb="1" dreb="0" treb="1" pf="1" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="1" stl="0" ast="0" min="8" oreb="1" dreb="4" treb="5" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="4" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="1" stl="0" ast="0" min="8" oreb="0" dreb="1" treb="1" pf="2" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="TM" code="TM" name="Team" checkname="TEAM" gp="1" playerId=""> 
+      <stats oreb="2" dreb="2" treb="4" pf="0" tf="0" to="5" tp="0"/>  
+      <statsbyprd prd="1" oreb="2" dreb="0" treb="2" pf="0" tf="0" to="2" tp="0" dq="0"/>  
+      <statsbyprd prd="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="3" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="2" tp="0" dq="0"/>  
+      <statsbyprd prd="4" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" tp="0" dq="0"/> 
+    </player> 
+  </team>  
+  <plays format="tokens"> 
+    <period number="1" time="10:00"> 
+      <special vh="V" pts_to="10" pts_ch2="7" pts_paint="10" pts_fastb="2" pts_bench="10" ties="0" leads="2" poss_count="0" poss_time="0" score_count="10" score_time="2834" large_lead="12" large_lead_t="1st-00:51"/>  
+      <special vh="H" pts_to="0" pts_ch2="2" pts_paint="8" pts_fastb="0" pts_bench="2" ties="0" leads="1" poss_count="0" poss_time="0" score_count="6" score_time="2359" large_lead="4" large_lead_t="1st-08:38"/>  
+      <summary vh="V" fgm="10" fga="21" fgm3="3" fga3="5" ftm="0" fta="0" blk="4" stl="0" ast="6" oreb="4" dreb="10" treb="14" pf="3" tf="0" to="4"/>  
+      <summary vh="H" fgm="5" fga="17" fgm3="0" fga3="3" ftm="1" fta="4" blk="0" stl="4" ast="3" oreb="1" dreb="6" treb="7" pf="4" tf="0" to="4"/>  
+      <play vh="V" time="09:53" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="FOUL"/>  
+      <play vh="H" time="09:53" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="MISS" type="FT"/>  
+      <play vh="H" time="09:53" uni="TM" team="THE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="09:53" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="MISS" type="FT"/>  
+      <play vh="V" time="09:53" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="09:35" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="09:35" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="09:30" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="MISS" type="TIPIN"/>  
+      <play vh="H" time="09:30" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="09:18" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="GOOD" type="LAYUP" paint="Y" vscore="0" hscore="2"/>  
+      <play vh="H" time="09:02" uni="06" team="THE" checkname="GIBON,JEREMIE" action="FOUL"/>  
+      <play vh="V" time="08:53" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="08:53" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="08:38" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="GOOD" type="JUMPER" paint="Y" vscore="0" hscore="4"/>  
+      <play vh="H" time="08:38" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="ASSIST"/>  
+      <play vh="V" time="08:21" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="GOOD" type="3PTR" vscore="3" hscore="4"/>  
+      <play vh="V" time="08:21" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="ASSIST"/>  
+      <play vh="H" time="08:04" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="08:04" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="08:04" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="GOOD" type="LAYUP" paint="Y" vscore="5" hscore="4"/>  
+      <play vh="V" time="08:04" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="ASSIST"/>  
+      <play vh="H" time="07:54" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="GOOD" type="LAYUP" paint="Y" vscore="5" hscore="6"/>  
+      <play vh="H" time="07:54" uni="06" team="THE" checkname="GIBON,JEREMIE" action="ASSIST"/>  
+      <play vh="V" time="07:40" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="07:40" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="07:26" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="07:26" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="BLOCK"/>  
+      <play vh="V" time="07:26" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="07:20" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="7" hscore="6"/>  
+      <play vh="H" time="07:06" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="MISS" type="3PTR"/>  
+      <play vh="V" time="07:06" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="06:45" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="06:45" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="06:39" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="06:39" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="06:35" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="GOOD" type="TIPIN" paint="Y" vscore="9" hscore="6"/>  
+      <play vh="H" time="06:25" uni="06" team="THE" checkname="GIBON,JEREMIE" action="GOOD" type="JUMPER" vscore="9" hscore="8"/>  
+      <play vh="V" time="06:12" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="06:12" uni="06" team="THE" checkname="GIBON,JEREMIE" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="06:01" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="06:01" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:56" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="TURNOVER"/>  
+      <play vh="H" time="05:56" uni="06" team="THE" checkname="GIBON,JEREMIE" action="STEAL"/>  
+      <play vh="H" time="05:54" uni="06" team="THE" checkname="GIBON,JEREMIE" action="MISS" type="3PTR"/>  
+      <play vh="V" time="05:54" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:43" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="TURNOVER"/>  
+      <play vh="H" time="05:38" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="STEAL"/>  
+      <play vh="H" time="05:28" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="05:28" uni="TM" team="THE" checkname="TEAM" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="05:25" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="SUB" type="IN"/>  
+      <play vh="V" time="05:25" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="SUB" type="IN"/>  
+      <play vh="V" time="05:25" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:25" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:13" uni="TM" team="THE" checkname="TEAM" action="TURNOVER"/>  
+      <play vh="V" time="05:01" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="TURNOVER"/>  
+      <play vh="H" time="05:00" uni="06" team="THE" checkname="GIBON,JEREMIE" action="STEAL"/>  
+      <play vh="H" time="04:56" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="TURNOVER"/>  
+      <play vh="H" time="04:56" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="FOUL"/>  
+      <play vh="V" time="04:45" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="04:45" uni="TM" team="MOMO" checkname="TEAM" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="04:41" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="FOUL"/>  
+      <play vh="V" time="04:41" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="SUB" type="IN"/>  
+      <play vh="V" time="04:41" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:40" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="GOOD" type="3PTR" vscore="12" hscore="8"/>  
+      <play vh="V" time="04:40" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="ASSIST"/>  
+      <play vh="V" time="04:20" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="FOUL"/>  
+      <play vh="H" time="04:08" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="MISS" type="3PTR"/>  
+      <play vh="H" time="04:08" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="04:03" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="04:03" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="FOUL"/>  
+      <play vh="H" time="04:03" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="GOOD" type="FT" vscore="12" hscore="9"/>  
+      <play vh="H" time="04:03" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="MISS" type="FT"/>  
+      <play vh="V" time="04:03" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="JUMPER" vscore="14" hscore="9"/>  
+      <play vh="H" time="03:58" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="03:58" uni="TM" team="THE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="03:57" uni="TM" team="THE" checkname="TEAM" action="TURNOVER"/>  
+      <play vh="V" time="03:51" uni="04" team="MOMO" checkname="SHAKAMAY,JOEL" action="SUB" type="IN"/>  
+      <play vh="V" time="03:51" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="SUB" type="OUT"/>  
+      <play vh="H" time="03:46" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="SUB" type="IN"/>  
+      <play vh="H" time="03:46" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:29" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="GOOD" type="JUMPER" vscore="16" hscore="9"/>  
+      <play vh="V" time="03:29" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="ASSIST"/>  
+      <play vh="V" time="03:19" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="V" time="03:19" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="SUB" type="OUT"/>  
+      <play vh="H" time="03:16" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="03:16" uni="04" team="MOMO" checkname="SHAKAMAY,JOEL" action="BLOCK"/>  
+      <play vh="H" time="03:16" uni="TM" team="THE" checkname="TEAM" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="03:01" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="GOOD" type="LAYUP" paint="Y" vscore="16" hscore="11"/>  
+      <play vh="H" time="03:01" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="ASSIST"/>  
+      <play vh="V" time="02:52" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="02:52" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="02:33" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="TURNOVER"/>  
+      <play vh="V" time="02:33" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="SUB" type="IN"/>  
+      <play vh="V" time="02:33" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="SUB" type="IN"/>  
+      <play vh="V" time="02:33" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="SUB" type="IN"/>  
+      <play vh="V" time="02:33" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:33" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:33" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:32" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="GOOD" type="3PTR" vscore="19" hscore="11"/>  
+      <play vh="V" time="02:32" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="ASSIST"/>  
+      <play vh="H" time="02:28" uni="TM" team="THE" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="02:28" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="SUB" type="IN"/>  
+      <play vh="V" time="02:28" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:39" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="01:39" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:35" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="TURNOVER"/>  
+      <play vh="H" time="01:33" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="STEAL"/>  
+      <play vh="H" time="01:27" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="TURNOVER"/>  
+      <play vh="H" time="01:27" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="FOUL"/>  
+      <play vh="V" time="01:19" uni="04" team="MOMO" checkname="SHAKAMAY,JOEL" action="GOOD" type="LAYUP" paint="Y" vscore="21" hscore="11"/>  
+      <play vh="V" time="01:19" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="ASSIST"/>  
+      <play vh="H" time="01:02" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="01:02" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="BLOCK"/>  
+      <play vh="V" time="01:02" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="00:55" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="00:55" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="00:51" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="GOOD" type="LAYUP" paint="Y" vscore="23" hscore="11"/>  
+      <play vh="H" time="00:36" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="TURNOVER"/>  
+      <play vh="V" time="00:36" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="SUB" type="IN"/>  
+      <play vh="V" time="00:36" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="V" time="00:36" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:36" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:36" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="SUB" type="IN"/>  
+      <play vh="H" time="00:36" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:27" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="MISS" type="3PTR"/>  
+      <play vh="H" time="00:27" uni="06" team="THE" checkname="GIBON,JEREMIE" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:04" uni="06" team="THE" checkname="GIBON,JEREMIE" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="00:04" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="BLOCK"/>  
+      <play vh="V" time="00:04" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="REBOUND" type="DEF"/>  
+      <clock time="00:00"/> 
+    </period>  
+    <period number="2" time="10:00"> 
+      <special vh="V" pts_to="6" pts_ch2="4" pts_paint="12" pts_fastb="0" pts_bench="8" ties="0" leads="0" poss_count="0" poss_time="0" score_count="8" score_time="2528" large_lead="18" large_lead_t="2nd-03:57"/>  
+      <special vh="H" pts_to="2" pts_ch2="0" pts_paint="4" pts_fastb="0" pts_bench="0" ties="0" leads="0" poss_count="0" poss_time="0" score_count="5" score_time="1186" large_lead="0" large_lead_t="-"/>  
+      <summary vh="V" fgm="8" fga="18" fgm3="0" fga3="4" ftm="0" fta="2" blk="0" stl="0" ast="5" oreb="4" dreb="7" treb="11" pf="4" tf="0" to="3"/>  
+      <summary vh="H" fgm="5" fga="12" fgm3="2" fga3="4" ftm="0" fta="2" blk="0" stl="1" ast="5" oreb="1" dreb="7" treb="8" pf="3" tf="0" to="5"/>  
+      <play vh="V" time="09:15" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="SUB" type="IN"/>  
+      <play vh="V" time="09:15" uni="11" team="MOMO" checkname="MUGISHA,ARIE" action="SUB" type="IN"/>  
+      <play vh="V" time="09:15" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="SUB" type="IN"/>  
+      <play vh="V" time="09:15" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="SUB" type="OUT"/>  
+      <play vh="V" time="09:15" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="SUB" type="OUT"/>  
+      <play vh="V" time="09:15" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="SUB" type="OUT"/>  
+      <play vh="H" time="09:15" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="SUB" type="IN"/>  
+      <play vh="H" time="09:15" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="SUB" type="OUT"/>  
+      <play vh="V" time="09:14" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="GOOD" type="JUMPER" vscore="25" hscore="11"/>  
+      <play vh="H" time="09:13" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="09:13" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="09:07" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="09:07" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="09:00" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="09:00" uni="06" team="THE" checkname="GIBON,JEREMIE" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="08:48" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="SUB" type="IN"/>  
+      <play vh="V" time="08:48" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="V" time="08:48" uni="11" team="MOMO" checkname="MUGISHA,ARIE" action="SUB" type="OUT"/>  
+      <play vh="V" time="08:48" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="SUB" type="OUT"/>  
+      <play vh="H" time="08:43" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="08:43" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="08:26" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="MISS" type="3PTR"/>  
+      <play vh="H" time="08:26" uni="06" team="THE" checkname="GIBON,JEREMIE" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="08:10" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="FOUL"/>  
+      <play vh="H" time="08:10" uni="06" team="THE" checkname="GIBON,JEREMIE" action="MISS" type="FT"/>  
+      <play vh="H" time="08:10" uni="TM" team="THE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="08:10" uni="06" team="THE" checkname="GIBON,JEREMIE" action="MISS" type="FT"/>  
+      <play vh="V" time="08:10" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="08:10" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="SUB" type="IN"/>  
+      <play vh="V" time="08:10" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="SUB" type="IN"/>  
+      <play vh="V" time="08:10" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="SUB" type="OUT"/>  
+      <play vh="V" time="08:10" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="08:10" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="SUB" type="IN"/>  
+      <play vh="H" time="08:10" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="SUB" type="OUT"/>  
+      <play vh="V" time="07:54" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="MISS" type="3PTR"/>  
+      <play vh="V" time="07:54" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="07:45" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="07:45" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="07:40" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="FOUL"/>  
+      <play vh="V" time="07:40" uni="04" team="MOMO" checkname="SHAKAMAY,JOEL" action="SUB" type="IN"/>  
+      <play vh="V" time="07:40" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="SUB" type="OUT"/>  
+      <play vh="H" time="07:23" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="GOOD" type="3PTR" vscore="25" hscore="14"/>  
+      <play vh="H" time="07:23" uni="06" team="THE" checkname="GIBON,JEREMIE" action="ASSIST"/>  
+      <play vh="V" time="07:05" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="GOOD" type="LAYUP" paint="Y" vscore="27" hscore="14"/>  
+      <play vh="V" time="07:05" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="ASSIST"/>  
+      <play vh="H" time="06:40" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="06:40" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="06:33" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="TURNOVER"/>  
+      <play vh="V" time="06:33" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="FOUL"/>  
+      <play vh="V" time="06:33" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="SUB" type="IN"/>  
+      <play vh="V" time="06:33" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="SUB" type="IN"/>  
+      <play vh="V" time="06:33" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="SUB" type="OUT"/>  
+      <play vh="V" time="06:33" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:33" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="SUB" type="IN"/>  
+      <play vh="H" time="06:33" uni="06" team="THE" checkname="GIBON,JEREMIE" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:18" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="06:18" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="06:09" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="JUMPER" vscore="29" hscore="14"/>  
+      <play vh="V" time="06:09" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="ASSIST"/>  
+      <play vh="H" time="05:59" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="GOOD" type="3PTR" vscore="29" hscore="17"/>  
+      <play vh="H" time="05:59" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="ASSIST"/>  
+      <play vh="H" time="05:43" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="FOUL"/>  
+      <play vh="V" time="05:43" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="MISS" type="FT"/>  
+      <play vh="V" time="05:43" uni="TM" team="MOMO" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="05:43" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="MISS" type="FT"/>  
+      <play vh="V" time="05:43" uni="04" team="MOMO" checkname="SHAKAMAY,JOEL" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="05:43" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="SUB" type="IN"/>  
+      <play vh="V" time="05:43" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="V" time="05:43" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:43" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:40" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="GOOD" type="LAYUP" paint="Y" vscore="31" hscore="17"/>  
+      <play vh="V" time="05:40" uni="04" team="MOMO" checkname="SHAKAMAY,JOEL" action="ASSIST"/>  
+      <play vh="H" time="05:23" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="TURNOVER"/>  
+      <play vh="V" time="05:23" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="SUB" type="IN"/>  
+      <play vh="V" time="05:23" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="SUB" type="IN"/>  
+      <play vh="V" time="05:23" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:23" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:14" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="GOOD" type="LAYUP" paint="Y" vscore="33" hscore="17"/>  
+      <play vh="V" time="05:14" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="ASSIST"/>  
+      <play vh="H" time="04:59" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="MISS" type="3PTR"/>  
+      <play vh="V" time="04:59" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="04:50" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="04:50" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="04:32" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="MISS" type="3PTR"/>  
+      <play vh="H" time="04:32" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="04:25" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="TURNOVER"/>  
+      <play vh="V" time="04:25" uni="TM" team="MOMO" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="H" time="04:25" uni="06" team="THE" checkname="GIBON,JEREMIE" action="SUB" type="IN"/>  
+      <play vh="H" time="04:25" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:57" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="GOOD" type="LAYUP" paint="Y" vscore="35" hscore="17"/>  
+      <play vh="H" time="03:33" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="TURNOVER"/>  
+      <play vh="H" time="03:33" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="FOUL"/>  
+      <play vh="V" time="03:25" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="MISS" type="3PTR"/>  
+      <play vh="H" time="03:25" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="03:14" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="GOOD" type="LAYUP" paint="Y" vscore="35" hscore="19"/>  
+      <play vh="H" time="03:14" uni="06" team="THE" checkname="GIBON,JEREMIE" action="ASSIST"/>  
+      <play vh="V" time="03:00" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="03:00" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="02:57" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="GOOD" type="TIPIN" paint="Y" vscore="37" hscore="19"/>  
+      <play vh="V" time="02:45" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="SUB" type="IN"/>  
+      <play vh="V" time="02:45" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="SUB" type="IN"/>  
+      <play vh="V" time="02:45" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="SUB" type="IN"/>  
+      <play vh="V" time="02:45" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="SUB" type="IN"/>  
+      <play vh="V" time="02:45" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:45" uni="04" team="MOMO" checkname="SHAKAMAY,JOEL" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:45" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:45" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="02:45" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="SUB" type="IN"/>  
+      <play vh="H" time="02:45" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="SUB" type="OUT"/>  
+      <play vh="H" time="02:35" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="GOOD" type="LAYUP" paint="Y" vscore="37" hscore="21"/>  
+      <play vh="H" time="02:35" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="ASSIST"/>  
+      <play vh="V" time="02:11" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="02:11" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="02:05" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="TURNOVER"/>  
+      <play vh="H" time="02:05" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="FOUL"/>  
+      <play vh="V" time="01:52" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="GOOD" type="LAYUP" paint="Y" vscore="39" hscore="21"/>  
+      <play vh="V" time="01:52" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="ASSIST"/>  
+      <play vh="H" time="01:39" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="TURNOVER"/>  
+      <play vh="V" time="01:27" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="TURNOVER"/>  
+      <play vh="H" time="01:26" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="STEAL"/>  
+      <play vh="H" time="01:18" uni="06" team="THE" checkname="GIBON,JEREMIE" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="01:18" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:03" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="TURNOVER"/>  
+      <play vh="V" time="00:49" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="FOUL"/>  
+      <play vh="H" time="00:49" uni="TM" team="THE" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="00:46" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="V" time="00:46" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="SUB" type="IN"/>  
+      <play vh="V" time="00:46" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:46" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:35" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="GOOD" type="JUMPER" vscore="39" hscore="23"/>  
+      <play vh="H" time="00:35" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="ASSIST"/>  
+      <play vh="V" time="00:08" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="MISS" type="3PTR"/>  
+      <play vh="H" time="00:08" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="REBOUND" type="DEF"/>  
+      <clock time="00:00"/> 
+    </period>  
+    <period number="3" time="10:00"> 
+      <special vh="V" pts_to="6" pts_ch2="4" pts_paint="12" pts_fastb="2" pts_bench="4" ties="0" leads="0" poss_count="0" poss_time="0" score_count="7" score_time="2041" large_lead="19" large_lead_t="3rd-05:36"/>  
+      <special vh="H" pts_to="6" pts_ch2="2" pts_paint="8" pts_fastb="0" pts_bench="7" ties="0" leads="0" poss_count="0" poss_time="0" score_count="9" score_time="2404" large_lead="0" large_lead_t="-"/>  
+      <summary vh="V" fgm="7" fga="17" fgm3="0" fga3="5" ftm="0" fta="0" blk="0" stl="1" ast="5" oreb="4" dreb="5" treb="9" pf="5" tf="0" to="4"/>  
+      <summary vh="H" fgm="7" fga="16" fgm3="3" fga3="8" ftm="2" fta="3" blk="1" stl="1" ast="4" oreb="2" dreb="5" treb="7" pf="0" tf="0" to="2"/>  
+      <play vh="H" time="09:49" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="GOOD" type="3PTR" vscore="39" hscore="26"/>  
+      <play vh="H" time="09:49" uni="06" team="THE" checkname="GIBON,JEREMIE" action="ASSIST"/>  
+      <play vh="V" time="09:33" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="09:33" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="09:30" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="LAYUP" paint="Y" vscore="41" hscore="26"/>  
+      <play vh="H" time="09:16" uni="06" team="THE" checkname="GIBON,JEREMIE" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="09:16" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="08:56" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="08:56" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="BLOCK"/>  
+      <play vh="H" time="08:56" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="08:46" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="MISS" type="3PTR"/>  
+      <play vh="V" time="08:46" uni="TM" team="MOMO" checkname="TEAM" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="08:40" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="08:40" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="08:40" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="GOOD" type="LAYUP" paint="Y" vscore="43" hscore="26"/>  
+      <play vh="V" time="08:40" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="ASSIST"/>  
+      <play vh="H" time="07:54" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="TURNOVER"/>  
+      <play vh="H" time="07:54" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="SUB" type="IN"/>  
+      <play vh="H" time="07:54" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="SUB" type="OUT"/>  
+      <play vh="V" time="07:43" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="TURNOVER"/>  
+      <play vh="H" time="07:42" uni="06" team="THE" checkname="GIBON,JEREMIE" action="STEAL"/>  
+      <play vh="H" time="07:39" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="MISS" type="3PTR"/>  
+      <play vh="H" time="07:39" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="07:29" uni="06" team="THE" checkname="GIBON,JEREMIE" action="MISS" type="3PTR"/>  
+      <play vh="H" time="07:29" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="07:23" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="GOOD" type="LAYUP" paint="Y" vscore="43" hscore="28"/>  
+      <play vh="H" time="07:23" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="ASSIST"/>  
+      <play vh="V" time="07:08" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="MISS" type="3PTR"/>  
+      <play vh="H" time="07:08" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="06:43" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="MISS" type="3PTR"/>  
+      <play vh="H" time="06:43" uni="TM" team="THE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="06:40" uni="TM" team="THE" checkname="TEAM" action="TURNOVER"/>  
+      <play vh="V" time="06:40" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="V" time="06:40" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="SUB" type="IN"/>  
+      <play vh="V" time="06:40" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="SUB" type="OUT"/>  
+      <play vh="V" time="06:40" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="SUB" type="OUT"/>  
+      <play vh="V" time="06:14" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="GOOD" type="JUMPER" vscore="45" hscore="28"/>  
+      <play vh="H" time="05:48" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="05:48" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:36" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="GOOD" type="LAYUP" paint="Y" vscore="47" hscore="28"/>  
+      <play vh="V" time="05:36" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="ASSIST"/>  
+      <play vh="V" time="05:19" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="FOUL"/>  
+      <play vh="H" time="05:09" uni="06" team="THE" checkname="GIBON,JEREMIE" action="GOOD" type="TIPIN" paint="Y" vscore="47" hscore="30"/>  
+      <play vh="V" time="05:01" uni="04" team="MOMO" checkname="SHAKAMAY,JOEL" action="TURNOVER"/>  
+      <play vh="V" time="05:01" uni="04" team="MOMO" checkname="SHAKAMAY,JOEL" action="SUB" type="IN"/>  
+      <play vh="V" time="05:01" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="SUB" type="IN"/>  
+      <play vh="V" time="05:01" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="SUB" type="IN"/>  
+      <play vh="V" time="05:01" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:01" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:01" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:44" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="GOOD" type="LAYUP" paint="Y" vscore="47" hscore="32"/>  
+      <play vh="H" time="04:44" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="ASSIST"/>  
+      <play vh="V" time="04:30" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="MISS" type="3PTR"/>  
+      <play vh="H" time="04:30" uni="TM" team="THE" checkname="TEAM" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="04:11" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="MISS" type="3PTR"/>  
+      <play vh="V" time="04:11" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="03:50" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="MISS" type="3PTR"/>  
+      <play vh="H" time="03:50" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="03:37" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="FOUL"/>  
+      <play vh="H" time="03:37" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="GOOD" type="FT" vscore="47" hscore="33"/>  
+      <play vh="H" time="03:37" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="GOOD" type="FT" vscore="47" hscore="34"/>  
+      <play vh="V" time="03:37" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="SUB" type="IN"/>  
+      <play vh="V" time="03:37" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="SUB" type="IN"/>  
+      <play vh="V" time="03:37" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="SUB" type="IN"/>  
+      <play vh="V" time="03:37" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="SUB" type="IN"/>  
+      <play vh="V" time="03:37" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="SUB" type="IN"/>  
+      <play vh="V" time="03:37" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:37" uni="04" team="MOMO" checkname="SHAKAMAY,JOEL" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:37" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:37" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:37" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="03:37" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="SUB" type="IN"/>  
+      <play vh="H" time="03:37" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:21" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="03:21" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="03:17" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="MISS" type="3PTR"/>  
+      <play vh="V" time="03:17" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="03:10" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="TURNOVER"/>  
+      <play vh="V" time="03:10" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="FOUL"/>  
+      <play vh="H" time="02:55" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="GOOD" type="LAYUP" paint="Y" vscore="47" hscore="36"/>  
+      <play vh="V" time="02:55" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="FOUL"/>  
+      <play vh="V" time="02:55" uni="TM" team="MOMO" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="H" time="02:55" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="MISS" type="FT"/>  
+      <play vh="V" time="02:55" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="02:43" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="TURNOVER"/>  
+      <play vh="H" time="02:29" uni="06" team="THE" checkname="GIBON,JEREMIE" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="02:29" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="02:11" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="02:11" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="02:02" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="GOOD" type="3PTR" vscore="47" hscore="39"/>  
+      <play vh="H" time="02:02" uni="06" team="THE" checkname="GIBON,JEREMIE" action="ASSIST"/>  
+      <play vh="V" time="01:49" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="GOOD" type="LAYUP" paint="Y" vscore="49" hscore="39"/>  
+      <play vh="V" time="01:49" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="ASSIST"/>  
+      <play vh="H" time="01:23" uni="06" team="THE" checkname="GIBON,JEREMIE" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="01:23" uni="TM" team="THE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="01:19" uni="TM" team="THE" checkname="TEAM" action="TURNOVER"/>  
+      <play vh="H" time="01:17" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="SUB" type="IN"/>  
+      <play vh="H" time="01:17" uni="06" team="THE" checkname="GIBON,JEREMIE" action="SUB" type="OUT"/>  
+      <play vh="V" time="01:13" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="GOOD" type="LAYUP" paint="Y" vscore="51" hscore="39"/>  
+      <play vh="V" time="01:13" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="ASSIST"/>  
+      <play vh="H" time="01:01" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="TURNOVER"/>  
+      <play vh="V" time="01:01" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="STEAL"/>  
+      <play vh="V" time="00:59" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="53" hscore="39"/>  
+      <play vh="V" time="00:59" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="ASSIST"/>  
+      <play vh="H" time="00:48" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="GOOD" type="3PTR" vscore="53" hscore="42"/>  
+      <play vh="V" time="00:04" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="MISS" type="3PTR"/>  
+      <play vh="H" time="00:04" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="00:00" uni="04" team="MOMO" checkname="SHAKAMAY,JOEL" action="FOUL"/>  
+      <clock time="00:00"/> 
+    </period>  
+    <period number="4" time="10:00"> 
+      <special vh="V" pts_to="6" pts_ch2="7" pts_paint="10" pts_fastb="2" pts_bench="0" ties="0" leads="0" poss_count="0" poss_time="0" score_count="12" score_time="2744" large_lead="21" large_lead_t="4th-00:57"/>  
+      <special vh="H" pts_to="4" pts_ch2="0" pts_paint="6" pts_fastb="0" pts_bench="2" ties="0" leads="0" poss_count="0" poss_time="0" score_count="6" score_time="2342" large_lead="0" large_lead_t="-"/>  
+      <summary vh="V" fgm="6" fga="16" fgm3="1" fga3="6" ftm="5" fta="8" blk="0" stl="2" ast="4" oreb="3" dreb="8" treb="11" pf="4" tf="0" to="2"/>  
+      <summary vh="H" fgm="4" fga="13" fgm3="0" fga3="3" ftm="2" fta="4" blk="1" stl="0" ast="1" oreb="2" dreb="2" treb="4" pf="6" tf="0" to="3"/>  
+      <play vh="V" time="10:00" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="SUB" type="IN"/>  
+      <play vh="V" time="10:00" uni="04" team="MOMO" checkname="SHAKAMAY,JOEL" action="SUB" type="IN"/>  
+      <play vh="V" time="10:00" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="SUB" type="OUT"/>  
+      <play vh="V" time="10:00" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="SUB" type="OUT"/>  
+      <play vh="H" time="10:00" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="SUB" type="IN"/>  
+      <play vh="H" time="10:00" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="SUB" type="IN"/>  
+      <play vh="H" time="10:00" uni="06" team="THE" checkname="GIBON,JEREMIE" action="SUB" type="OUT"/>  
+      <play vh="H" time="10:00" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="SUB" type="OUT"/>  
+      <play vh="V" time="09:38" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="09:38" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="09:36" uni="TM" team="MOMO" checkname="TEAM" action="TURNOVER"/>  
+      <play vh="H" time="09:07" uni="06" team="THE" checkname="GIBON,JEREMIE" action="SUB" type="IN"/>  
+      <play vh="H" time="09:07" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="SUB" type="OUT"/>  
+      <play vh="H" time="08:47" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="GOOD" type="JUMPER" vscore="53" hscore="44"/>  
+      <play vh="V" time="08:35" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="TURNOVER"/>  
+      <play vh="V" time="08:26" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="FOUL"/>  
+      <play vh="V" time="08:26" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="SUB" type="IN"/>  
+      <play vh="V" time="08:26" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="SUB" type="IN"/>  
+      <play vh="V" time="08:26" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="SUB" type="OUT"/>  
+      <play vh="V" time="08:26" uni="04" team="MOMO" checkname="SHAKAMAY,JOEL" action="SUB" type="OUT"/>  
+      <play vh="V" time="08:21" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="FOUL"/>  
+      <play vh="H" time="08:21" uni="06" team="THE" checkname="GIBON,JEREMIE" action="GOOD" type="FT" vscore="53" hscore="45"/>  
+      <play vh="H" time="08:21" uni="06" team="THE" checkname="GIBON,JEREMIE" action="GOOD" type="FT" vscore="53" hscore="46"/>  
+      <play vh="V" time="08:08" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="MISS" type="3PTR"/>  
+      <play vh="H" time="08:08" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="07:54" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="GOOD" type="JUMPER" paint="Y" vscore="53" hscore="48"/>  
+      <play vh="V" time="07:38" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="07:38" uni="TM" team="MOMO" checkname="TEAM" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="07:37" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="SUB" type="IN"/>  
+      <play vh="V" time="07:37" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="SUB" type="OUT"/>  
+      <play vh="V" time="07:24" uni="TM" team="MOMO" checkname="TEAM" action="TURNOVER"/>  
+      <play vh="H" time="07:14" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="MISS" type="3PTR"/>  
+      <play vh="V" time="07:14" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="06:59" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="06:59" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="BLOCK"/>  
+      <play vh="H" time="06:57" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="FOUL"/>  
+      <play vh="V" time="06:57" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="MISS" type="3PTR"/>  
+      <play vh="V" time="06:57" uni="TM" team="MOMO" checkname="TEAM" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="06:57" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="SUB" type="IN"/>  
+      <play vh="V" time="06:57" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:57" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="SUB" type="IN"/>  
+      <play vh="H" time="06:57" uni="08" team="THE" checkname="DIALLO,ISMAEL (II)" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:49" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="FOUL"/>  
+      <play vh="H" time="06:49" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="SUB" type="IN"/>  
+      <play vh="H" time="06:49" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="SUB" type="OUT"/>  
+      <play vh="V" time="06:40" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="LAYUP" paint="Y" vscore="55" hscore="48"/>  
+      <play vh="H" time="06:25" uni="06" team="THE" checkname="GIBON,JEREMIE" action="TURNOVER"/>  
+      <play vh="V" time="06:24" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="STEAL"/>  
+      <play vh="V" time="06:22" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="06:22" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="06:19" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="57" hscore="48"/>  
+      <play vh="H" time="06:06" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="06:06" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:56" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="MISS" type="3PTR"/>  
+      <play vh="V" time="05:56" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="05:49" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="FOUL"/>  
+      <play vh="V" time="05:49" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="MISS" type="FT"/>  
+      <play vh="V" time="05:49" uni="TM" team="MOMO" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="05:49" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="GOOD" type="FT" vscore="58" hscore="48"/>  
+      <play vh="V" time="05:49" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="SUB" type="IN"/>  
+      <play vh="V" time="05:49" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="V" time="05:49" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:49" uni="03" team="MOMO" checkname="HOULE,TRISTAN" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:40" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="MISS" type="3PTR"/>  
+      <play vh="V" time="05:40" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="05:17" uni="06" team="THE" checkname="GIBON,JEREMIE" action="FOUL"/>  
+      <play vh="V" time="05:17" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="MISS" type="FT"/>  
+      <play vh="V" time="05:17" uni="TM" team="MOMO" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="05:17" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="MISS" type="FT"/>  
+      <play vh="H" time="05:17" uni="TM" team="THE" checkname="TEAM" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="04:54" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="GOOD" type="LAYUP" paint="Y" vscore="58" hscore="50"/>  
+      <play vh="V" time="04:31" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="3PTR" vscore="61" hscore="50"/>  
+      <play vh="V" time="04:31" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="ASSIST"/>  
+      <play vh="H" time="04:28" uni="TM" team="THE" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="H" time="04:28" uni="11" team="THE" checkname="OUATTARA,MALIK AMIR NAGNIN" action="SUB" type="IN"/>  
+      <play vh="H" time="04:28" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:14" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="04:14" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="04:00" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="TURNOVER"/>  
+      <play vh="H" time="03:53" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="03:53" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="03:29" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="03:29" uni="TM" team="MOMO" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="03:26" uni="TM" team="MOMO" checkname="TEAM" action="TURNOVER"/>  
+      <play vh="V" time="03:26" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="SUB" type="IN"/>  
+      <play vh="V" time="03:26" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="SUB" type="IN"/>  
+      <play vh="V" time="03:26" uni="24" team="MOMO" checkname="KALOMBO,CEDRIC" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:26" uni="02" team="MOMO" checkname="PERCHER,BATISTE" action="SUB" type="OUT"/>  
+      <play vh="H" time="03:13" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="MISS" type="3PTR"/>  
+      <play vh="H" time="03:13" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="03:06" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="FOUL"/>  
+      <play vh="H" time="02:59" uni="TM" team="THE" checkname="TEAM" action="TURNOVER"/>  
+      <play vh="V" time="02:50" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="GOOD" type="JUMPER" paint="Y" vscore="63" hscore="50"/>  
+      <play vh="V" time="02:50" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="ASSIST"/>  
+      <play vh="H" time="02:36" uni="06" team="THE" checkname="GIBON,JEREMIE" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="02:36" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="02:12" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="FOUL"/>  
+      <play vh="V" time="02:12" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="GOOD" type="FT" vscore="64" hscore="50"/>  
+      <play vh="V" time="02:12" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="GOOD" type="FT" vscore="65" hscore="50"/>  
+      <play vh="V" time="02:03" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="FOUL"/>  
+      <play vh="H" time="02:03" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="MISS" type="FT"/>  
+      <play vh="H" time="02:03" uni="TM" team="THE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="02:03" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="MISS" type="FT"/>  
+      <play vh="V" time="02:03" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:50" uni="12" team="MOMO" checkname="DEVALIS,JOHN" action="GOOD" type="LAYUP" paint="Y" vscore="67" hscore="50"/>  
+      <play vh="V" time="01:50" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="ASSIST"/>  
+      <play vh="H" time="01:50" uni="TM" team="THE" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="01:50" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="SUB" type="IN"/>  
+      <play vh="V" time="01:50" uni="00" team="MOMO" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:42" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="01:42" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:26" uni="13" team="MOMO" checkname="RIAHI,ISAAC" action="MISS" type="3PTR"/>  
+      <play vh="V" time="01:26" uni="TM" team="MOMO" checkname="TEAM" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="01:23" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="FOUL"/>  
+      <play vh="V" time="01:23" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="GOOD" type="FT" vscore="68" hscore="50"/>  
+      <play vh="V" time="01:23" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="GOOD" type="FT" vscore="69" hscore="50"/>  
+      <play vh="H" time="01:18" uni="06" team="THE" checkname="GIBON,JEREMIE" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="01:18" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="01:08" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="TURNOVER"/>  
+      <play vh="V" time="00:57" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="LAYUP" paint="Y" vscore="71" hscore="50"/>  
+      <play vh="V" time="00:57" uni="08" team="MOMO" checkname="GRAHIC,BENJAMIN" action="ASSIST"/>  
+      <play vh="H" time="00:45" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="GOOD" type="LAYUP" paint="Y" vscore="71" hscore="52"/>  
+      <play vh="H" time="00:45" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="ASSIST"/>  
+      <play vh="V" time="00:19" uni="05" team="MOMO" checkname="SINCERE,NAYTHAN" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="00:19" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:13" uni="06" team="THE" checkname="GIBON,JEREMIE" action="TURNOVER"/>  
+      <play vh="V" time="00:11" uni="06" team="MOMO" checkname="BEAUCHAMP,MATHIS" action="STEAL"/>  
+      <clock time="00:00"/> 
+    </period> 
+  </plays> 
+</bbgame>

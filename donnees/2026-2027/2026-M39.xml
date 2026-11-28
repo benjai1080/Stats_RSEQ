@@ -1,0 +1,849 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bbgame source="PrestoSports" version="7.25.0" generated="11/27/2026"> 
+  <venue gameid="" visid="COLLÈGE " visname="Collège Vanier" homeid="CÉGEP DE" homename="Cégep de l'Outaouais" date="11/27/2026" location="Outaouais" time="9:00 PM" start="9:00 PM" end="" duration="" delay="" attend="0" schednote="" leaguegame="Y" neutralgame="N" postseason="N"> 
+    <officials text=",,"/>  
+    <notes/>  
+    <rules prds="4" minutes="10" minutesot="5" fouls="5" qh="Q" overtimeType="OT"/> 
+  </venue>  
+  <status complete="Y" running="F" period="4"/>  
+  <team vh="V" id="COLLÈGE " name="Collège Vanier" code="CCAA106" record=""> 
+    <linescore line="22,21,22,24" score="89"> 
+      <lineprd prd="1" score="22"/>  
+      <lineprd prd="2" score="21"/>  
+      <lineprd prd="3" score="22"/>  
+      <lineprd prd="4" score="24"/> 
+    </linescore>  
+    <totals> 
+      <stats fgm="39" fga="77" fgm3="3" fga3="15" ftm="8" fta="18" tp="89" blk="4" stl="11" ast="18" min="200" oreb="19" dreb="34" treb="53" pf="17" tf="0" to="19" dq="0" deadball="8,2" fgpct="50.6" fg3pct="20.0" ftpct="44.4"/>  
+      <special vh="V" pts_to="17" pts_ch2="16" pts_paint="66" pts_fastb="0" pts_bench="39" ties="2" leads="2" poss_count="0" poss_time="0" score_count="0" score_time="0" large_lead="27" large_lead_t="4th-00:12"/> 
+    </totals>  
+    <player uni="1" code="1" name="Noah Rosa" checkname="ROSA,NOAH" gp="1" playerId="jc2326tg1o0h6fz5"> 
+      <stats oreb="1" dreb="7" treb="8" pf="3" tf="0" to="1" tp="9" fgm="4" fga="10" fgm3="1" fga3="4" ftm="0" fta="0" blk="1" stl="1" ast="4" min="20"/>  
+      <statsbyprd prd="1" fgm="2" fga="4" fgm3="1" fga3="2" ftm="0" fta="0" tp="5" blk="1" stl="1" ast="1" min="7" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="2" min="4" oreb="0" dreb="3" treb="3" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="6" oreb="0" dreb="2" treb="2" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="3" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="3" oreb="1" dreb="0" treb="1" pf="1" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="3" code="3" name="Parlo Wesle Fils" checkname="FILS,PARLO WESLE" gp="1" oncourt="Y" playerId="fzw9kytr0z15vrvm"> 
+      <stats oreb="0" dreb="4" treb="4" pf="1" tf="0" to="5" tp="7" fgm="3" fga="4" fgm3="1" fga3="2" ftm="0" fta="0" blk="0" stl="0" ast="2" min="17"/>  
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="5" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="2" fga="2" fgm3="1" fga3="1" ftm="0" fta="0" tp="5" blk="0" stl="0" ast="0" min="6" oreb="0" dreb="2" treb="2" pf="1" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="4" code="4" name="Pape-Aliou Diouf" checkname="DIOUF,PAPE-ALIOU" gp="1" playerId="bacjmi8464m1av3q"> 
+      <stats oreb="0" dreb="1" treb="1" pf="0" tf="0" to="2" tp="7" fgm="3" fga="7" fgm3="1" fga3="2" ftm="0" fta="0" blk="0" stl="0" ast="0" min="14"/>  
+      <statsbyprd prd="1" fgm="2" fga="4" fgm3="1" fga3="1" ftm="0" fta="0" tp="5" blk="0" stl="0" ast="0" min="6" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="3" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="5" code="5" name="Souley Traore" checkname="TRAORE,SOULEY" gp="1" playerId="s6c9hga3nnnqy1xl"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="0"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="6" code="6" name="Antonny Peraza Blais" checkname="BLAIS,ANTONNY PERAZA" gp="1" gs="1" pos="*" playerId="yxgces7i3zibhsxc"> 
+      <stats oreb="2" dreb="2" treb="4" pf="1" tf="0" to="0" tp="14" fgm="6" fga="14" fgm3="0" fga3="4" ftm="2" fta="2" blk="1" stl="4" ast="2" min="30"/>  
+      <statsbyprd prd="1" fgm="2" fga="4" fgm3="0" fga3="1" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="1" min="7" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="2" ast="1" min="7" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="2" fga="4" fgm3="0" fga3="1" ftm="2" fta="2" tp="6" blk="0" stl="0" ast="0" min="8" oreb="1" dreb="2" treb="3" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="4" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="1" stl="2" ast="0" min="8" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="7" code="7" name="Nicholas Assimakopoulos" checkname="ASSIMAKOPOULOS,NICHOLAS" gp="1" oncourt="Y" playerId="ty84qr8lzh1cez2h"> 
+      <stats oreb="1" dreb="0" treb="1" pf="1" tf="0" to="1" tp="0" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" blk="0" stl="0" ast="0" min="7"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" oreb="1" dreb="0" treb="1" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="8" code="8" name="Alan Kerwin" checkname="KERWIN,ALAN" gp="1" gs="1" pos="*" playerId="vy87av7iado07rwa"> 
+      <stats oreb="0" dreb="3" treb="3" pf="2" tf="0" to="3" tp="15" fgm="6" fga="7" fgm3="0" fga3="1" ftm="3" fta="4" blk="0" stl="2" ast="2" min="24"/>  
+      <statsbyprd prd="1" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="3" fga="4" fgm3="0" fga3="1" ftm="3" fta="4" tp="9" blk="0" stl="0" ast="0" min="7" oreb="0" dreb="2" treb="2" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="2" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="2" ast="1" min="7" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="7" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="9" code="9" name="Allen-Wolfe Joseph" checkname="JOSEPH,ALLEN-WOLFE" gp="1" gs="1" pos="*" oncourt="Y" playerId="ee4ps061v51o7o0p"> 
+      <stats oreb="2" dreb="3" treb="5" pf="0" tf="0" to="0" tp="0" fgm="0" fga="3" fgm3="0" fga3="1" ftm="0" fta="2" blk="0" stl="1" ast="1" min="13"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="2" tp="0" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="1" min="2" oreb="2" dreb="0" treb="2" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="10" code="10" name="Jason El Dekss" checkname="DEKSS,JASON EL" gp="1" oncourt="Y" playerId="493njb96spv211dx"> 
+      <stats oreb="2" dreb="4" treb="6" pf="3" tf="0" to="1" tp="14" fgm="6" fga="7" fgm3="0" fga3="0" ftm="2" fta="2" blk="0" stl="1" ast="1" min="19"/>  
+      <statsbyprd prd="1" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="6" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="2" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="1" ast="1" min="5" oreb="0" dreb="1" treb="1" pf="2" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="2" fga="3" fgm3="0" fga3="0" ftm="2" fta="2" tp="6" blk="0" stl="0" ast="0" min="7" oreb="1" dreb="2" treb="3" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="11" code="11" name="Dominik Royal Sandjio Mangan" checkname="MANGAN,DOMINIK ROYAL SANDJIO" gp="0" playerId="p7t5z51mg17u5fni"/>  
+    <player uni="12" code="12" name="Cameron Woods" checkname="WOODS,CAMERON" gp="1" gs="1" pos="*" playerId="0wk35nttgfc8s9c5"> 
+      <stats oreb="5" dreb="2" treb="7" pf="2" tf="0" to="2" tp="7" fgm="3" fga="7" fgm3="0" fga3="0" ftm="1" fta="4" blk="1" stl="1" ast="1" min="20"/>  
+      <statsbyprd prd="1" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="7" oreb="2" dreb="2" treb="4" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="1" stl="0" ast="1" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="2" fga="5" fgm3="0" fga3="0" ftm="0" fta="2" tp="4" blk="0" stl="0" ast="0" min="6" oreb="2" dreb="0" treb="2" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="0" ftm="1" fta="2" tp="1" blk="0" stl="1" ast="0" min="4" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="13" code="13" name="Tristan Francois" checkname="FRANCOIS,TRISTAN" gp="1" playerId="sa9tvyhjl35x70go"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="0"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="15" code="15" name="Lucas Bayne" checkname="BAYNE,LUCAS" gp="1" playerId="c5nxd92qny7837r1"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="0"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="22" code="22" name="Omar Issah Amine" checkname="AMINE,OMAR ISSAH" gp="1" oncourt="Y" playerId="cde132zk99hehvmf"> 
+      <stats oreb="0" dreb="0" treb="0" pf="3" tf="0" to="0" tp="2" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="1" min="9"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="2" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="23" code="23" name="Randy Tshizanga" checkname="TSHIZANGA,RANDY" gp="1" gs="1" pos="*" playerId="zf4jydp9crmxdfgi"> 
+      <stats oreb="6" dreb="8" treb="14" pf="1" tf="0" to="4" tp="14" fgm="7" fga="15" fgm3="0" fga3="0" ftm="0" fta="4" blk="1" stl="1" ast="4" min="27"/>  
+      <statsbyprd prd="1" fgm="0" fga="2" fgm3="0" fga3="0" ftm="0" fta="2" tp="0" blk="0" stl="1" ast="1" min="4" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="3" fga="4" fgm3="0" fga3="0" ftm="0" fta="0" tp="6" blk="1" stl="0" ast="1" min="9" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="2" tp="2" blk="0" stl="0" ast="0" min="5" oreb="2" dreb="3" treb="5" pf="1" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="4" fgm="3" fga="7" fgm3="0" fga3="0" ftm="0" fta="0" tp="6" blk="0" stl="0" ast="2" min="9" oreb="3" dreb="4" treb="7" pf="0" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="TM" code="TM" name="Team" checkname="TEAM" gp="1" playerId=""> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0"/>  
+      <statsbyprd prd="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/> 
+    </player> 
+  </team>  
+  <team vh="H" id="CÉGEP DE" name="Cégep de l'Outaouais" code="CCAA109" record=""> 
+    <linescore line="22,10,22,8" score="62"> 
+      <lineprd prd="1" score="22"/>  
+      <lineprd prd="2" score="10"/>  
+      <lineprd prd="3" score="22"/>  
+      <lineprd prd="4" score="8"/> 
+    </linescore>  
+    <totals> 
+      <stats fgm="22" fga="70" fgm3="9" fga3="31" ftm="9" fta="22" tp="62" blk="7" stl="10" ast="11" min="202" oreb="10" dreb="19" treb="29" pf="15" tf="0" to="18" dq="0" deadball="15,3" fgpct="31.4" fg3pct="29.0" ftpct="40.9"/>  
+      <special vh="H" pts_to="10" pts_ch2="6" pts_paint="18" pts_fastb="0" pts_bench="17" ties="2" leads="2" poss_count="0" poss_time="0" score_count="0" score_time="0" large_lead="4" large_lead_t="1st-04:20"/> 
+    </totals>  
+    <player uni="1" code="1" name="Noah Desmarais" checkname="DESMARAIS,NOAH" gp="1" oncourt="Y" playerId="8n8qivr2l9cnk3nq"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="3" fgm3="0" fga3="1" ftm="0" fta="0" blk="0" stl="0" ast="0" min="4"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="2" code="2" name="Brin Bennett" checkname="BENNETT,BRIN" gp="1" oncourt="Y" playerId="zyu6mo1ww8j73yyb"> 
+      <stats oreb="0" dreb="0" treb="0" pf="1" tf="0" to="2" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="2"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="2" dq="0"/> 
+    </player>  
+    <player uni="3" code="3" name="Babakar Diop" checkname="DIOP,BABAKAR" gp="1" gs="1" pos="*" playerId="edcsxdi27nma8hie"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="1"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="4" code="4" name="Julien Dionne" checkname="DIONNE,JULIEN" gp="1" oncourt="Y" playerId="c39x4nnx99g60i8e"> 
+      <stats oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="2"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="5" code="5" name="Miguel Miljour" checkname="MILJOUR,MIGUEL" gp="1" playerId="ev7j6o43rs0xsgev"> 
+      <stats oreb="2" dreb="4" treb="6" pf="1" tf="0" to="1" tp="2" fgm="1" fga="4" fgm3="0" fga3="0" ftm="0" fta="2" blk="0" stl="3" ast="0" min="13"/>  
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="0" min="2" oreb="1" dreb="2" treb="3" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="2" tp="0" blk="0" stl="1" ast="0" min="5" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="6" code="6" name="Aurel Bakundukize" checkname="BAKUNDUKIZE,AUREL" gp="0" playerId="9t44wfxt2us82hmm"/>  
+    <player uni="7" code="7" name="Antony Victory Thiombiano" checkname="THIOMBIANO,ANTONY VICTORY" gp="1" gs="1" pos="*" playerId="yeep0q27r89n61fx"> 
+      <stats oreb="1" dreb="3" treb="4" pf="0" tf="0" to="4" tp="21" fgm="6" fga="17" fgm3="5" fga3="12" ftm="4" fta="5" blk="0" stl="0" ast="2" min="35"/>  
+      <statsbyprd prd="1" fgm="2" fga="5" fgm3="1" fga3="3" ftm="0" fta="0" tp="5" blk="0" stl="0" ast="0" min="10" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="6" fgm3="1" fga3="4" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="1" min="7" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="2" fga="2" fgm3="2" fga3="2" ftm="3" fta="3" tp="9" blk="0" stl="0" ast="0" min="10" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="4" fgm3="1" fga3="3" ftm="1" fta="2" tp="4" blk="0" stl="0" ast="1" min="8" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="2" dq="0"/> 
+    </player>  
+    <player uni="8" code="8" name="Darcy Girumugisha" checkname="GIRUMUGISHA,DARCY" gp="1" gs="1" pos="*" playerId="3hczphzelw791n5f"> 
+      <stats oreb="0" dreb="1" treb="1" pf="2" tf="0" to="3" tp="11" fgm="5" fga="11" fgm3="1" fga3="5" ftm="0" fta="0" blk="0" stl="3" ast="3" min="31"/>  
+      <statsbyprd prd="1" fgm="3" fga="4" fgm3="0" fga3="1" ftm="0" fta="0" tp="6" blk="0" stl="1" ast="0" min="7" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="6" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="2" fga="6" fgm3="1" fga3="4" ftm="0" fta="0" tp="5" blk="0" stl="2" ast="2" min="10" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="8" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="9" code="9" name="Lukas Juste" checkname="JUSTE,LUKAS" gp="1" oncourt="Y" playerId="anvhurlgggrt7tgi"> 
+      <stats oreb="1" dreb="1" treb="2" pf="0" tf="0" to="1" tp="4" fgm="2" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" blk="1" stl="1" ast="0" min="10"/>  
+      <statsbyprd prd="1" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="3" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="1" stl="0" ast="0" min="5" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="10" code="10" name="Thien Long Trinh" checkname="TRINH,THIEN LONG" gp="1" gs="1" pos="*" playerId="4ze7zf8zfz5f8oi7"> 
+      <stats oreb="1" dreb="1" treb="2" pf="1" tf="0" to="1" tp="10" fgm="3" fga="10" fgm3="2" fga3="6" ftm="2" fta="2" blk="0" stl="0" ast="1" min="22"/>  
+      <statsbyprd prd="1" fgm="1" fga="5" fgm3="1" fga3="2" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="1" min="7" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="1" ftm="2" fta="2" tp="2" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="1" fgm3="1" fga3="1" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="3" fgm3="0" fga3="2" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="6" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="11" code="11" name="Rene Jason Olinga Meke" checkname="MEKE,RENE JASON OLINGA" gp="1" gs="1" pos="*" playerId="i074tez9en3lvrqv"> 
+      <stats oreb="1" dreb="1" treb="2" pf="1" tf="0" to="1" tp="3" fgm="1" fga="5" fgm3="0" fga3="2" ftm="1" fta="2" blk="1" stl="1" ast="0" min="19"/>  
+      <statsbyprd prd="1" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="1" stl="0" ast="0" min="5" oreb="1" dreb="1" treb="2" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="1" ast="0" min="6" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="0" ftm="1" fta="2" tp="1" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="12" code="12" name="Kemi Nkubana" checkname="NKUBANA,KEMI" gp="1" oncourt="Y" playerId="h17suy47r9zaldvh"> 
+      <stats oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" tp="0" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="3"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="13" code="13" name="Étienne Beaumont" checkname="BEAUMONT,ÉTIENNE" gp="1" playerId="cayur8em2tsq2xqn"> 
+      <stats oreb="0" dreb="3" treb="3" pf="2" tf="0" to="4" tp="9" fgm="3" fga="10" fgm3="1" fga3="5" ftm="2" fta="4" blk="1" stl="1" ast="4" min="22"/>  
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="2" min="5" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="4" fgm3="0" fga3="2" ftm="1" fta="2" tp="3" blk="0" stl="0" ast="1" min="8" oreb="0" dreb="2" treb="2" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="3" fgm3="1" fga3="1" ftm="1" fta="2" tp="4" blk="1" stl="1" ast="1" min="6" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="14" code="14" name="Brian Powell Rwaruzuye" checkname="RWARUZUYE,BRIAN POWELL" gp="1" playerId="yco8fg70zgbo8f2h"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="2" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="3"/>  
+      <statsbyprd prd="1" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="21" code="21" name="21 Banc" checkname="BANC,21" gp="1" playerId=""> 
+      <stats oreb="1" dreb="1" treb="2" pf="3" tf="0" to="1" tp="0" fgm="0" fga="2" fgm3="0" fga3="0" ftm="0" fta="3" blk="1" stl="0" ast="0" min="19"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="6" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="3" tp="0" blk="1" stl="0" ast="0" min="7" oreb="1" dreb="1" treb="2" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="0" treb="0" pf="2" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="23" code="23" name="Ruddy Clever Motsebo Sihomnoue" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" gp="1" playerId="0surwt9y61e472s3"> 
+      <stats oreb="2" dreb="4" treb="6" pf="3" tf="0" to="0" tp="0" fgm="0" fga="3" fgm3="0" fga3="0" ftm="0" fta="4" blk="3" stl="1" ast="1" min="16"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="0" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="2" tp="0" blk="1" stl="1" ast="0" min="8" oreb="1" dreb="1" treb="2" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="2" tp="0" blk="0" stl="0" ast="0" min="3" oreb="1" dreb="0" treb="1" pf="2" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="2" stl="0" ast="0" min="5" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="TM" code="TM" name="Team" checkname="TEAM" gp="1" playerId=""> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0"/>  
+      <statsbyprd prd="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/> 
+    </player> 
+  </team>  
+  <plays format="tokens"> 
+    <period number="1" time="10:00"> 
+      <special vh="V" pts_to="0" pts_ch2="6" pts_paint="10" pts_fastb="0" pts_bench="14" ties="1" leads="1" poss_count="0" poss_time="0" score_count="9" score_time="2445" large_lead="3" large_lead_t="1st-05:39"/>  
+      <special vh="H" pts_to="2" pts_ch2="4" pts_paint="12" pts_fastb="0" pts_bench="8" ties="1" leads="2" poss_count="0" poss_time="0" score_count="9" score_time="2150" large_lead="4" large_lead_t="1st-04:20"/>  
+      <summary vh="V" fgm="10" fga="19" fgm3="2" fga3="5" ftm="0" fta="4" blk="1" stl="2" ast="4" oreb="4" dreb="6" treb="10" pf="3" tf="0" to="3"/>  
+      <summary vh="H" fgm="10" fga="21" fgm3="2" fga3="7" ftm="0" fta="0" blk="1" stl="1" ast="4" oreb="2" dreb="7" treb="9" pf="1" tf="0" to="2"/>  
+      <play vh="V" time="09:56" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="09:56" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="BLOCK"/>  
+      <play vh="V" time="09:56" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="09:46" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="GOOD" type="LAYUP" paint="Y" vscore="2" hscore="0"/>  
+      <play vh="H" time="09:28" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="GOOD" type="3PTR" vscore="2" hscore="3"/>  
+      <play vh="H" time="09:28" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="ASSIST"/>  
+      <play vh="V" time="09:03" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="09:03" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="09:01" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="MISS" type="FT"/>  
+      <play vh="V" time="09:01" uni="TM" team="COLLÈGE " checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="09:01" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="MISS" type="FT"/>  
+      <play vh="H" time="09:01" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="08:56" uni="21" team="CÉGEP DE" checkname="BANC,21" action="SUB" type="IN"/>  
+      <play vh="H" time="08:56" uni="3" team="CÉGEP DE" checkname="DIOP,BABAKAR" action="SUB" type="OUT"/>  
+      <play vh="H" time="08:40" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="GOOD" type="LAYUP" paint="Y" vscore="2" hscore="5"/>  
+      <play vh="V" time="08:23" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="FOUL"/>  
+      <play vh="V" time="08:23" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="TURNOVER"/>  
+      <play vh="H" time="08:16" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="08:16" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="08:08" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="GOOD" type="JUMPER" vscore="4" hscore="5"/>  
+      <play vh="H" time="07:44" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="MISS" type="3PTR"/>  
+      <play vh="H" time="07:44" uni="TM" team="CÉGEP DE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="07:44" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="FOUL"/>  
+      <play vh="H" time="07:27" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="07:27" uni="TM" team="COLLÈGE " checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="07:19" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="FOUL"/>  
+      <play vh="V" time="07:19" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="MISS" type="FT"/>  
+      <play vh="V" time="07:19" uni="TM" team="COLLÈGE " checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="07:19" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="MISS" type="FT"/>  
+      <play vh="H" time="07:19" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="07:10" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="07:10" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="07:07" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="TURNOVER"/>  
+      <play vh="V" time="07:07" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="SUB" type="IN"/>  
+      <play vh="V" time="07:07" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="SUB" type="OUT"/>  
+      <play vh="H" time="07:07" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="SUB" type="IN"/>  
+      <play vh="H" time="07:07" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:42" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="TURNOVER"/>  
+      <play vh="V" time="06:41" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="STEAL"/>  
+      <play vh="V" time="06:35" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="MISS" type="3PTR"/>  
+      <play vh="H" time="06:35" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="06:26" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="MISS" type="3PTR"/>  
+      <play vh="V" time="06:26" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="06:17" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="GOOD" type="LAYUP" paint="Y" vscore="6" hscore="5"/>  
+      <play vh="V" time="06:17" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="ASSIST"/>  
+      <play vh="H" time="06:09" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="MISS" type="3PTR"/>  
+      <play vh="V" time="06:09" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="BLOCK"/>  
+      <play vh="V" time="06:09" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:54" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="05:54" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="05:39" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="GOOD" type="JUMPER" vscore="8" hscore="5"/>  
+      <play vh="H" time="05:39" uni="TM" team="CÉGEP DE" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="H" time="05:39" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="SUB" type="IN"/>  
+      <play vh="H" time="05:39" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:38" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="SUB" type="IN"/>  
+      <play vh="V" time="05:38" uni="4" team="COLLÈGE " checkname="DIOUF,PAPE-ALIOU" action="SUB" type="IN"/>  
+      <play vh="V" time="05:38" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:38" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:14" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="GOOD" type="3PTR" vscore="8" hscore="8"/>  
+      <play vh="H" time="05:14" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="ASSIST"/>  
+      <play vh="V" time="04:57" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="04:57" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="04:50" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="GOOD" type="LAYUP" paint="Y" vscore="8" hscore="10"/>  
+      <play vh="H" time="04:50" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="ASSIST"/>  
+      <play vh="V" time="04:36" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="MISS" type="3PTR"/>  
+      <play vh="H" time="04:36" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="04:20" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="GOOD" type="JUMPER" vscore="8" hscore="12"/>  
+      <play vh="V" time="04:07" uni="4" team="COLLÈGE " checkname="DIOUF,PAPE-ALIOU" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="04:07" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="03:51" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="MISS" type="3PTR"/>  
+      <play vh="V" time="03:51" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="03:44" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="GOOD" type="LAYUP" paint="Y" vscore="10" hscore="12"/>  
+      <play vh="H" time="03:35" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="GOOD" type="LAYUP" paint="Y" vscore="10" hscore="14"/>  
+      <play vh="H" time="03:29" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="ASSIST"/>  
+      <play vh="V" time="03:19" uni="4" team="COLLÈGE " checkname="DIOUF,PAPE-ALIOU" action="GOOD" type="3PTR" vscore="13" hscore="14"/>  
+      <play vh="V" time="03:19" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="ASSIST"/>  
+      <play vh="H" time="02:58" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="02:58" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="02:47" uni="4" team="COLLÈGE " checkname="DIOUF,PAPE-ALIOU" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="02:47" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="02:32" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="MISS" type="3PTR"/>  
+      <play vh="H" time="02:32" uni="TM" team="CÉGEP DE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="02:32" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="SUB" type="IN"/>  
+      <play vh="V" time="02:32" uni="22" team="COLLÈGE " checkname="AMINE,OMAR ISSAH" action="SUB" type="IN"/>  
+      <play vh="V" time="02:32" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:32" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="SUB" type="OUT"/>  
+      <play vh="H" time="02:32" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="SUB" type="IN"/>  
+      <play vh="H" time="02:32" uni="9" team="CÉGEP DE" checkname="JUSTE,LUKAS" action="SUB" type="IN"/>  
+      <play vh="H" time="02:32" uni="14" team="CÉGEP DE" checkname="RWARUZUYE,BRIAN POWELL" action="SUB" type="IN"/>  
+      <play vh="H" time="02:32" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="SUB" type="IN"/>  
+      <play vh="H" time="02:32" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="SUB" type="OUT"/>  
+      <play vh="H" time="02:32" uni="21" team="CÉGEP DE" checkname="BANC,21" action="SUB" type="OUT"/>  
+      <play vh="H" time="02:32" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="SUB" type="OUT"/>  
+      <play vh="H" time="02:32" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="SUB" type="OUT"/>  
+      <play vh="H" time="02:12" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="02:12" uni="9" team="CÉGEP DE" checkname="JUSTE,LUKAS" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="02:08" uni="9" team="CÉGEP DE" checkname="JUSTE,LUKAS" action="GOOD" type="LAYUP" paint="Y" vscore="13" hscore="16"/>  
+      <play vh="V" time="02:08" uni="TM" team="COLLÈGE " checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="02:08" uni="22" team="COLLÈGE " checkname="AMINE,OMAR ISSAH" action="FOUL"/>  
+      <play vh="V" time="01:56" uni="4" team="COLLÈGE " checkname="DIOUF,PAPE-ALIOU" action="GOOD" type="LAYUP" paint="Y" vscore="15" hscore="16"/>  
+      <play vh="H" time="01:40" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="GOOD" type="LAYUP" paint="Y" vscore="15" hscore="18"/>  
+      <play vh="V" time="01:24" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="MISS" type="3PTR"/>  
+      <play vh="V" time="01:24" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="01:20" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="GOOD" type="LAYUP" paint="Y" vscore="17" hscore="18"/>  
+      <play vh="H" time="01:11" uni="9" team="CÉGEP DE" checkname="JUSTE,LUKAS" action="TURNOVER"/>  
+      <play vh="V" time="01:08" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="STEAL"/>  
+      <play vh="V" time="01:02" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="TURNOVER"/>  
+      <play vh="H" time="00:59" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="STEAL"/>  
+      <play vh="H" time="00:57" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="00:57" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="00:47" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="GOOD" type="JUMPER" vscore="17" hscore="20"/>  
+      <play vh="V" time="00:36" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="GOOD" type="JUMPER" vscore="19" hscore="20"/>  
+      <play vh="V" time="00:36" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="ASSIST"/>  
+      <play vh="H" time="00:22" uni="14" team="CÉGEP DE" checkname="RWARUZUYE,BRIAN POWELL" action="GOOD" type="LAYUP" paint="Y" vscore="19" hscore="22"/>  
+      <play vh="V" time="00:00" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="GOOD" type="3PTR" vscore="22" hscore="22"/>  
+      <play vh="V" time="00:00" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="ASSIST"/>  
+      <clock time="00:00"/> 
+    </period>  
+    <period number="2" time="10:00"> 
+      <special vh="V" pts_to="2" pts_ch2="0" pts_paint="18" pts_fastb="0" pts_bench="4" ties="1" leads="1" poss_count="0" poss_time="0" score_count="11" score_time="3323" large_lead="13" large_lead_t="2nd-04:04"/>  
+      <special vh="H" pts_to="2" pts_ch2="0" pts_paint="2" pts_fastb="0" pts_bench="3" ties="1" leads="0" poss_count="0" poss_time="0" score_count="6" score_time="1102" large_lead="2" large_lead_t="2nd-09:06"/>  
+      <summary vh="V" fgm="9" fga="17" fgm3="0" fga3="4" ftm="3" fta="4" blk="2" stl="2" ast="7" oreb="1" dreb="11" treb="12" pf="4" tf="0" to="5"/>  
+      <summary vh="H" fgm="3" fga="19" fgm3="1" fga3="9" ftm="3" fta="6" blk="1" stl="4" ast="3" oreb="2" dreb="6" treb="8" pf="3" tf="0" to="4"/>  
+      <play vh="H" time="10:00" uni="9" team="CÉGEP DE" checkname="JUSTE,LUKAS" action="SUB" type="IN"/>  
+      <play vh="H" time="10:00" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="SUB" type="IN"/>  
+      <play vh="H" time="10:00" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="SUB" type="IN"/>  
+      <play vh="H" time="10:00" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="SUB" type="OUT"/>  
+      <play vh="H" time="10:00" uni="3" team="CÉGEP DE" checkname="DIOP,BABAKAR" action="SUB" type="OUT"/>  
+      <play vh="H" time="10:00" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="SUB" type="OUT"/>  
+      <play vh="V" time="09:47" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="SUB" type="IN"/>  
+      <play vh="V" time="09:47" uni="22" team="COLLÈGE " checkname="AMINE,OMAR ISSAH" action="SUB" type="IN"/>  
+      <play vh="V" time="09:47" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="SUB" type="OUT"/>  
+      <play vh="V" time="09:47" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="SUB" type="OUT"/>  
+      <play vh="H" time="09:39" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="MISS" type="3PTR"/>  
+      <play vh="H" time="09:39" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="09:26" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="MISS" type="3PTR"/>  
+      <play vh="V" time="09:26" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="09:12" uni="9" team="CÉGEP DE" checkname="JUSTE,LUKAS" action="STEAL"/>  
+      <play vh="V" time="09:09" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="TURNOVER"/>  
+      <play vh="H" time="09:06" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="GOOD" type="LAYUP" paint="Y" vscore="22" hscore="24"/>  
+      <play vh="H" time="09:06" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="ASSIST"/>  
+      <play vh="V" time="08:55" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="GOOD" type="LAYUP" paint="Y" vscore="24" hscore="24"/>  
+      <play vh="V" time="08:55" uni="22" team="COLLÈGE " checkname="AMINE,OMAR ISSAH" action="ASSIST"/>  
+      <play vh="H" time="08:41" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="08:41" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="08:35" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="GOOD" type="DUNK" paint="Y" vscore="26" hscore="24"/>  
+      <play vh="V" time="08:35" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="ASSIST"/>  
+      <play vh="H" time="08:25" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="TURNOVER"/>  
+      <play vh="V" time="08:23" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="STEAL"/>  
+      <play vh="V" time="08:17" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="TURNOVER"/>  
+      <play vh="H" time="08:15" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="STEAL"/>  
+      <play vh="H" time="08:02" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="TURNOVER"/>  
+      <play vh="V" time="08:02" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="SUB" type="IN"/>  
+      <play vh="V" time="08:02" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="SUB" type="OUT"/>  
+      <play vh="H" time="08:02" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="SUB" type="IN"/>  
+      <play vh="H" time="08:02" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="SUB" type="IN"/>  
+      <play vh="H" time="08:02" uni="9" team="CÉGEP DE" checkname="JUSTE,LUKAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="08:02" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="SUB" type="OUT"/>  
+      <play vh="H" time="07:49" uni="1" team="CÉGEP DE" checkname="DESMARAIS,NOAH" action="SUB" type="IN"/>  
+      <play vh="H" time="07:49" uni="21" team="CÉGEP DE" checkname="BANC,21" action="SUB" type="IN"/>  
+      <play vh="H" time="07:49" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="SUB" type="OUT"/>  
+      <play vh="H" time="07:49" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="SUB" type="OUT"/>  
+      <play vh="V" time="07:47" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="07:47" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="BLOCK"/>  
+      <play vh="V" time="07:47" uni="TM" team="COLLÈGE " checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="07:37" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="MISS" type="3PTR"/>  
+      <play vh="H" time="07:37" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="07:33" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="MISS" type="3PTR"/>  
+      <play vh="V" time="07:33" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="07:19" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="GOOD" type="LAYUP" paint="Y" vscore="28" hscore="24"/>  
+      <play vh="V" time="07:19" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="ASSIST"/>  
+      <play vh="H" time="07:00" uni="1" team="CÉGEP DE" checkname="DESMARAIS,NOAH" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="07:00" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="06:51" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="FOUL"/>  
+      <play vh="V" time="06:51" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="MISS" type="FT"/>  
+      <play vh="V" time="06:51" uni="TM" team="COLLÈGE " checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="06:51" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="GOOD" type="FT" vscore="29" hscore="24"/>  
+      <play vh="V" time="06:51" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="SUB" type="IN"/>  
+      <play vh="V" time="06:51" uni="22" team="COLLÈGE " checkname="AMINE,OMAR ISSAH" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:51" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="SUB" type="IN"/>  
+      <play vh="H" time="06:51" uni="21" team="CÉGEP DE" checkname="BANC,21" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:46" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="TURNOVER"/>  
+      <play vh="V" time="06:36" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="GOOD" type="LAYUP" paint="Y" vscore="31" hscore="24"/>  
+      <play vh="V" time="06:36" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="ASSIST"/>  
+      <play vh="H" time="06:10" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="06:10" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="BLOCK"/>  
+      <play vh="V" time="06:10" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="06:02" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="GOOD" type="LAYUP" paint="Y" vscore="33" hscore="24"/>  
+      <play vh="V" time="06:02" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="ASSIST"/>  
+      <play vh="H" time="06:02" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="MISS" type="FT"/>  
+      <play vh="H" time="06:02" uni="TM" team="CÉGEP DE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="05:59" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="SUB" type="IN"/>  
+      <play vh="H" time="05:59" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:51" uni="1" team="CÉGEP DE" checkname="DESMARAIS,NOAH" action="MISS" type="3PTR"/>  
+      <play vh="V" time="05:51" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:37" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="05:37" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:36" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="SUB" type="IN"/>  
+      <play vh="V" time="05:36" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:35" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="FOUL"/>  
+      <play vh="H" time="05:35" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="SUB" type="IN"/>  
+      <play vh="H" time="05:35" uni="1" team="CÉGEP DE" checkname="DESMARAIS,NOAH" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:25" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="MISS" type="3PTR"/>  
+      <play vh="H" time="05:25" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="05:21" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="MISS" type="FT"/>  
+      <play vh="H" time="05:21" uni="TM" team="CÉGEP DE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="05:18" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="MISS" type="DUNK"/>  
+      <play vh="V" time="05:18" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:12" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="TURNOVER"/>  
+      <play vh="H" time="05:12" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="STEAL"/>  
+      <play vh="V" time="05:00" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="GOOD" type="LAYUP" paint="Y" vscore="35" hscore="24"/>  
+      <play vh="H" time="04:51" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="TURNOVER"/>  
+      <play vh="V" time="04:50" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="STEAL"/>  
+      <play vh="V" time="04:43" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="MISS" type="3PTR"/>  
+      <play vh="H" time="04:43" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="04:35" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="MISS" type="3PTR"/>  
+      <play vh="V" time="04:35" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="BLOCK"/>  
+      <play vh="H" time="04:35" uni="TM" team="CÉGEP DE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="04:32" uni="4" team="COLLÈGE " checkname="DIOUF,PAPE-ALIOU" action="SUB" type="IN"/>  
+      <play vh="V" time="04:32" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:16" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="MISS" type="3PTR"/>  
+      <play vh="V" time="04:16" uni="TM" team="COLLÈGE " checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="04:16" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="SUB" type="IN"/>  
+      <play vh="H" time="04:16" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:04" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="FOUL"/>  
+      <play vh="H" time="04:04" uni="TM" team="CÉGEP DE" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="04:04" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="GOOD" type="FT" vscore="36" hscore="24"/>  
+      <play vh="V" time="04:04" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="GOOD" type="FT" vscore="37" hscore="24"/>  
+      <play vh="V" time="04:04" uni="7" team="COLLÈGE " checkname="ASSIMAKOPOULOS,NICHOLAS" action="SUB" type="IN"/>  
+      <play vh="V" time="04:04" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:04" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="SUB" type="IN"/>  
+      <play vh="H" time="04:04" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="SUB" type="OUT"/>  
+      <play vh="H" time="03:42" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="GOOD" type="3PTR" vscore="37" hscore="27"/>  
+      <play vh="H" time="03:42" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="ASSIST"/>  
+      <play vh="H" time="03:35" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="STEAL"/>  
+      <play vh="V" time="03:33" uni="7" team="COLLÈGE " checkname="ASSIMAKOPOULOS,NICHOLAS" action="TURNOVER"/>  
+      <play vh="H" time="03:21" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="03:21" uni="4" team="COLLÈGE " checkname="DIOUF,PAPE-ALIOU" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="03:11" uni="4" team="COLLÈGE " checkname="DIOUF,PAPE-ALIOU" action="GOOD" type="LAYUP" paint="Y" vscore="39" hscore="27"/>  
+      <play vh="V" time="02:56" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="FOUL"/>  
+      <play vh="H" time="02:56" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="MISS" type="FT"/>  
+      <play vh="H" time="02:56" uni="TM" team="CÉGEP DE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="02:56" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="GOOD" type="FT" vscore="39" hscore="28"/>  
+      <play vh="V" time="02:56" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="SUB" type="IN"/>  
+      <play vh="V" time="02:56" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="SUB" type="IN"/>  
+      <play vh="V" time="02:56" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:56" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:34" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="GOOD" type="LAYUP" paint="Y" vscore="41" hscore="28"/>  
+      <play vh="V" time="02:34" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="ASSIST"/>  
+      <play vh="H" time="02:20" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="GOOD" type="JUMPER" vscore="41" hscore="30"/>  
+      <play vh="H" time="02:20" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="ASSIST"/>  
+      <play vh="V" time="02:08" uni="4" team="COLLÈGE " checkname="DIOUF,PAPE-ALIOU" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="02:08" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="02:03" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="02:03" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:51" uni="4" team="COLLÈGE " checkname="DIOUF,PAPE-ALIOU" action="MISS" type="3PTR"/>  
+      <play vh="V" time="01:51" uni="7" team="COLLÈGE " checkname="ASSIMAKOPOULOS,NICHOLAS" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="01:46" uni="7" team="COLLÈGE " checkname="ASSIMAKOPOULOS,NICHOLAS" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="01:46" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="01:30" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="MISS" type="3PTR"/>  
+      <play vh="V" time="01:30" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="01:17" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="FOUL"/>  
+      <play vh="V" time="01:17" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="SUB" type="IN"/>  
+      <play vh="V" time="01:17" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:17" uni="12" team="CÉGEP DE" checkname="NKUBANA,KEMI" action="SUB" type="IN"/>  
+      <play vh="H" time="01:17" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="SUB" type="IN"/>  
+      <play vh="H" time="01:17" uni="21" team="CÉGEP DE" checkname="BANC,21" action="SUB" type="IN"/>  
+      <play vh="H" time="01:17" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:17" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:17" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="SUB" type="OUT"/>  
+      <play vh="V" time="01:07" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="GOOD" type="LAYUP" paint="Y" vscore="43" hscore="30"/>  
+      <play vh="V" time="01:07" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="ASSIST"/>  
+      <play vh="H" time="00:43" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="00:43" uni="TM" team="CÉGEP DE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="00:43" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="FOUL"/>  
+      <play vh="H" time="00:36" uni="21" team="CÉGEP DE" checkname="BANC,21" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="00:36" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="00:23" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="MISS" type="3PTR"/>  
+      <play vh="H" time="00:23" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="00:09" uni="7" team="COLLÈGE " checkname="ASSIMAKOPOULOS,NICHOLAS" action="FOUL"/>  
+      <play vh="H" time="00:09" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="GOOD" type="FT" vscore="43" hscore="31"/>  
+      <play vh="H" time="00:09" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="GOOD" type="FT" vscore="43" hscore="32"/>  
+      <play vh="V" time="00:01" uni="4" team="COLLÈGE " checkname="DIOUF,PAPE-ALIOU" action="TURNOVER"/>  
+      <clock time="00:00"/> 
+    </period>  
+    <period number="3" time="10:00"> 
+      <special vh="V" pts_to="6" pts_ch2="2" pts_paint="20" pts_fastb="0" pts_bench="6" ties="0" leads="0" poss_count="0" poss_time="0" score_count="13" score_time="3736" large_lead="15" large_lead_t="3rd-09:04"/>  
+      <special vh="H" pts_to="6" pts_ch2="0" pts_paint="0" pts_fastb="0" pts_bench="4" ties="0" leads="0" poss_count="0" poss_time="0" score_count="11" score_time="2852" large_lead="0" large_lead_t="-"/>  
+      <summary vh="V" fgm="10" fga="18" fgm3="0" fga3="2" ftm="2" fta="6" blk="0" stl="3" ast="3" oreb="5" dreb="8" treb="13" pf="8" tf="0" to="7"/>  
+      <summary vh="H" fgm="6" fga="15" fgm3="5" fga3="8" ftm="5" fta="14" blk="2" stl="4" ast="3" oreb="3" dreb="3" treb="6" pf="6" tf="0" to="4"/>  
+      <play vh="H" time="10:00" uni="21" team="CÉGEP DE" checkname="BANC,21" action="SUB" type="IN"/>  
+      <play vh="H" time="10:00" uni="3" team="CÉGEP DE" checkname="DIOP,BABAKAR" action="SUB" type="OUT"/>  
+      <play vh="V" time="09:51" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="TURNOVER"/>  
+      <play vh="H" time="09:25" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="MISS" type="3PTR"/>  
+      <play vh="V" time="09:25" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="09:17" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="GOOD" type="LAYUP" paint="Y" vscore="45" hscore="32"/>  
+      <play vh="H" time="09:11" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="TURNOVER"/>  
+      <play vh="V" time="09:09" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="STEAL"/>  
+      <play vh="V" time="09:04" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="GOOD" type="LAYUP" paint="Y" vscore="47" hscore="32"/>  
+      <play vh="H" time="08:38" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="GOOD" type="3PTR" vscore="47" hscore="35"/>  
+      <play vh="H" time="08:38" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="ASSIST"/>  
+      <play vh="V" time="08:19" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="TURNOVER"/>  
+      <play vh="H" time="08:08" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="08:08" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="07:57" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="07:57" uni="TM" team="CÉGEP DE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="07:38" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="GOOD" type="3PTR" vscore="47" hscore="38"/>  
+      <play vh="H" time="07:38" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="ASSIST"/>  
+      <play vh="V" time="07:22" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="GOOD" type="LAYUP" paint="Y" vscore="49" hscore="38"/>  
+      <play vh="H" time="06:58" uni="21" team="CÉGEP DE" checkname="BANC,21" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="06:58" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="06:38" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="MISS" type="3PTR"/>  
+      <play vh="V" time="06:38" uni="TM" team="COLLÈGE " checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="06:32" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="MISS" type="3PTR"/>  
+      <play vh="V" time="06:32" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="06:27" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="06:27" uni="21" team="CÉGEP DE" checkname="BANC,21" action="BLOCK"/>  
+      <play vh="V" time="06:27" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="06:27" uni="21" team="CÉGEP DE" checkname="BANC,21" action="FOUL"/>  
+      <play vh="V" time="06:27" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="MISS" type="FT"/>  
+      <play vh="V" time="06:27" uni="TM" team="COLLÈGE " checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="06:27" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="MISS" type="FT"/>  
+      <play vh="V" time="06:27" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="06:27" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="SUB" type="IN"/>  
+      <play vh="V" time="06:27" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:25" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="FOUL"/>  
+      <play vh="V" time="06:25" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="MISS" type="FT"/>  
+      <play vh="V" time="06:25" uni="TM" team="COLLÈGE " checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="06:25" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="MISS" type="FT"/>  
+      <play vh="V" time="06:25" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="06:18" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="GOOD" type="LAYUP" paint="Y" vscore="51" hscore="38"/>  
+      <play vh="V" time="06:18" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="FOUL"/>  
+      <play vh="H" time="06:12" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="SUB" type="IN"/>  
+      <play vh="H" time="06:12" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:05" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="06:05" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:47" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="05:47" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="05:44" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="05:44" uni="21" team="CÉGEP DE" checkname="BANC,21" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="05:34" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="05:34" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:29" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="GOOD" type="LAYUP" paint="Y" vscore="53" hscore="38"/>  
+      <play vh="V" time="05:29" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="ASSIST"/>  
+      <play vh="H" time="05:02" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="GOOD" type="3PTR" vscore="53" hscore="41"/>  
+      <play vh="H" time="05:02" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="ASSIST"/>  
+      <play vh="V" time="04:42" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="04:42" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="04:35" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="FOUL"/>  
+      <play vh="H" time="04:35" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="MISS" type="FT"/>  
+      <play vh="H" time="04:35" uni="TM" team="CÉGEP DE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="04:35" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="GOOD" type="FT" vscore="53" hscore="42"/>  
+      <play vh="V" time="04:35" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="SUB" type="IN"/>  
+      <play vh="V" time="04:35" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="SUB" type="IN"/>  
+      <play vh="V" time="04:35" uni="22" team="COLLÈGE " checkname="AMINE,OMAR ISSAH" action="SUB" type="IN"/>  
+      <play vh="V" time="04:35" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:35" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:35" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:35" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="SUB" type="IN"/>  
+      <play vh="H" time="04:35" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="SUB" type="IN"/>  
+      <play vh="H" time="04:35" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:35" uni="21" team="CÉGEP DE" checkname="BANC,21" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:30" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="FOUL"/>  
+      <play vh="V" time="04:22" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="GOOD" type="LAYUP" paint="Y" vscore="55" hscore="42"/>  
+      <play vh="V" time="04:01" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="FOUL"/>  
+      <play vh="H" time="04:01" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="GOOD" type="FT" vscore="55" hscore="43"/>  
+      <play vh="H" time="04:01" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="MISS" type="FT"/>  
+      <play vh="H" time="04:01" uni="TM" team="CÉGEP DE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="04:01" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="FOUL"/>  
+      <play vh="H" time="03:56" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="GOOD" type="JUMPER" vscore="55" hscore="45"/>  
+      <play vh="V" time="03:40" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="TURNOVER"/>  
+      <play vh="V" time="03:40" uni="22" team="COLLÈGE " checkname="AMINE,OMAR ISSAH" action="FOUL"/>  
+      <play vh="H" time="03:40" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="STEAL"/>  
+      <play vh="H" time="03:40" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="MISS" type="FT"/>  
+      <play vh="H" time="03:40" uni="TM" team="CÉGEP DE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="03:40" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="MISS" type="FT"/>  
+      <play vh="H" time="03:40" uni="TM" team="CÉGEP DE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="03:40" uni="4" team="COLLÈGE " checkname="DIOUF,PAPE-ALIOU" action="SUB" type="IN"/>  
+      <play vh="V" time="03:40" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:39" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="STEAL"/>  
+      <play vh="V" time="03:36" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="GOOD" type="LAYUP" paint="Y" vscore="57" hscore="45"/>  
+      <play vh="V" time="03:36" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="ASSIST"/>  
+      <play vh="H" time="03:31" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="GOOD" type="3PTR" vscore="57" hscore="48"/>  
+      <play vh="V" time="03:09" uni="4" team="COLLÈGE " checkname="DIOUF,PAPE-ALIOU" action="TURNOVER"/>  
+      <play vh="H" time="03:07" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="STEAL"/>  
+      <play vh="H" time="02:59" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="GOOD" type="3PTR" vscore="57" hscore="51"/>  
+      <play vh="V" time="02:56" uni="TM" team="COLLÈGE " checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="H" time="02:48" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="FOUL"/>  
+      <play vh="V" time="02:38" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="TURNOVER"/>  
+      <play vh="V" time="02:24" uni="22" team="COLLÈGE " checkname="AMINE,OMAR ISSAH" action="FOUL"/>  
+      <play vh="H" time="02:24" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="GOOD" type="FT" vscore="57" hscore="52"/>  
+      <play vh="H" time="02:24" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="GOOD" type="FT" vscore="57" hscore="53"/>  
+      <play vh="H" time="02:24" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="GOOD" type="FT" vscore="57" hscore="54"/>  
+      <play vh="V" time="02:24" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="SUB" type="IN"/>  
+      <play vh="V" time="02:24" uni="22" team="COLLÈGE " checkname="AMINE,OMAR ISSAH" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:06" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="GOOD" type="LAYUP" paint="Y" vscore="59" hscore="54"/>  
+      <play vh="H" time="01:54" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="FOUL"/>  
+      <play vh="H" time="01:54" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="TURNOVER"/>  
+      <play vh="V" time="01:54" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="SUB" type="IN"/>  
+      <play vh="V" time="01:54" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="SUB" type="OUT"/>  
+      <play vh="V" time="01:38" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="GOOD" type="LAYUP" paint="Y" vscore="61" hscore="54"/>  
+      <play vh="V" time="01:38" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="ASSIST"/>  
+      <play vh="H" time="01:27" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="01:27" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="01:25" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="FOUL"/>  
+      <play vh="H" time="01:25" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="MISS" type="FT"/>  
+      <play vh="H" time="01:25" uni="TM" team="CÉGEP DE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="01:25" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="MISS" type="FT"/>  
+      <play vh="V" time="01:25" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="01:23" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="FOUL"/>  
+      <play vh="V" time="01:23" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="GOOD" type="FT" vscore="62" hscore="54"/>  
+      <play vh="V" time="01:23" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="GOOD" type="FT" vscore="63" hscore="54"/>  
+      <play vh="H" time="01:23" uni="21" team="CÉGEP DE" checkname="BANC,21" action="SUB" type="IN"/>  
+      <play vh="H" time="01:23" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:14" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="MISS" type="3PTR"/>  
+      <play vh="H" time="01:14" uni="21" team="CÉGEP DE" checkname="BANC,21" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="01:10" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="TURNOVER"/>  
+      <play vh="H" time="01:03" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="STEAL"/>  
+      <play vh="V" time="01:00" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="TURNOVER"/>  
+      <play vh="H" time="00:51" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="MISS" type="3PTR"/>  
+      <play vh="H" time="00:51" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="00:48" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="00:48" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="00:42" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="00:42" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="BLOCK"/>  
+      <play vh="H" time="00:42" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:32" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="TURNOVER"/>  
+      <play vh="V" time="00:30" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="STEAL"/>  
+      <play vh="V" time="00:27" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="GOOD" type="LAYUP" paint="Y" vscore="65" hscore="54"/>  
+      <play vh="V" time="00:14" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="FOUL"/>  
+      <play vh="H" time="00:14" uni="21" team="CÉGEP DE" checkname="BANC,21" action="MISS" type="FT"/>  
+      <play vh="H" time="00:14" uni="TM" team="CÉGEP DE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="00:14" uni="21" team="CÉGEP DE" checkname="BANC,21" action="MISS" type="FT"/>  
+      <play vh="H" time="00:14" uni="TM" team="CÉGEP DE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="00:14" uni="21" team="CÉGEP DE" checkname="BANC,21" action="MISS" type="FT"/>  
+      <play vh="V" time="00:14" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="00:14" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="SUB" type="IN"/>  
+      <play vh="V" time="00:14" uni="4" team="COLLÈGE " checkname="DIOUF,PAPE-ALIOU" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:00" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="TURNOVER"/>  
+      <play vh="H" time="00:00" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="STEAL"/>  
+      <clock time="00:00"/> 
+    </period>  
+    <period number="4" time="10:00"> 
+      <special vh="V" pts_to="9" pts_ch2="8" pts_paint="18" pts_fastb="0" pts_bench="15" ties="0" leads="0" poss_count="0" poss_time="0" score_count="13" score_time="4103" large_lead="27" large_lead_t="4th-00:12"/>  
+      <special vh="H" pts_to="0" pts_ch2="2" pts_paint="4" pts_fastb="0" pts_bench="2" ties="0" leads="0" poss_count="0" poss_time="0" score_count="4" score_time="1300" large_lead="0" large_lead_t="-"/>  
+      <summary vh="V" fgm="10" fga="23" fgm3="1" fga3="4" ftm="3" fta="4" blk="1" stl="4" ast="4" oreb="9" dreb="9" treb="18" pf="2" tf="0" to="4"/>  
+      <summary vh="H" fgm="3" fga="15" fgm3="1" fga3="7" ftm="1" fta="2" blk="3" stl="1" ast="1" oreb="3" dreb="3" treb="6" pf="5" tf="0" to="8"/>  
+      <play vh="V" time="10:00" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="SUB" type="IN"/>  
+      <play vh="V" time="10:00" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="SUB" type="OUT"/>  
+      <play vh="H" time="10:00" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="SUB" type="IN"/>  
+      <play vh="H" time="10:00" uni="21" team="CÉGEP DE" checkname="BANC,21" action="SUB" type="IN"/>  
+      <play vh="H" time="10:00" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="SUB" type="IN"/>  
+      <play vh="H" time="10:00" uni="3" team="CÉGEP DE" checkname="DIOP,BABAKAR" action="SUB" type="OUT"/>  
+      <play vh="H" time="10:00" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="SUB" type="OUT"/>  
+      <play vh="H" time="10:00" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="SUB" type="OUT"/>  
+      <play vh="V" time="09:51" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="GOOD" type="LAYUP" paint="Y" vscore="67" hscore="54"/>  
+      <play vh="H" time="09:35" uni="21" team="CÉGEP DE" checkname="BANC,21" action="FOUL"/>  
+      <play vh="H" time="09:35" uni="21" team="CÉGEP DE" checkname="BANC,21" action="TURNOVER"/>  
+      <play vh="H" time="09:25" uni="21" team="CÉGEP DE" checkname="BANC,21" action="FOUL"/>  
+      <play vh="V" time="09:25" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="GOOD" type="FT" vscore="68" hscore="54"/>  
+      <play vh="V" time="09:25" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="MISS" type="FT"/>  
+      <play vh="V" time="09:25" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="09:23" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="GOOD" type="LAYUP" paint="Y" vscore="70" hscore="54"/>  
+      <play vh="H" time="09:11" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="GOOD" type="3PTR" vscore="70" hscore="57"/>  
+      <play vh="H" time="08:57" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="SUB" type="IN"/>  
+      <play vh="H" time="08:57" uni="21" team="CÉGEP DE" checkname="BANC,21" action="SUB" type="OUT"/>  
+      <play vh="V" time="08:46" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="MISS" type="3PTR"/>  
+      <play vh="V" time="08:46" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="08:43" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="08:43" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="BLOCK"/>  
+      <play vh="V" time="08:43" uni="TM" team="COLLÈGE " checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="08:38" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="08:38" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="BLOCK"/>  
+      <play vh="V" time="08:38" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="08:32" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="TURNOVER"/>  
+      <play vh="H" time="08:30" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="STEAL"/>  
+      <play vh="H" time="08:27" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="TURNOVER"/>  
+      <play vh="V" time="08:24" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="STEAL"/>  
+      <play vh="V" time="08:23" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="GOOD" type="LAYUP" paint="Y" vscore="72" hscore="57"/>  
+      <play vh="H" time="07:59" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="MISS" type="3PTR"/>  
+      <play vh="H" time="07:59" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="07:54" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="TURNOVER"/>  
+      <play vh="V" time="07:54" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="STEAL"/>  
+      <play vh="V" time="07:54" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="TURNOVER"/>  
+      <play vh="H" time="07:50" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="FOUL"/>  
+      <play vh="H" time="07:50" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="TURNOVER"/>  
+      <play vh="V" time="07:39" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="07:39" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="07:36" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="TURNOVER"/>  
+      <play vh="V" time="07:33" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="STEAL"/>  
+      <play vh="V" time="07:30" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="07:30" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="07:25" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="GOOD" type="LAYUP" paint="Y" vscore="74" hscore="57"/>  
+      <play vh="V" time="07:15" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="FOUL"/>  
+      <play vh="H" time="07:15" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="GOOD" type="FT" vscore="74" hscore="58"/>  
+      <play vh="H" time="07:15" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="MISS" type="FT"/>  
+      <play vh="H" time="07:15" uni="TM" team="CÉGEP DE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="07:15" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="SUB" type="IN"/>  
+      <play vh="V" time="07:15" uni="1" team="COLLÈGE " checkname="ROSA,NOAH" action="SUB" type="OUT"/>  
+      <play vh="H" time="07:15" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="SUB" type="IN"/>  
+      <play vh="H" time="07:15" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="SUB" type="IN"/>  
+      <play vh="H" time="07:15" uni="5" team="CÉGEP DE" checkname="MILJOUR,MIGUEL" action="SUB" type="OUT"/>  
+      <play vh="H" time="07:15" uni="13" team="CÉGEP DE" checkname="BEAUMONT,ÉTIENNE" action="SUB" type="OUT"/>  
+      <play vh="H" time="07:05" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="MISS" type="3PTR"/>  
+      <play vh="V" time="07:05" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="06:43" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="06:43" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="06:37" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="GOOD" type="LAYUP" paint="Y" vscore="76" hscore="58"/>  
+      <play vh="H" time="06:20" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="MISS" type="3PTR"/>  
+      <play vh="V" time="06:20" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="06:06" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="GOOD" type="LAYUP" paint="Y" vscore="78" hscore="58"/>  
+      <play vh="V" time="06:06" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="ASSIST"/>  
+      <play vh="H" time="06:03" uni="TM" team="CÉGEP DE" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="H" time="05:43" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="MISS" type="3PTR"/>  
+      <play vh="V" time="05:43" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:40" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="SUB" type="IN"/>  
+      <play vh="V" time="05:40" uni="12" team="COLLÈGE " checkname="WOODS,CAMERON" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:35" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="TURNOVER"/>  
+      <play vh="H" time="05:18" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="05:18" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:03" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="05:03" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="04:46" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="04:46" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="04:34" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="MISS" type="3PTR"/>  
+      <play vh="H" time="04:34" uni="TM" team="CÉGEP DE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="04:34" uni="9" team="CÉGEP DE" checkname="JUSTE,LUKAS" action="SUB" type="IN"/>  
+      <play vh="H" time="04:34" uni="11" team="CÉGEP DE" checkname="MEKE,RENE JASON OLINGA" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:14" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="MISS" type="3PTR"/>  
+      <play vh="V" time="04:14" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="04:13" uni="21" team="CÉGEP DE" checkname="BANC,21" action="SUB" type="IN"/>  
+      <play vh="H" time="04:13" uni="23" team="CÉGEP DE" checkname="SIHOMNOUE,RUDDY CLEVER MOTSEBO" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:07" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="GOOD" type="LAYUP" paint="Y" vscore="80" hscore="58"/>  
+      <play vh="H" time="03:48" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="TURNOVER"/>  
+      <play vh="V" time="03:31" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="03:31" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="03:28" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="03:28" uni="9" team="CÉGEP DE" checkname="JUSTE,LUKAS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="03:24" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="03:24" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="BLOCK"/>  
+      <play vh="V" time="03:24" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="03:14" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="GOOD" type="DUNK" paint="Y" vscore="82" hscore="58"/>  
+      <play vh="V" time="03:14" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="ASSIST"/>  
+      <play vh="H" time="03:02" uni="9" team="CÉGEP DE" checkname="JUSTE,LUKAS" action="GOOD" type="LAYUP" paint="Y" vscore="82" hscore="60"/>  
+      <play vh="H" time="02:55" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="ASSIST"/>  
+      <play vh="V" time="02:48" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="GOOD" type="3PTR" vscore="85" hscore="60"/>  
+      <play vh="V" time="02:48" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="ASSIST"/>  
+      <play vh="V" time="02:38" uni="7" team="COLLÈGE " checkname="ASSIMAKOPOULOS,NICHOLAS" action="SUB" type="IN"/>  
+      <play vh="V" time="02:38" uni="8" team="COLLÈGE " checkname="KERWIN,ALAN" action="SUB" type="OUT"/>  
+      <play vh="H" time="02:16" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="MISS" type="3PTR"/>  
+      <play vh="H" time="02:16" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="02:12" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="GOOD" type="LAYUP" paint="Y" vscore="85" hscore="62"/>  
+      <play vh="V" time="01:59" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="01:59" uni="9" team="CÉGEP DE" checkname="JUSTE,LUKAS" action="BLOCK"/>  
+      <play vh="V" time="01:59" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="01:59" uni="12" team="CÉGEP DE" checkname="NKUBANA,KEMI" action="SUB" type="IN"/>  
+      <play vh="H" time="01:59" uni="1" team="CÉGEP DE" checkname="DESMARAIS,NOAH" action="SUB" type="IN"/>  
+      <play vh="H" time="01:59" uni="8" team="CÉGEP DE" checkname="GIRUMUGISHA,DARCY" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:59" uni="7" team="CÉGEP DE" checkname="THIOMBIANO,ANTONY VICTORY" action="SUB" type="OUT"/>  
+      <play vh="V" time="01:47" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="SUB" type="IN"/>  
+      <play vh="V" time="01:47" uni="6" team="COLLÈGE " checkname="BLAIS,ANTONNY PERAZA" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:34" uni="1" team="CÉGEP DE" checkname="DESMARAIS,NOAH" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="01:34" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="01:31" uni="2" team="CÉGEP DE" checkname="BENNETT,BRIN" action="SUB" type="IN"/>  
+      <play vh="H" time="01:31" uni="4" team="CÉGEP DE" checkname="DIONNE,JULIEN" action="SUB" type="IN"/>  
+      <play vh="H" time="01:31" uni="21" team="CÉGEP DE" checkname="BANC,21" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:31" uni="10" team="CÉGEP DE" checkname="TRINH,THIEN LONG" action="SUB" type="OUT"/>  
+      <play vh="V" time="01:14" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="FOUL"/>  
+      <play vh="V" time="01:14" uni="3" team="COLLÈGE " checkname="FILS,PARLO WESLE" action="TURNOVER"/>  
+      <play vh="H" time="00:56" uni="2" team="CÉGEP DE" checkname="BENNETT,BRIN" action="FOUL"/>  
+      <play vh="H" time="00:56" uni="2" team="CÉGEP DE" checkname="BENNETT,BRIN" action="TURNOVER"/>  
+      <play vh="V" time="00:56" uni="22" team="COLLÈGE " checkname="AMINE,OMAR ISSAH" action="SUB" type="IN"/>  
+      <play vh="V" time="00:56" uni="23" team="COLLÈGE " checkname="TSHIZANGA,RANDY" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:45" uni="7" team="COLLÈGE " checkname="ASSIMAKOPOULOS,NICHOLAS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="00:45" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="00:40" uni="22" team="COLLÈGE " checkname="AMINE,OMAR ISSAH" action="GOOD" type="LAYUP" paint="Y" vscore="87" hscore="62"/>  
+      <play vh="V" time="00:40" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="ASSIST"/>  
+      <play vh="H" time="00:19" uni="9" team="CÉGEP DE" checkname="JUSTE,LUKAS" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="00:19" uni="12" team="CÉGEP DE" checkname="NKUBANA,KEMI" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="00:15" uni="12" team="CÉGEP DE" checkname="NKUBANA,KEMI" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="00:15" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:12" uni="4" team="CÉGEP DE" checkname="DIONNE,JULIEN" action="FOUL"/>  
+      <play vh="V" time="00:12" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="GOOD" type="FT" vscore="88" hscore="62"/>  
+      <play vh="V" time="00:12" uni="10" team="COLLÈGE " checkname="DEKSS,JASON EL" action="GOOD" type="FT" vscore="89" hscore="62"/>  
+      <play vh="H" time="00:09" uni="2" team="CÉGEP DE" checkname="BENNETT,BRIN" action="TURNOVER"/>  
+      <play vh="V" time="00:05" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="STEAL"/>  
+      <play vh="V" time="00:02" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="00:02" uni="9" team="COLLÈGE " checkname="JOSEPH,ALLEN-WOLFE" action="REBOUND" type="OFF"/>  
+      <clock time="00:00"/> 
+    </period> 
+  </plays> 
+</bbgame>
