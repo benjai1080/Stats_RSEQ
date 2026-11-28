@@ -39,6 +39,10 @@ STATS_APP = "https://statistiques-bb-cold1-rseq.vercel.app/"
 MONTREAL = ZoneInfo("America/Montreal")
 RETRY_DAYS = 21            # au-delà, une feuille toujours absente n'empêche plus de dormir
 USER_AGENT = "Stats_RSEQ (https://github.com/benjai1080/Stats_RSEQ)"
+# Page du workflow « Mise à jour du site » : son bouton « Run workflow » ne marche que pour qui a
+# les droits d'écriture sur le dépôt. Le site public ne peut pas lancer la mise à jour lui-même
+# sans contenir une clé GitHub que tout visiteur pourrait copier.
+UPDATE_URL = "https://github.com/benjai1080/Stats_RSEQ/actions/workflows/mise-a-jour.yml"
 
 
 def http_get(url, headers=None, timeout=30):
@@ -210,9 +214,12 @@ def build(team, ligue, out_dir, folder, archive_link=None, now=None):
         raise SystemExit(f"Aucune feuille de match pour « {team} » en {cal['saison']}.")
     season = Season(team, games, skipped)
     bench = league_benchmarks(all_games, f"RSEQ {ligue.split('/')[-1]} {cal['saison']}")
-    links = (f'<div class="meta" style="margin-top:8px">Mis à jour le {today.isoformat()} · '
-             f'<a href="{archive_link}">saison précédente</a></div>' if archive_link else
-             f'<div class="meta" style="margin-top:8px">Mis à jour le {today.isoformat()}</div>')
+    archive = f' · <a href="{archive_link}">saison précédente</a>' if archive_link else ""
+    links = (f'<div class="meta maj">Mis à jour le {today.isoformat()}{archive}'
+             f'<a class="maj-btn" href="{UPDATE_URL}" target="_blank" rel="noopener" '
+             f'title="Ouvre la mise à jour sur GitHub : « Run workflow », cocher « Reconstruire », puis '
+             f'« Run workflow ». Réservé au propriétaire du dépôt ; le site se met à jour 1 à 2 minutes '
+             f'plus tard.">Mettre à jour maintenant</a></div>')
     intro = ("Source : calendrier et résultats officiels du RSEQ ; feuilles de match XML du site de "
              "statistiques du RSEQ (substitutions comprises). Mise à jour automatique le lundi soir.")
     html = render_season(season, cal["saison"], bench, quintettes=False, upcoming=upcoming,
