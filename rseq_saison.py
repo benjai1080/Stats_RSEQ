@@ -160,19 +160,60 @@ def close(a, b):
     return any(long_[:i] + long_[i + 1:] == short for i in range(len(long_)))
 
 
+def given_compatible(a, b):
+    """Prénoms compatibles : identiques, initiales (« M » pour « Maliko », « J-A » pour « Jed Akeding »)
+    ou à une lettre près (« Jushua » pour « Joshua »)."""
+    def same(x, y):
+        return x == y or (len(x) == 1 and y.startswith(x)) or (len(y) == 1 and x.startswith(y)) or close(x, y)
+
+    # Mot par mot : « J » pour « Jean-Thomas » (initiale d'un prénom composé).
+    if len(a) == len(b) and all(same(x, y) for x, y in zip(a, b)):
+        return True
+    # Partie par partie : « J-A » pour « Jed Akeding », « M Jean-Louis » pour « Maël Jean-Louis ».
+    pa = [x for t in a for x in t.split("-") if x]
+    pb = [x for t in b for x in t.split("-") if x]
+    return len(pa) == len(pb) and all(same(x, y) for x, y in zip(pa, pb))
+
+
 def build_aliases(games):
-    """Clé normalisée -> clé canonique. Un nom seul ou mal orthographié rejoint le nom complet proche."""
-    keys = Counter()
+    """Clé normalisée -> clé canonique : la forme la plus complète du même nom.
+
+    Une feuille écrit « Maliko Tchamsi », une autre « M Tchamsi » ou « Tchamsi » : même nom de famille
+    (à une lettre près), prénoms compatibles. Si plusieurs joueurs différents conviennent, le numéro de
+    maillot départage ; sinon le nom reste à part plutôt que d'être mal regroupé.
+    """
+    keys, nums = Counter(), defaultdict(set)
     for _, game, side in games:
         for p in game.teams[side].players.values():
             keys[p.key] += 1
-    full = [k for k in keys if len(k.split()) >= 2]
+            nums[p.key].add(p.num)
+
+    def parts(k):
+        toks = k.split()
+        return toks[:-1], toks[-1] if toks else ""
+
+    def compatible(k, f):
+        gk, lk = parts(k)
+        gf, lf = parts(f)
+        return close(lk, lf) and (not gk or not gf or given_compatible(gk, gf))
+
+    def fullness(k):
+        given = [x for t in parts(k)[0] for x in t.split("-")]
+        return sum(len(x) for x in given if len(x) > 1), keys[k], k
+
     alias = {}
     for k in keys:
-        last = k.split()[-1]
-        cands = [f for f in full if f != k and close(f.split()[-1], last)
-                 and (len(k.split()) == 1 or f.split()[0] == k.split()[0])]
-        alias[k] = max(cands, key=lambda f: keys[f]) if len(cands) == 1 or (cands and len(k.split()) > 1) else k
+        cands = [f for f in keys if f != k and compatible(k, f) and fullness(f) > fullness(k)]
+        if len(cands) > 1 and not all(compatible(a, b) for a in cands for b in cands if a != b):
+            cands = [f for f in cands if nums[f] & nums[k]]          # plusieurs joueurs : le numéro tranche
+            if not all(compatible(a, b) for a in cands for b in cands if a != b):
+                cands = []
+        alias[k] = max(cands, key=fullness) if cands else k
+    for k in alias:                                                    # chaînes : jushua -> joshua -> …
+        seen = {k}
+        while alias[alias[k]] != alias[k] and alias[k] not in seen:
+            seen.add(alias[k])
+            alias[k] = alias[alias[k]]
     return alias
 
 
