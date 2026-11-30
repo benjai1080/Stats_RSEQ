@@ -595,7 +595,10 @@
    "visiteur": "Outaouais",
    "receveur": "Ahuntsic",
    "lieu": "Collège Ahuntsic",
-   "pointage": null,
+   "pointage": [
+    73,
+    101
+   ],
    "prolongation": false,
    "fichier": "2026-M40.xml"
   },
@@ -607,7 +610,10 @@
    "visiteur": "Thetford",
    "receveur": "Vanier",
    "lieu": "Collège Vanier",
-   "pointage": null,
+   "pointage": [
+    67,
+    58
+   ],
    "prolongation": false,
    "fichier": "2026-M62.xml"
   },
