@@ -625,7 +625,10 @@
    "visiteur": "John Abbott",
    "receveur": "Dawson",
    "lieu": "Collège Dawson",
-   "pointage": null,
+   "pointage": [
+    68,
+    86
+   ],
    "prolongation": false,
    "fichier": "2026-M41.xml"
   },
@@ -637,7 +640,10 @@
    "visiteur": "Jean-de-Brébeuf",
    "receveur": "Édouard-Montpetit",
    "lieu": "Cégep Édouard-Montpetit",
-   "pointage": null,
+   "pointage": [
+    79,
+    53
+   ],
    "prolongation": false,
    "fichier": "2026-M42.xml"
   },
