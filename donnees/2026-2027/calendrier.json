@@ -655,7 +655,10 @@
    "visiteur": "Ahuntsic",
    "receveur": "Thetford",
    "lieu": "Cégep de Thetford",
-   "pointage": null,
+   "pointage": [
+    92,
+    80
+   ],
    "prolongation": false,
    "fichier": "2026-M43.xml"
   },
@@ -667,7 +670,10 @@
    "visiteur": "Ch.-St-Lambert",
    "receveur": "Montmorency",
    "lieu": "Collège Montmorency",
-   "pointage": null,
+   "pointage": [
+    66,
+    79
+   ],
    "prolongation": false,
    "fichier": "2026-M44.xml"
   },
@@ -679,7 +685,10 @@
    "visiteur": "Vanier",
    "receveur": "Sainte-Foy",
    "lieu": "Cégep de Sainte-Foy",
-   "pointage": null,
+   "pointage": [
+    91,
+    59
+   ],
    "prolongation": false,
    "fichier": "2026-M45.xml"
   },
@@ -691,7 +700,10 @@
    "visiteur": "Sherbrooke",
    "receveur": "Outaouais",
    "lieu": "Cégep de l'Outaouais",
-   "pointage": null,
+   "pointage": [
+    86,
+    70
+   ],
    "prolongation": false,
    "fichier": "2026-M46.xml"
   },
@@ -703,7 +715,10 @@
    "visiteur": "Ch.-St-Lambert",
    "receveur": "Vanier",
    "lieu": "Collège Vanier",
-   "pointage": null,
+   "pointage": [
+    70,
+    68
+   ],
    "prolongation": false,
    "fichier": "2026-M47.xml"
   },
@@ -715,7 +730,10 @@
    "visiteur": "Montmorency",
    "receveur": "Jean-de-Brébeuf",
    "lieu": "Collège Jean-de-Brébeuf",
-   "pointage": null,
+   "pointage": [
+    75,
+    63
+   ],
    "prolongation": false,
    "fichier": "2026-M48.xml"
   },

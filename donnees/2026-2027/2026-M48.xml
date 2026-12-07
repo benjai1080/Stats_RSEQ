@@ -1,0 +1,802 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bbgame source="PrestoSports" version="7.25.0" generated="12/6/2026"> 
+  <venue gameid="" visid="MONT" visname="Collège Montmorency" homeid="BRE" homename="Collège Jean-de-Brébeuf" date="12/6/2026" location="Complexe sportif Pavillon Coutu" time="3:30 PM" start="3:30 PM" end="" duration="" delay="" attend="120" schednote="" leaguegame="Y" neutralgame="N" postseason="N"> 
+    <officials text="Yannick Payette, Francois Patenaude, Shaun Pearce"/>  
+    <notes/>  
+    <rules prds="4" minutes="10" minutesot="5" fouls="5" qh="Q" overtimeType="OT"/> 
+  </venue>  
+  <status complete="Y" running="F" period="4"/>  
+  <team vh="V" id="MONT" name="Collège Montmorency" code="CCAA107" record="7-1, 7-1"> 
+    <linescore line="16,19,15,26" score="76"> 
+      <lineprd prd="1" score="16"/>  
+      <lineprd prd="2" score="19"/>  
+      <lineprd prd="3" score="15"/>  
+      <lineprd prd="4" score="26"/> 
+    </linescore>  
+    <totals> 
+      <stats fgm="24" fga="50" fgm3="9" fga3="22" ftm="19" fta="34" tp="76" blk="2" stl="5" ast="19" min="200" oreb="7" dreb="36" treb="43" pf="18" tf="0" to="25" dq="0" deadball="10,1" fgpct="48.0" fg3pct="40.9" ftpct="55.9"/>  
+      <special vh="V" pts_to="16" pts_ch2="12" pts_paint="24" pts_fastb="2" pts_bench="0" ties="6" leads="5" poss_count="0" poss_time="0" score_count="0" score_time="0" large_lead="13" large_lead_t="4th-00:30"/> 
+    </totals>  
+    <player uni="0" code="0" name="Nicolas Guay-Paquet" checkname="GUAY-PAQUET,NICOLAS" gp="1" playerId="so1md9i6zc2b9c6p"> 
+      <stats oreb="1" dreb="0" treb="1" pf="0" tf="0" to="2" tp="0" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="13"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="1" code="1" name="Mohamed Takrouni" checkname="TAKROUNI,MOHAMED" gp="0" playerId="uiy0oqcf30ansvjk"/>  
+    <player uni="2" code="2" name="Batiste Percher" checkname="PERCHER,BATISTE" gp="1" playerId="189iy1zu6gq7yvs0"> 
+      <stats oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" tp="0" fgm="0" fga="2" fgm3="0" fga3="0" ftm="0" fta="3" blk="0" stl="0" ast="3" min="13"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="3" tp="0" blk="0" stl="0" ast="1" min="4" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="2" min="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="3" code="3" name="Tristan Houle" checkname="HOULE,TRISTAN" gp="0" playerId="v7daxgm2o3fp9e6w"/>  
+    <player uni="4" code="4" name="Joel Shakamay" checkname="SHAKAMAY,JOEL" gp="1" playerId="0d1ncuvrqexrp0m6"> 
+      <stats oreb="1" dreb="0" treb="1" pf="1" tf="0" to="0" tp="0" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="8"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="5" code="5" name="Naythan Sincere" checkname="SINCERE,NAYTHAN" gp="1" gs="1" pos="*" oncourt="Y" playerId="t9fj488e5ehloa9t"> 
+      <stats oreb="1" dreb="4" treb="5" pf="2" tf="0" to="3" tp="6" fgm="1" fga="4" fgm3="1" fga3="4" ftm="3" fta="4" blk="0" stl="0" ast="3" min="29"/>  
+      <statsbyprd prd="1" fgm="1" fga="1" fgm3="1" fga3="1" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="7" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="7" oreb="0" dreb="0" treb="0" pf="2" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="2" fgm3="0" fga3="2" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="7" oreb="1" dreb="2" treb="3" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="3" fta="4" tp="3" blk="0" stl="0" ast="2" min="8" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="6" code="6" name="Mathis Beauchamp" checkname="BEAUCHAMP,MATHIS" gp="1" gs="1" pos="*" oncourt="Y" playerId="63axxb54swc349hk"> 
+      <stats oreb="2" dreb="6" treb="8" pf="4" tf="0" to="3" tp="38" fgm="12" fga="24" fgm3="5" fga3="12" ftm="9" fta="12" blk="0" stl="4" ast="2" min="34"/>  
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="8" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="3" fga="9" fgm3="0" fga3="3" ftm="2" fta="3" tp="8" blk="0" stl="1" ast="1" min="9" oreb="2" dreb="0" treb="2" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="2" fga="5" fgm3="1" fga3="3" ftm="4" fta="4" tp="9" blk="0" stl="3" ast="1" min="7" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="6" fga="8" fgm3="4" fga3="6" ftm="3" fta="5" tp="19" blk="0" stl="0" ast="0" min="10" oreb="0" dreb="4" treb="4" pf="2" tf="0" to="1" dq="0"/> 
+    </player>  
+    <player uni="8" code="8" name="Benjamin Grahic" checkname="GRAHIC,BENJAMIN" gp="1" gs="1" pos="*" playerId="0ykytamhinpf43e4"> 
+      <stats oreb="0" dreb="11" treb="11" pf="3" tf="0" to="9" tp="12" fgm="5" fga="6" fgm3="0" fga3="0" ftm="2" fta="6" blk="1" stl="0" ast="4" min="21"/>  
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="2" fgm="2" fga="2" fgm3="0" fga3="0" ftm="0" fta="2" tp="4" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="3" treb="3" pf="1" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="3" fgm="2" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="1" min="6" oreb="0" dreb="2" treb="2" pf="1" tf="0" to="3" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="2" fta="4" tp="2" blk="1" stl="0" ast="3" min="7" oreb="0" dreb="4" treb="4" pf="1" tf="0" to="2" dq="0"/> 
+    </player>  
+    <player uni="9" code="9" name="Trully Madimba" checkname="MADIMBA,TRULLY" gp="0" playerId="ywvkjfgq4ty0ekxi"/>  
+    <player uni="11" code="11" name="Arie Mugisha" checkname="MUGISHA,ARIE" gp="0" playerId="3xut5qcz2yu3x9yt"/>  
+    <player uni="12" code="12" name="John Devalis" checkname="DEVALIS,JOHN" gp="1" gs="1" pos="*" oncourt="Y" playerId="padw9vd0qt4gv9uy"> 
+      <stats oreb="0" dreb="6" treb="6" pf="3" tf="0" to="0" tp="9" fgm="4" fga="6" fgm3="1" fga3="1" ftm="0" fta="3" blk="0" stl="0" ast="2" min="33"/>  
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="1" fga3="1" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="8" oreb="0" dreb="2" treb="2" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="2" fga="2" fgm3="0" fga3="0" ftm="0" fta="3" tp="4" blk="0" stl="0" ast="1" min="9" oreb="0" dreb="3" treb="3" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="9" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="7" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="13" code="13" name="Isaac Riahi" checkname="RIAHI,ISAAC" gp="1" gs="1" pos="*" oncourt="Y" playerId="bfk32vyrqttsz45b"> 
+      <stats oreb="1" dreb="2" treb="3" pf="1" tf="0" to="2" tp="11" fgm="2" fga="5" fgm3="2" fga3="5" ftm="5" fta="6" blk="0" stl="0" ast="4" min="33"/>  
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="1" fga3="2" ftm="3" fta="4" tp="6" blk="0" stl="0" ast="2" min="9" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="2" fgm3="1" fga3="2" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="7" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="8" oreb="1" dreb="0" treb="1" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="2" fta="2" tp="2" blk="0" stl="0" ast="1" min="9" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="24" code="24" name="Cedric Kalombo" checkname="KALOMBO,CEDRIC" gp="1" oncourt="Y" playerId="3wqdnf9jxhpcjuk3"> 
+      <stats oreb="0" dreb="4" treb="4" pf="3" tf="0" to="3" tp="0" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" blk="1" stl="1" ast="1" min="16"/>  
+      <statsbyprd prd="1" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="6" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="1" min="4" oreb="0" dreb="1" treb="1" pf="2" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="1" stl="0" ast="0" min="3" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="TM" code="TM" name="Team" checkname="TEAM" gp="1" playerId=""> 
+      <stats oreb="1" dreb="3" treb="4" pf="0" tf="0" to="3" tp="0"/>  
+      <statsbyprd prd="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" tp="0" dq="0"/>  
+      <statsbyprd prd="3" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="2" tp="0" dq="0"/>  
+      <statsbyprd prd="4" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" tp="0" dq="0"/> 
+    </player> 
+  </team>  
+  <team vh="H" id="BRE" name="Collège Jean-de-Brébeuf" code="CCAA135" record="6-2, 6-2"> 
+    <linescore line="23,16,11,13" score="63"> 
+      <lineprd prd="1" score="23"/>  
+      <lineprd prd="2" score="16"/>  
+      <lineprd prd="3" score="11"/>  
+      <lineprd prd="4" score="13"/> 
+    </linescore>  
+    <totals> 
+      <stats fgm="23" fga="68" fgm3="5" fga3="24" ftm="12" fta="16" tp="63" blk="2" stl="12" ast="14" min="200" oreb="10" dreb="22" treb="32" pf="25" tf="0" to="17" dq="2" deadball="2,2" fgpct="33.8" fg3pct="20.8" ftpct="75.0"/>  
+      <special vh="H" pts_to="26" pts_ch2="10" pts_paint="28" pts_fastb="4" pts_bench="18" ties="4" leads="4" poss_count="0" poss_time="0" score_count="0" score_time="0" large_lead="9" large_lead_t="2nd-09:48"/> 
+    </totals>  
+    <player uni="4" code="4" name="Aven Jaihro Allana" checkname="ALLANA,AVEN JAIHRO" gp="1" gs="1" pos="*" oncourt="Y" playerId="fomrt61l3ir4w1ag"> 
+      <stats oreb="0" dreb="1" treb="1" pf="2" tf="0" to="1" tp="5" fgm="2" fga="8" fgm3="1" fga3="7" ftm="0" fta="0" blk="0" stl="2" ast="2" min="36"/>  
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="1" fga3="2" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="1" min="9" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="0" min="10" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="1" fga="3" fgm3="0" fga3="2" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="7" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="2" fgm3="0" fga3="2" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="0" min="10" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="5" code="5" name="Nicolas Verreault" checkname="VERREAULT,NICOLAS" gp="1" gs="1" pos="*" playerId="2fke5jepyiyruwif"> 
+      <stats oreb="0" dreb="2" treb="2" pf="5" tf="0" to="1" tp="0" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" blk="0" stl="0" ast="0" min="14" dq="1"/>  
+      <statsbyprd prd="1" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="2" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="6" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="2" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="7" code="7" name="Victor Boulanger" checkname="BOULANGER,VICTOR" gp="1" playerId="3upa23k6anq2exm0"> 
+      <stats oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" tp="5" fgm="2" fga="5" fgm3="0" fga3="1" ftm="1" fta="1" blk="1" stl="1" ast="1" min="12"/>  
+      <statsbyprd prd="1" fgm="2" fga="3" fgm3="0" fga3="0" ftm="1" fta="1" tp="5" blk="0" stl="1" ast="1" min="5" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="1" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="9" code="9" name="Julien Arsenault" checkname="ARSENAULT,JULIEN" gp="1" playerId="3um00shrhe0alckb"> 
+      <stats oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="2"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="10" code="10" name="Adam Ouali-Alami" checkname="OUALI-ALAMI,ADAM" gp="1" gs="1" pos="*" oncourt="Y" playerId="wh5yw99xhmspc7tr"> 
+      <stats oreb="0" dreb="0" treb="0" pf="5" tf="0" to="2" tp="5" fgm="2" fga="9" fgm3="1" fga3="5" ftm="0" fta="0" blk="0" stl="0" ast="0" min="17" dq="1"/>  
+      <statsbyprd prd="1" fgm="1" fga="3" fgm3="1" fga3="2" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="3" fgm3="0" fga3="2" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="2" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="2" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="11" code="11" name="Charles Ringuette" checkname="RINGUETTE,CHARLES" gp="1" playerId="7c3x04orz4vtw4xg"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="1"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="12" code="12" name="Malek Alphonse" checkname="ALPHONSE,MALEK" gp="1" gs="1" pos="*" oncourt="Y" playerId="1ahf1h05iskpr585"> 
+      <stats oreb="0" dreb="3" treb="3" pf="3" tf="0" to="5" tp="18" fgm="6" fga="16" fgm3="1" fga3="3" ftm="5" fta="6" blk="0" stl="1" ast="2" min="35"/>  
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="1" fga3="1" ftm="1" fta="2" tp="4" blk="0" stl="1" ast="0" min="7" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="4" fga="6" fgm3="0" fga3="0" ftm="0" fta="0" tp="8" blk="0" stl="0" ast="1" min="9" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="9" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="3" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="5" fgm3="0" fga3="2" ftm="4" fta="4" tp="6" blk="0" stl="0" ast="1" min="10" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="14" code="14" name="Nathan-Gabriel Pelissier" checkname="PELISSIER,NATHAN-GABRIEL" gp="1" oncourt="Y" playerId="irosilgfphsnjgjn"> 
+      <stats oreb="2" dreb="1" treb="3" pf="3" tf="0" to="2" tp="5" fgm="2" fga="3" fgm3="0" fga3="1" ftm="1" fta="1" blk="0" stl="2" ast="1" min="21"/>  
+      <statsbyprd prd="1" fgm="2" fga="3" fgm3="0" fga3="1" ftm="1" fta="1" tp="5" blk="0" stl="1" ast="0" min="4" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="7" oreb="2" dreb="1" treb="3" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="1" min="7" oreb="0" dreb="0" treb="0" pf="2" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="15" code="15" name="Mauricio Abboud" checkname="ABBOUD,MAURICIO" gp="1" playerId="7funld1kmutdkwal"> 
+      <stats oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" tp="2" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" blk="1" stl="0" ast="0" min="4"/>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="1" stl="0" ast="0" min="4" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="21" code="21" name="Julius Ferguson" checkname="FERGUSON,JULIUS" gp="1" gs="1" pos="*" oncourt="Y" playerId="5d3097rxmghl35fx"> 
+      <stats oreb="3" dreb="7" treb="10" pf="3" tf="0" to="2" tp="17" fgm="6" fga="16" fgm3="2" fga3="6" ftm="3" fta="5" blk="0" stl="4" ast="7" min="35"/>  
+      <statsbyprd prd="1" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="4" min="7" oreb="0" dreb="3" treb="3" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="2" fgm="2" fga="3" fgm3="1" fga3="1" ftm="1" fta="2" tp="6" blk="0" stl="0" ast="0" min="10" oreb="1" dreb="2" treb="3" pf="0" tf="0" to="2" dq="0"/>  
+      <statsbyprd prd="3" fgm="3" fga="6" fgm3="1" fga3="2" ftm="2" fta="3" tp="9" blk="0" stl="2" ast="1" min="8" oreb="2" dreb="1" treb="3" pf="0" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="6" fgm3="0" fga3="2" ftm="0" fta="0" tp="2" blk="0" stl="1" ast="2" min="10" oreb="0" dreb="1" treb="1" pf="2" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="24" code="24" name="Bryan Mvogo" checkname="MVOGO,BRYAN" gp="0" playerId="mqqsc8j7rmtyj418"/>  
+    <player uni="25" code="25" name="Joshua Muamba" checkname="MUAMBA,JOSHUA" gp="1" playerId="pn3ihsyjlp0pudus"> 
+      <stats oreb="4" dreb="6" treb="10" pf="1" tf="0" to="2" tp="6" fgm="2" fga="8" fgm3="0" fga3="0" ftm="2" fta="3" blk="0" stl="2" ast="1" min="23"/>  
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="0" fga3="0" ftm="1" fta="1" tp="3" blk="0" stl="0" ast="0" min="5" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="2" treb="2" pf="1" tf="0" to="0" dq="0"/>  
+      <statsbyprd prd="3" fgm="0" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="1" min="5" oreb="2" dreb="0" treb="2" pf="0" tf="0" to="1" dq="0"/>  
+      <statsbyprd prd="4" fgm="1" fga="3" fgm3="0" fga3="0" ftm="1" fta="2" tp="3" blk="0" stl="1" ast="0" min="8" oreb="1" dreb="3" treb="4" pf="0" tf="0" to="0" dq="0"/> 
+    </player>  
+    <player uni="TM" code="TM" name="Team" checkname="TEAM" gp="1" playerId=""> 
+      <stats oreb="1" dreb="2" treb="3" pf="0" tf="0" to="2" tp="0"/>  
+      <statsbyprd prd="1" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" tp="0" dq="0"/>  
+      <statsbyprd prd="2" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"/>  
+      <statsbyprd prd="4" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="1" tp="0" dq="0"/> 
+    </player> 
+  </team>  
+  <plays format="tokens"> 
+    <period number="1" time="10:00"> 
+      <special vh="V" pts_to="6" pts_ch2="0" pts_paint="2" pts_fastb="0" pts_bench="0" ties="3" leads="2" poss_count="0" poss_time="0" score_count="5" score_time="1318" large_lead="3" large_lead_t="1st-07:08"/>  
+      <special vh="H" pts_to="11" pts_ch2="3" pts_paint="8" pts_fastb="2" pts_bench="13" ties="2" leads="2" poss_count="0" poss_time="0" score_count="10" score_time="1597" large_lead="7" large_lead_t="1st-00:15"/>  
+      <summary vh="V" fgm="5" fga="10" fgm3="3" fga3="4" ftm="3" fta="7" blk="0" stl="0" ast="3" oreb="0" dreb="7" treb="7" pf="4" tf="0" to="7"/>  
+      <summary vh="H" fgm="8" fga="17" fgm3="3" fga3="7" ftm="4" fta="5" blk="0" stl="4" ast="6" oreb="1" dreb="6" treb="7" pf="7" tf="0" to="3"/>  
+      <play vh="H" time="09:50" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="09:50" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="09:32" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="TURNOVER"/>  
+      <play vh="H" time="09:30" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="STEAL"/>  
+      <play vh="H" time="09:20" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="GOOD" type="3PTR" vscore="0" hscore="3"/>  
+      <play vh="H" time="09:20" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="ASSIST"/>  
+      <play vh="V" time="08:57" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="GOOD" type="3PTR" vscore="3" hscore="3"/>  
+      <play vh="V" time="08:57" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="ASSIST"/>  
+      <play vh="H" time="08:46" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="FOUL"/>  
+      <play vh="H" time="08:46" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="TURNOVER"/>  
+      <play vh="V" time="08:29" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="TURNOVER"/>  
+      <play vh="H" time="08:14" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="08:14" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="08:11" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="FOUL"/>  
+      <play vh="V" time="07:50" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="TURNOVER"/>  
+      <play vh="H" time="07:27" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="MISS" type="3PTR"/>  
+      <play vh="V" time="07:27" uni="TM" team="MONT" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="07:25" uni="TM" team="BRE" checkname="TEAM" action="TURNOVER"/>  
+      <play vh="V" time="07:25" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="SUB" type="IN"/>  
+      <play vh="V" time="07:25" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="SUB" type="OUT"/>  
+      <play vh="V" time="07:08" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="GOOD" type="3PTR" vscore="6" hscore="3"/>  
+      <play vh="H" time="06:57" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="GOOD" type="3PTR" vscore="6" hscore="6"/>  
+      <play vh="H" time="06:57" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="ASSIST"/>  
+      <play vh="V" time="06:39" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="06:39" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="06:24" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="MISS" type="3PTR"/>  
+      <play vh="V" time="06:24" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="06:06" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="06:06" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="05:59" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="05:59" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="05:35" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="FOUL"/>  
+      <play vh="V" time="05:35" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="GOOD" type="FT" vscore="7" hscore="6"/>  
+      <play vh="V" time="05:35" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="GOOD" type="FT" vscore="8" hscore="6"/>  
+      <play vh="V" time="05:35" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="SUB" type="IN"/>  
+      <play vh="V" time="05:35" uni="0" team="MONT" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="V" time="05:35" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:35" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:35" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="SUB" type="IN"/>  
+      <play vh="H" time="05:35" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="SUB" type="IN"/>  
+      <play vh="H" time="05:35" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="SUB" type="IN"/>  
+      <play vh="H" time="05:35" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:35" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:35" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:20" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="05:20" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:05" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="TURNOVER"/>  
+      <play vh="H" time="05:04" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="STEAL"/>  
+      <play vh="H" time="04:54" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="MISS" type="3PTR"/>  
+      <play vh="H" time="04:54" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="04:47" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="GOOD" type="LAYUP" paint="Y" vscore="8" hscore="8"/>  
+      <play vh="V" time="04:45" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="FOUL"/>  
+      <play vh="H" time="04:45" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="GOOD" type="FT" vscore="8" hscore="9"/>  
+      <play vh="V" time="04:45" uni="4" team="MONT" checkname="SHAKAMAY,JOEL" action="SUB" type="IN"/>  
+      <play vh="V" time="04:45" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="SUB" type="IN"/>  
+      <play vh="V" time="04:45" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:45" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:26" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="04:26" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="04:21" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="FOUL"/>  
+      <play vh="H" time="04:21" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="MISS" type="FT"/>  
+      <play vh="H" time="04:21" uni="TM" team="BRE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="04:21" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="GOOD" type="FT" vscore="8" hscore="10"/>  
+      <play vh="V" time="04:21" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="SUB" type="IN"/>  
+      <play vh="V" time="04:21" uni="0" team="MONT" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:21" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="H" time="04:21" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:09" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="FOUL"/>  
+      <play vh="V" time="03:45" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:40" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="ASSIST"/>  
+      <play vh="V" time="03:40" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="JUMPER" vscore="10" hscore="10"/>  
+      <play vh="V" time="03:40" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="SUB" type="IN"/>  
+      <play vh="H" time="03:32" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="ASSIST"/>  
+      <play vh="H" time="03:32" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="GOOD" type="JUMPER" vscore="10" hscore="12"/>  
+      <play vh="V" time="03:26" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="GOOD" type="LAYUP" paint="Y" vscore="12" hscore="12"/>  
+      <play vh="V" time="03:26" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="ASSIST"/>  
+      <play vh="H" time="03:05" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="TURNOVER"/>  
+      <play vh="V" time="03:05" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="SUB" type="IN"/>  
+      <play vh="V" time="03:05" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="SUB" type="IN"/>  
+      <play vh="V" time="03:05" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:05" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="SUB" type="OUT"/>  
+      <play vh="H" time="03:05" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="SUB" type="IN"/>  
+      <play vh="H" time="03:05" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="SUB" type="IN"/>  
+      <play vh="H" time="03:05" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="03:05" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:53" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="GOOD" type="3PTR" vscore="15" hscore="12"/>  
+      <play vh="H" time="02:32" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="FOUL"/>  
+      <play vh="H" time="02:32" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="TURNOVER"/>  
+      <play vh="V" time="02:19" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="MISS" type="3PTR"/>  
+      <play vh="H" time="02:19" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="01:58" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="01:58" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:42" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="SUB" type="IN"/>  
+      <play vh="V" time="01:42" uni="4" team="MONT" checkname="SHAKAMAY,JOEL" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:42" uni="9" team="BRE" checkname="ARSENAULT,JULIEN" action="SUB" type="IN"/>  
+      <play vh="H" time="01:42" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="SUB" type="OUT"/>  
+      <play vh="V" time="01:38" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="TURNOVER"/>  
+      <play vh="H" time="01:38" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="STEAL"/>  
+      <play vh="H" time="01:35" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="15" hscore="14"/>  
+      <play vh="H" time="01:35" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="ASSIST"/>  
+      <play vh="V" time="01:22" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="TURNOVER"/>  
+      <play vh="H" time="01:21" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="STEAL"/>  
+      <play vh="H" time="01:19" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="01:19" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:08" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="01:08" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:58" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="GOOD" type="LAYUP" paint="Y" vscore="15" hscore="16"/>  
+      <play vh="H" time="00:58" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="ASSIST"/>  
+      <play vh="V" time="00:58" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="FOUL"/>  
+      <play vh="H" time="00:58" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="GOOD" type="FT" vscore="15" hscore="17"/>  
+      <play vh="V" time="00:58" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="SUB" type="IN"/>  
+      <play vh="V" time="00:58" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:58" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="SUB" type="IN"/>  
+      <play vh="H" time="00:58" uni="11" team="BRE" checkname="RINGUETTE,CHARLES" action="SUB" type="IN"/>  
+      <play vh="H" time="00:58" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:58" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:47" uni="9" team="BRE" checkname="ARSENAULT,JULIEN" action="FOUL"/>  
+      <play vh="V" time="00:47" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="MISS" type="FT"/>  
+      <play vh="V" time="00:47" uni="TM" team="MONT" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="00:47" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="GOOD" type="FT" vscore="16" hscore="17"/>  
+      <play vh="H" time="00:38" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="GOOD" type="3PTR" vscore="16" hscore="20"/>  
+      <play vh="H" time="00:38" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="ASSIST"/>  
+      <play vh="V" time="00:26" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="TURNOVER"/>  
+      <play vh="V" time="00:26" uni="4" team="MONT" checkname="SHAKAMAY,JOEL" action="SUB" type="IN"/>  
+      <play vh="V" time="00:26" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="SUB" type="IN"/>  
+      <play vh="V" time="00:26" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:26" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:26" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="SUB" type="IN"/>  
+      <play vh="H" time="00:26" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="SUB" type="IN"/>  
+      <play vh="H" time="00:26" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="SUB" type="IN"/>  
+      <play vh="H" time="00:26" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="SUB" type="IN"/>  
+      <play vh="H" time="00:26" uni="11" team="BRE" checkname="RINGUETTE,CHARLES" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:26" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:26" uni="9" team="BRE" checkname="ARSENAULT,JULIEN" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:26" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:15" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="GOOD" type="LAYUP" paint="Y" vscore="16" hscore="22"/>  
+      <play vh="V" time="00:15" uni="4" team="MONT" checkname="SHAKAMAY,JOEL" action="FOUL"/>  
+      <play vh="H" time="00:15" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="GOOD" type="FT" vscore="16" hscore="23"/>  
+      <play vh="H" time="00:15" uni="11" team="BRE" checkname="RINGUETTE,CHARLES" action="SUB" type="IN"/>  
+      <play vh="H" time="00:15" uni="9" team="BRE" checkname="ARSENAULT,JULIEN" action="SUB" type="IN"/>  
+      <play vh="H" time="00:15" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:15" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:01" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="FOUL"/>  
+      <play vh="V" time="00:01" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="MISS" type="FT"/>  
+      <play vh="V" time="00:01" uni="TM" team="MONT" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="00:01" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="MISS" type="FT"/>  
+      <play vh="V" time="00:01" uni="TM" team="MONT" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="00:01" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="MISS" type="FT"/>  
+      <play vh="H" time="00:01" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="REBOUND" type="DEF"/>  
+      <clock time="00:00"/> 
+    </period>  
+    <period number="2" time="10:00"> 
+      <special vh="V" pts_to="8" pts_ch2="9" pts_paint="12" pts_fastb="2" pts_bench="0" ties="0" leads="0" poss_count="0" poss_time="0" score_count="10" score_time="3590" large_lead="0" large_lead_t="-"/>  
+      <special vh="H" pts_to="4" pts_ch2="2" pts_paint="8" pts_fastb="0" pts_bench="2" ties="0" leads="0" poss_count="0" poss_time="0" score_count="8" score_time="2498" large_lead="9" large_lead_t="2nd-09:48"/>  
+      <summary vh="V" fgm="8" fga="18" fgm3="1" fga3="6" ftm="2" fta="8" blk="0" stl="1" ast="5" oreb="4" dreb="7" treb="11" pf="4" tf="0" to="3"/>  
+      <summary vh="H" fgm="7" fga="15" fgm3="1" fga3="4" ftm="1" fta="2" blk="1" stl="1" ast="1" oreb="1" dreb="6" treb="7" pf="5" tf="0" to="5"/>  
+      <play vh="V" time="10:00" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="SUB" type="IN"/>  
+      <play vh="V" time="10:00" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="SUB" type="OUT"/>  
+      <play vh="H" time="09:48" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="GOOD" type="JUMPER" vscore="16" hscore="25"/>  
+      <play vh="V" time="09:28" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="09:28" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="09:07" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="TURNOVER"/>  
+      <play vh="V" time="08:51" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="LAYUP" paint="Y" vscore="18" hscore="25"/>  
+      <play vh="H" time="08:51" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="FOUL"/>  
+      <play vh="V" time="08:51" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="MISS" type="FT"/>  
+      <play vh="H" time="08:51" uni="TM" team="BRE" checkname="TEAM" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="08:33" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="TURNOVER"/>  
+      <play vh="H" time="08:29" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="FOUL"/>  
+      <play vh="V" time="08:29" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="FT" vscore="19" hscore="25"/>  
+      <play vh="V" time="08:29" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="ASSIST"/>  
+      <play vh="V" time="08:29" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="FT" vscore="20" hscore="25"/>  
+      <play vh="H" time="08:29" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="SUB" type="IN"/>  
+      <play vh="H" time="08:29" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="V" time="08:21" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="08:21" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="08:10" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="MISS" type="3PTR"/>  
+      <play vh="V" time="08:10" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="08:02" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="ASSIST"/>  
+      <play vh="V" time="08:02" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="GOOD" type="LAYUP" paint="Y" vscore="22" hscore="25"/>  
+      <play vh="H" time="07:54" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="GOOD" type="3PTR" vscore="22" hscore="28"/>  
+      <play vh="V" time="07:42" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="07:42" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="07:33" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="MISS" type="3PTR"/>  
+      <play vh="H" time="07:33" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="07:29" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="GOOD" type="LAYUP" paint="Y" vscore="22" hscore="30"/>  
+      <play vh="V" time="07:29" uni="TM" team="MONT" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="07:29" uni="0" team="MONT" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="V" time="07:29" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="SUB" type="IN"/>  
+      <play vh="V" time="07:29" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="SUB" type="OUT"/>  
+      <play vh="V" time="07:29" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="SUB" type="OUT"/>  
+      <play vh="V" time="07:15" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="07:15" uni="0" team="MONT" checkname="GUAY-PAQUET,NICOLAS" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="07:10" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="GOOD" type="JUMPER" vscore="24" hscore="30"/>  
+      <play vh="H" time="06:49" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="TURNOVER"/>  
+      <play vh="V" time="06:34" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="GOOD" type="LAYUP" paint="Y" vscore="26" hscore="30"/>  
+      <play vh="V" time="06:34" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="ASSIST"/>  
+      <play vh="H" time="06:25" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="MISS" type="3PTR"/>  
+      <play vh="V" time="06:25" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="06:09" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="GOOD" type="LAYUP" paint="Y" vscore="28" hscore="30"/>  
+      <play vh="H" time="06:08" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="FOUL"/>  
+      <play vh="V" time="06:08" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="MISS" type="FT"/>  
+      <play vh="H" time="06:08" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="06:08" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="SUB" type="IN"/>  
+      <play vh="V" time="06:08" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="SUB" type="IN"/>  
+      <play vh="V" time="06:08" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="SUB" type="OUT"/>  
+      <play vh="V" time="06:08" uni="0" team="MONT" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:08" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="SUB" type="IN"/>  
+      <play vh="H" time="06:08" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="SUB" type="IN"/>  
+      <play vh="H" time="06:08" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:08" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:51" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="MISS" type="3PTR"/>  
+      <play vh="V" time="05:51" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:29" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="MISS" type="3PTR"/>  
+      <play vh="H" time="05:29" uni="TM" team="BRE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="05:25" uni="TM" team="MONT" checkname="TEAM" action="TURNOVER"/>  
+      <play vh="H" time="05:25" uni="TM" team="BRE" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="05:25" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="SUB" type="IN"/>  
+      <play vh="V" time="05:25" uni="4" team="MONT" checkname="SHAKAMAY,JOEL" action="SUB" type="IN"/>  
+      <play vh="V" time="05:25" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:25" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:25" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="SUB" type="IN"/>  
+      <play vh="H" time="05:25" uni="15" team="BRE" checkname="ABBOUD,MAURICIO" action="SUB" type="IN"/>  
+      <play vh="H" time="05:25" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:25" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="SUB" type="OUT"/>  
+      <play vh="H" time="05:03" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="GOOD" type="JUMPER" vscore="28" hscore="32"/>  
+      <play vh="V" time="04:41" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="04:41" uni="TM" team="BRE" checkname="TEAM" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="04:28" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="04:28" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="04:16" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="SUB" type="IN"/>  
+      <play vh="V" time="04:16" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:12" uni="4" team="MONT" checkname="SHAKAMAY,JOEL" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="04:12" uni="15" team="BRE" checkname="ABBOUD,MAURICIO" action="BLOCK"/>  
+      <play vh="V" time="04:12" uni="4" team="MONT" checkname="SHAKAMAY,JOEL" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="03:54" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="ASSIST"/>  
+      <play vh="V" time="03:54" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="GOOD" type="3PTR" vscore="31" hscore="32"/>  
+      <play vh="H" time="03:45" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="GOOD" type="LAYUP" paint="Y" vscore="31" hscore="34"/>  
+      <play vh="V" time="03:39" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="MISS" type="3PTR"/>  
+      <play vh="H" time="03:39" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="03:31" uni="15" team="BRE" checkname="ABBOUD,MAURICIO" action="GOOD" type="LAYUP" paint="Y" vscore="31" hscore="36"/>  
+      <play vh="H" time="03:31" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="ASSIST"/>  
+      <play vh="V" time="03:05" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="TURNOVER"/>  
+      <play vh="H" time="03:04" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="STEAL"/>  
+      <play vh="H" time="02:56" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="GOOD" type="LAYUP" paint="Y" vscore="31" hscore="38"/>  
+      <play vh="V" time="02:54" uni="TM" team="MONT" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="02:54" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="SUB" type="IN"/>  
+      <play vh="V" time="02:54" uni="0" team="MONT" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="V" time="02:54" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="SUB" type="IN"/>  
+      <play vh="V" time="02:54" uni="4" team="MONT" checkname="SHAKAMAY,JOEL" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:54" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:54" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="SUB" type="OUT"/>  
+      <play vh="H" time="02:34" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="FOUL"/>  
+      <play vh="V" time="02:34" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="MISS" type="FT"/>  
+      <play vh="V" time="02:34" uni="TM" team="MONT" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="02:34" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="MISS" type="FT"/>  
+      <play vh="H" time="02:34" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="02:27" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="02:27" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="02:09" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="FOUL"/>  
+      <play vh="V" time="02:09" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="TURNOVER"/>  
+      <play vh="H" time="01:56" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="01:56" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:44" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="01:44" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="01:40" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="LAYUP" paint="Y" vscore="33" hscore="38"/>  
+      <play vh="H" time="01:33" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="TURNOVER"/>  
+      <play vh="H" time="01:33" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="SUB" type="IN"/>  
+      <play vh="H" time="01:33" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:23" uni="15" team="BRE" checkname="ABBOUD,MAURICIO" action="FOUL"/>  
+      <play vh="V" time="01:23" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="MISS" type="FT"/>  
+      <play vh="V" time="01:23" uni="TM" team="MONT" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="01:23" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="MISS" type="FT"/>  
+      <play vh="H" time="01:23" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="01:23" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="SUB" type="IN"/>  
+      <play vh="H" time="01:23" uni="15" team="BRE" checkname="ABBOUD,MAURICIO" action="SUB" type="OUT"/>  
+      <play vh="V" time="01:12" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="FOUL"/>  
+      <play vh="H" time="01:12" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="MISS" type="FT"/>  
+      <play vh="H" time="01:12" uni="TM" team="BRE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="H" time="01:12" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="GOOD" type="FT" vscore="33" hscore="39"/>  
+      <play vh="V" time="01:12" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="SUB" type="IN"/>  
+      <play vh="V" time="01:12" uni="0" team="MONT" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:50" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="TURNOVER"/>  
+      <play vh="V" time="00:50" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="FOUL"/>  
+      <play vh="H" time="00:35" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="TURNOVER"/>  
+      <play vh="V" time="00:34" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="STEAL"/>  
+      <play vh="V" time="00:32" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="DUNK" paint="Y" fastb="Y" vscore="35" hscore="39"/>  
+      <play vh="V" time="00:32" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="ASSIST"/>  
+      <play vh="V" time="00:27" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="FOUL"/>  
+      <play vh="V" time="00:27" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="SUB" type="IN"/>  
+      <play vh="V" time="00:27" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:06" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="00:06" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="00:00" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="00:00" uni="TM" team="MONT" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <clock time="00:00"/> 
+    </period>  
+    <period number="3" time="10:00"> 
+      <special vh="V" pts_to="2" pts_ch2="2" pts_paint="8" pts_fastb="0" pts_bench="0" ties="3" leads="2" poss_count="0" poss_time="0" score_count="7" score_time="2543" large_lead="1" large_lead_t="3rd-06:53"/>  
+      <special vh="H" pts_to="7" pts_ch2="4" pts_paint="4" pts_fastb="2" pts_bench="0" ties="1" leads="2" poss_count="0" poss_time="0" score_count="5" score_time="1779" large_lead="6" large_lead_t="3rd-08:26"/>  
+      <summary vh="V" fgm="5" fga="12" fgm3="1" fga3="6" ftm="4" fta="4" blk="0" stl="4" ast="5" oreb="2" dreb="6" treb="8" pf="5" tf="0" to="8"/>  
+      <summary vh="H" fgm="4" fga="17" fgm3="1" fga3="6" ftm="2" fta="3" blk="1" stl="3" ast="3" oreb="6" dreb="4" treb="10" pf="4" tf="0" to="7"/>  
+      <play vh="V" time="09:38" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="TURNOVER"/>  
+      <play vh="H" time="09:18" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="TURNOVER"/>  
+      <play vh="V" time="09:03" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="MISS" type="3PTR"/>  
+      <play vh="H" time="09:03" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="08:59" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="TURNOVER"/>  
+      <play vh="V" time="08:40" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="TURNOVER"/>  
+      <play vh="H" time="08:26" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="GOOD" type="JUMPER" vscore="35" hscore="41"/>  
+      <play vh="H" time="08:26" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="ASSIST"/>  
+      <play vh="V" time="08:08" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="ASSIST"/>  
+      <play vh="V" time="08:08" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="LAYUP" paint="Y" vscore="37" hscore="41"/>  
+      <play vh="H" time="07:55" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="07:55" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="07:39" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="GOOD" type="LAYUP" paint="Y" vscore="39" hscore="41"/>  
+      <play vh="V" time="07:39" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="ASSIST"/>  
+      <play vh="H" time="07:12" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="MISS" type="3PTR"/>  
+      <play vh="V" time="07:12" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="06:59" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="SUB" type="IN"/>  
+      <play vh="V" time="06:59" uni="0" team="MONT" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="V" time="06:59" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="SUB" type="OUT"/>  
+      <play vh="V" time="06:59" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="SUB" type="OUT"/>  
+      <play vh="V" time="06:53" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="3PTR" vscore="42" hscore="41"/>  
+      <play vh="V" time="06:53" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="ASSIST"/>  
+      <play vh="H" time="06:38" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="06:38" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="06:35" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="FOUL"/>  
+      <play vh="H" time="06:35" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="GOOD" type="FT" vscore="42" hscore="42"/>  
+      <play vh="H" time="06:35" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="GOOD" type="FT" vscore="42" hscore="43"/>  
+      <play vh="H" time="06:35" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="SUB" type="IN"/>  
+      <play vh="H" time="06:35" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="SUB" type="IN"/>  
+      <play vh="H" time="06:35" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:35" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:18" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="FOUL"/>  
+      <play vh="V" time="06:18" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="FT" vscore="43" hscore="43"/>  
+      <play vh="V" time="06:18" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="FT" vscore="44" hscore="43"/>  
+      <play vh="V" time="06:18" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="SUB" type="IN"/>  
+      <play vh="V" time="06:18" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="SUB" type="IN"/>  
+      <play vh="V" time="06:18" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="06:18" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:05" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="TURNOVER"/>  
+      <play vh="V" time="06:04" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="STEAL"/>  
+      <play vh="V" time="05:57" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="TURNOVER"/>  
+      <play vh="H" time="05:56" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="STEAL"/>  
+      <play vh="H" time="05:54" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="MISS" type="3PTR"/>  
+      <play vh="V" time="05:54" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="05:46" uni="0" team="MONT" checkname="GUAY-PAQUET,NICOLAS" action="TURNOVER"/>  
+      <play vh="H" time="05:45" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="STEAL"/>  
+      <play vh="H" time="05:33" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="GOOD" type="3PTR" vscore="44" hscore="46"/>  
+      <play vh="H" time="05:33" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="ASSIST"/>  
+      <play vh="V" time="05:15" uni="0" team="MONT" checkname="GUAY-PAQUET,NICOLAS" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="05:15" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="05:08" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="GOOD" type="JUMPER" paint="Y" vscore="46" hscore="46"/>  
+      <play vh="V" time="05:08" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="ASSIST"/>  
+      <play vh="H" time="04:53" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="MISS" type="3PTR"/>  
+      <play vh="H" time="04:53" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="04:44" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="GOOD" type="LAYUP" paint="Y" vscore="46" hscore="48"/>  
+      <play vh="H" time="04:44" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="ASSIST"/>  
+      <play vh="V" time="04:24" uni="0" team="MONT" checkname="GUAY-PAQUET,NICOLAS" action="TURNOVER"/>  
+      <play vh="H" time="04:23" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="STEAL"/>  
+      <play vh="H" time="04:21" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="46" hscore="50"/>  
+      <play vh="V" time="04:21" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="FOUL"/>  
+      <play vh="H" time="04:21" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="MISS" type="FT"/>  
+      <play vh="H" time="04:21" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="04:21" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="SUB" type="IN"/>  
+      <play vh="V" time="04:21" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="SUB" type="IN"/>  
+      <play vh="V" time="04:21" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="SUB" type="OUT"/>  
+      <play vh="V" time="04:21" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:21" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="SUB" type="IN"/>  
+      <play vh="H" time="04:21" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="SUB" type="IN"/>  
+      <play vh="H" time="04:21" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="H" time="04:21" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:21" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:21" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:18" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="TURNOVER"/>  
+      <play vh="V" time="04:16" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="STEAL"/>  
+      <play vh="H" time="04:03" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="FOUL"/>  
+      <play vh="V" time="03:53" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="TURNOVER"/>  
+      <play vh="H" time="03:34" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="MISS" type="3PTR"/>  
+      <play vh="H" time="03:34" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="03:25" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="FOUL"/>  
+      <play vh="V" time="03:25" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="SUB" type="IN"/>  
+      <play vh="V" time="03:25" uni="0" team="MONT" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="03:25" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="SUB" type="IN"/>  
+      <play vh="H" time="03:25" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="SUB" type="OUT"/>  
+      <play vh="H" time="03:23" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="03:23" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="03:04" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="03:04" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="02:59" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="02:59" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="02:49" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="GOOD" type="DUNK" paint="Y" vscore="48" hscore="50"/>  
+      <play vh="V" time="02:49" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="ASSIST"/>  
+      <play vh="H" time="02:30" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="02:30" uni="TM" team="MONT" checkname="TEAM" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="02:29" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="FOUL"/>  
+      <play vh="V" time="02:29" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="SUB" type="IN"/>  
+      <play vh="V" time="02:29" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="SUB" type="OUT"/>  
+      <play vh="H" time="02:29" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="SUB" type="IN"/>  
+      <play vh="H" time="02:29" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="SUB" type="OUT"/>  
+      <play vh="V" time="02:07" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="MISS" type="3PTR"/>  
+      <play vh="H" time="02:07" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="BLOCK"/>  
+      <play vh="V" time="02:07" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="02:03" uni="TM" team="MONT" checkname="TEAM" action="TURNOVER"/>  
+      <play vh="H" time="01:51" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="TURNOVER"/>  
+      <play vh="V" time="01:50" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="STEAL"/>  
+      <play vh="V" time="01:43" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="MISS" type="3PTR"/>  
+      <play vh="H" time="01:43" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="01:32" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="01:32" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:22" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="FOUL"/>  
+      <play vh="V" time="01:22" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="TURNOVER"/>  
+      <play vh="V" time="01:22" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="SUB" type="IN"/>  
+      <play vh="V" time="01:22" uni="4" team="MONT" checkname="SHAKAMAY,JOEL" action="SUB" type="IN"/>  
+      <play vh="V" time="01:22" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="SUB" type="OUT"/>  
+      <play vh="V" time="01:22" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:22" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="SUB" type="IN"/>  
+      <play vh="H" time="01:22" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:05" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="MISS" type="3PTR"/>  
+      <play vh="H" time="01:05" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="00:58" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="TURNOVER"/>  
+      <play vh="V" time="00:58" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="STEAL"/>  
+      <play vh="H" time="00:58" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="FOUL"/>  
+      <play vh="V" time="00:58" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="FT" vscore="49" hscore="50"/>  
+      <play vh="V" time="00:58" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="FT" vscore="50" hscore="50"/>  
+      <play vh="H" time="00:58" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="SUB" type="IN"/>  
+      <play vh="H" time="00:58" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:42" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="MISS" type="3PTR"/>  
+      <play vh="H" time="00:42" uni="TM" team="BRE" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="00:40" uni="TM" team="MONT" checkname="TEAM" action="TURNOVER"/>  
+      <play vh="H" time="00:37" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="TURNOVER"/>  
+      <play vh="V" time="00:37" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="SUB" type="IN"/>  
+      <play vh="V" time="00:37" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="SUB" type="IN"/>  
+      <play vh="V" time="00:37" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="SUB" type="IN"/>  
+      <play vh="V" time="00:37" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:37" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:37" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:34" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="FOUL"/>  
+      <play vh="V" time="00:34" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="TURNOVER"/>  
+      <play vh="H" time="00:23" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="00:23" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="00:19" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="MISS" type="DUNK"/>  
+      <play vh="V" time="00:19" uni="TM" team="MONT" checkname="TEAM" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="00:19" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="SUB" type="IN"/>  
+      <play vh="V" time="00:19" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="SUB" type="OUT"/>  
+      <play vh="V" time="00:02" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="MISS" type="3PTR"/>  
+      <play vh="H" time="00:02" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="REBOUND" type="DEF"/>  
+      <clock time="00:00"/> 
+    </period>  
+    <period number="4" time="10:00"> 
+      <special vh="V" pts_to="0" pts_ch2="1" pts_paint="2" pts_fastb="0" pts_bench="0" ties="0" leads="1" poss_count="0" poss_time="0" score_count="16" score_time="3008" large_lead="13" large_lead_t="4th-00:30"/>  
+      <special vh="H" pts_to="4" pts_ch2="1" pts_paint="8" pts_fastb="0" pts_bench="3" ties="1" leads="0" poss_count="0" poss_time="0" score_count="9" score_time="3108" large_lead="7" large_lead_t="4th-07:13"/>  
+      <summary vh="V" fgm="6" fga="10" fgm3="4" fga3="6" ftm="10" fta="15" blk="2" stl="0" ast="6" oreb="0" dreb="13" treb="13" pf="5" tf="0" to="4"/>  
+      <summary vh="H" fgm="4" fga="19" fgm3="0" fga3="7" ftm="5" fta="6" blk="0" stl="4" ast="4" oreb="1" dreb="4" treb="5" pf="9" tf="0" to="0"/>  
+      <play vh="V" time="10:00" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="SUB" type="IN"/>  
+      <play vh="V" time="10:00" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="SUB" type="OUT"/>  
+      <play vh="H" time="10:00" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="SUB" type="IN"/>  
+      <play vh="H" time="10:00" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="09:49" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="09:49" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="BLOCK"/>  
+      <play vh="H" time="09:49" uni="TM" team="BRE" checkname="TEAM" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="09:40" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="09:40" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="09:31" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="09:31" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="09:24" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="ASSIST"/>  
+      <play vh="H" time="09:24" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="GOOD" type="LAYUP" paint="Y" vscore="50" hscore="52"/>  
+      <play vh="V" time="09:03" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="TURNOVER"/>  
+      <play vh="H" time="09:01" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="STEAL"/>  
+      <play vh="H" time="08:57" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="GOOD" type="LAYUP" paint="Y" vscore="50" hscore="54"/>  
+      <play vh="H" time="08:57" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="ASSIST"/>  
+      <play vh="H" time="08:37" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="FOUL"/>  
+      <play vh="V" time="08:37" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="MISS" type="FT"/>  
+      <play vh="V" time="08:37" uni="TM" team="MONT" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="08:37" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="FT" vscore="51" hscore="54"/>  
+      <play vh="V" time="08:37" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="ASSIST"/>  
+      <play vh="V" time="08:37" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="SUB" type="IN"/>  
+      <play vh="V" time="08:37" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="SUB" type="IN"/>  
+      <play vh="V" time="08:37" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="SUB" type="OUT"/>  
+      <play vh="V" time="08:37" uni="2" team="MONT" checkname="PERCHER,BATISTE" action="SUB" type="OUT"/>  
+      <play vh="H" time="08:37" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="SUB" type="IN"/>  
+      <play vh="H" time="08:37" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="SUB" type="OUT"/>  
+      <play vh="H" time="08:21" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="GOOD" type="LAYUP" paint="Y" vscore="51" hscore="56"/>  
+      <play vh="H" time="08:21" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="ASSIST"/>  
+      <play vh="V" time="08:03" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="MISS" type="3PTR"/>  
+      <play vh="H" time="08:03" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="07:46" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="07:46" uni="TM" team="MONT" checkname="TEAM" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="07:43" uni="TM" team="MONT" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="07:43" uni="0" team="MONT" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="V" time="07:43" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="SUB" type="OUT"/>  
+      <play vh="V" time="07:29" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="TURNOVER"/>  
+      <play vh="H" time="07:27" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="STEAL"/>  
+      <play vh="H" time="07:13" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="GOOD" type="JUMPER" paint="Y" vscore="51" hscore="58"/>  
+      <play vh="V" time="06:50" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="3PTR" vscore="54" hscore="58"/>  
+      <play vh="V" time="06:34" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="FOUL"/>  
+      <play vh="V" time="06:34" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="SUB" type="IN"/>  
+      <play vh="V" time="06:34" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="SUB" type="IN"/>  
+      <play vh="V" time="06:34" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="SUB" type="OUT"/>  
+      <play vh="V" time="06:34" uni="0" team="MONT" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="06:22" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="06:22" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="06:08" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="TURNOVER"/>  
+      <play vh="H" time="06:07" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="STEAL"/>  
+      <play vh="H" time="06:01" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="MISS" type="3PTR"/>  
+      <play vh="V" time="06:01" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="05:44" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="FOUL"/>  
+      <play vh="V" time="05:44" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="GOOD" type="FT" vscore="55" hscore="58"/>  
+      <play vh="V" time="05:44" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="GOOD" type="FT" vscore="56" hscore="58"/>  
+      <play vh="H" time="05:44" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="SUB" type="IN"/>  
+      <play vh="H" time="05:44" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:25" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="FOUL"/>  
+      <play vh="H" time="05:25" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="GOOD" type="FT" vscore="56" hscore="59"/>  
+      <play vh="H" time="05:25" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="GOOD" type="FT" vscore="56" hscore="60"/>  
+      <play vh="H" time="05:25" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="SUB" type="IN"/>  
+      <play vh="H" time="05:25" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="SUB" type="OUT"/>  
+      <play vh="V" time="05:16" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="3PTR" vscore="59" hscore="60"/>  
+      <play vh="V" time="05:16" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="ASSIST"/>  
+      <play vh="H" time="05:04" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="05:04" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="04:46" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="FOUL"/>  
+      <play vh="V" time="04:46" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="MISS" type="FT"/>  
+      <play vh="V" time="04:46" uni="TM" team="MONT" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="04:46" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="MISS" type="FT"/>  
+      <play vh="H" time="04:46" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="04:46" uni="0" team="MONT" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="V" time="04:46" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:46" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="SUB" type="IN"/>  
+      <play vh="H" time="04:46" uni="10" team="BRE" checkname="OUALI-ALAMI,ADAM" action="SUB" type="OUT"/>  
+      <play vh="H" time="04:27" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="MISS" type="JUMPER"/>  
+      <play vh="V" time="04:27" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="04:18" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="3PTR" vscore="62" hscore="60"/>  
+      <play vh="V" time="04:18" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="ASSIST"/>  
+      <play vh="H" time="03:59" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="MISS" type="3PTR"/>  
+      <play vh="V" time="03:59" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="03:45" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="FOUL"/>  
+      <play vh="H" time="03:45" uni="TM" team="BRE" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="03:39" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="JUMPER" vscore="64" hscore="60"/>  
+      <play vh="V" time="03:39" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="ASSIST"/>  
+      <play vh="V" time="03:26" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="FOUL"/>  
+      <play vh="V" time="03:24" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="FOUL"/>  
+      <play vh="H" time="03:24" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="GOOD" type="FT" vscore="64" hscore="61"/>  
+      <play vh="H" time="03:24" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="ASSIST"/>  
+      <play vh="H" time="03:24" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="GOOD" type="FT" vscore="64" hscore="62"/>  
+      <play vh="H" time="03:24" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="SUB" type="IN"/>  
+      <play vh="H" time="03:24" uni="7" team="BRE" checkname="BOULANGER,VICTOR" action="SUB" type="OUT"/>  
+      <play vh="V" time="03:04" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="MISS" type="LAYUP"/>  
+      <play vh="H" time="03:04" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="02:50" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="02:50" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="02:32" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="3PTR" vscore="67" hscore="62"/>  
+      <play vh="H" time="02:20" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="MISS" type="3PTR"/>  
+      <play vh="V" time="02:20" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:58" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="01:58" uni="TM" team="MONT" checkname="TEAM" action="REBOUND" type="OFF"/>  
+      <play vh="H" time="01:56" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="FOUL"/>  
+      <play vh="V" time="01:56" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="MISS" type="FT"/>  
+      <play vh="V" time="01:56" uni="TM" team="MONT" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="01:56" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="GOOD" type="FT" vscore="68" hscore="62"/>  
+      <play vh="H" time="01:56" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="SUB" type="IN"/>  
+      <play vh="H" time="01:56" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="SUB" type="OUT"/>  
+      <play vh="H" time="01:42" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="01:42" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="V" time="01:24" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="LAYUP" paint="Y" vscore="70" hscore="62"/>  
+      <play vh="V" time="01:24" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="ASSIST"/>  
+      <play vh="H" time="01:24" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="FOUL"/>  
+      <play vh="V" time="01:24" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="FT" vscore="71" hscore="62"/>  
+      <play vh="H" time="01:24" uni="TM" team="BRE" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="H" time="01:24" uni="TM" team="BRE" checkname="TEAM" action="TURNOVER"/>  
+      <play vh="V" time="01:24" uni="12" team="MONT" checkname="DEVALIS,JOHN" action="SUB" type="IN"/>  
+      <play vh="V" time="01:24" uni="0" team="MONT" checkname="GUAY-PAQUET,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="V" time="01:10" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="TURNOVER"/>  
+      <play vh="H" time="01:09" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="STEAL"/>  
+      <play vh="H" time="01:06" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="MISS" type="3PTR"/>  
+      <play vh="V" time="01:06" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:46" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="FOUL"/>  
+      <play vh="V" time="00:46" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="GOOD" type="FT" vscore="72" hscore="62"/>  
+      <play vh="V" time="00:46" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="ASSIST"/>  
+      <play vh="V" time="00:46" uni="13" team="MONT" checkname="RIAHI,ISAAC" action="GOOD" type="FT" vscore="73" hscore="62"/>  
+      <play vh="H" time="00:46" uni="14" team="BRE" checkname="PELISSIER,NATHAN-GABRIEL" action="SUB" type="IN"/>  
+      <play vh="H" time="00:46" uni="5" team="BRE" checkname="VERREAULT,NICOLAS" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:39" uni="4" team="BRE" checkname="ALLANA,AVEN JAIHRO" action="MISS" type="3PTR"/>  
+      <play vh="V" time="00:39" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:30" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="FOUL"/>  
+      <play vh="V" time="00:30" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="GOOD" type="FT" vscore="74" hscore="62"/>  
+      <play vh="V" time="00:30" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="GOOD" type="FT" vscore="75" hscore="62"/>  
+      <play vh="H" time="00:30" uni="TM" team="BRE" checkname="TEAM" action="TIMEOUT" type="FULL"/>  
+      <play vh="V" time="00:30" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="SUB" type="IN"/>  
+      <play vh="V" time="00:30" uni="8" team="MONT" checkname="GRAHIC,BENJAMIN" action="SUB" type="OUT"/>  
+      <play vh="H" time="00:23" uni="12" team="BRE" checkname="ALPHONSE,MALEK" action="MISS" type="JUMPER"/>  
+      <play vh="H" time="00:23" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="REBOUND" type="OFF"/>  
+      <play vh="V" time="00:15" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="FOUL"/>  
+      <play vh="H" time="00:15" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="GOOD" type="FT" vscore="75" hscore="63"/>  
+      <play vh="H" time="00:15" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="MISS" type="FT"/>  
+      <play vh="V" time="00:15" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="REBOUND" type="DEF"/>  
+      <play vh="H" time="00:12" uni="21" team="BRE" checkname="FERGUSON,JULIUS" action="FOUL"/>  
+      <play vh="V" time="00:12" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="MISS" type="FT"/>  
+      <play vh="V" time="00:12" uni="TM" team="MONT" checkname="TEAM" action="REBOUND" type="DEADB"/>  
+      <play vh="V" time="00:12" uni="6" team="MONT" checkname="BEAUCHAMP,MATHIS" action="GOOD" type="FT" vscore="76" hscore="63"/>  
+      <play vh="H" time="00:04" uni="25" team="BRE" checkname="MUAMBA,JOSHUA" action="MISS" type="LAYUP"/>  
+      <play vh="V" time="00:04" uni="24" team="MONT" checkname="KALOMBO,CEDRIC" action="BLOCK"/>  
+      <play vh="V" time="00:04" uni="5" team="MONT" checkname="SINCERE,NAYTHAN" action="REBOUND" type="DEF"/>  
+      <clock time="00:00"/> 
+    </period> 
+  </plays> 
+</bbgame>
