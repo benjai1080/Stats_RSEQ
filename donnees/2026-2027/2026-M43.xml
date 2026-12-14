@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<bbgame source="PrestoSports" version="7.25.0" generated="12/4/2026"> 
+  <venue gameid="" visid="AHU" visname="Collège Ahuntsic" homeid="THE" homename="Cégep de Thetford" date="12/4/2026" location="Thetford Mines, QC (CAPS)" time="07:30 PM" start="07:30 PM" end="09:19 PM" duration="01:49" delay="" attend="73" schednote="" leaguegame="Y" neutralgame="N" postseason="N"> 
+    <officials text="Kevin Jean-Louis, Jamal Fisher, Lionel Joseph"></officials>  
+    <notes></notes>  
+    <rules prds="4" minutes="10" minutesot="5" fouls="5" qh="Q" overtimeType="OT"></rules> 
+  </venue>  
+  <status complete="Y" running="F" period="4"></status>  
+  <team vh="V" id="AHU" name="Collège Ahuntsic" code="CCAA150" record="4-4, 4-4"> 
+    <linescore line="25,19,24,24" score="92"> 
+      <lineprd prd="1" score="25"></lineprd>  
+      <lineprd prd="2" score="19"></lineprd>  
+      <lineprd prd="3" score="24"></lineprd>  
+      <lineprd prd="4" score="24"></lineprd> 
+    </linescore>  
+    <totals> 
+      <stats fgm="33" fga="74" fgm3="2" fga3="16" ftm="24" fta="29" tp="92" blk="4" stl="14" ast="15" min="200" oreb="14" dreb="34" treb="48" pf="17" tf="0" to="17" dq="0" deadball="2,0" fgpct="44.6" fg3pct="12.5" ftpct="82.8"></stats>  
+      <special vh="V" pts_to="24" pts_ch2="15" pts_paint="56" pts_fastb="18" pts_bench="31" ties="7" leads="5" poss_count="0" poss_time="0" score_count="0" score_time="0" large_lead="16" large_lead_t="4th-05:11"></special> 
+    </totals>  
+    <player uni="04" code="04" name="Antoine Samson" checkname="SAMSON,ANTOINE" gp="1" gs="1" pos="*" oncourt="Y" playerId="dxwn0rlzrau8c51y"> 
+      <stats oreb="0" dreb="2" treb="2" pf="1" tf="0" to="3" tp="20" fgm="7" fga="9" fgm3="0" fga3="0" ftm="6" fta="8" blk="0" stl="1" ast="3" min="27"></stats>  
+      <statsbyprd prd="1" fgm="3" fga="3" fgm3="0" fga3="0" ftm="0" fta="0" tp="6" blk="0" stl="0" ast="1" min="7" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="0" fga="2" fgm3="0" fga3="0" ftm="1" fta="2" tp="1" blk="0" stl="0" ast="1" min="8" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="3" fga="3" fgm3="0" fga3="0" ftm="2" fta="2" tp="8" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="1" fga="1" fgm3="0" fga3="0" ftm="3" fta="4" tp="5" blk="0" stl="1" ast="1" min="7" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="2" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="05" code="05" name="Daniel Kalonga Mwamba" checkname="MWAMBA,DANIEL KALONGA" gp="1" playerId="v1bazplk9u8mlyvj"> 
+      <stats oreb="1" dreb="1" treb="2" pf="0" tf="0" to="1" tp="5" fgm="2" fga="7" fgm3="1" fga3="4" ftm="0" fta="0" blk="0" stl="1" ast="5" min="16"></stats>  
+      <statsbyprd prd="1" fgm="1" fga="1" fgm3="1" fga3="1" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="3" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="1" fga="3" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="6" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="3" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="06" code="06" name="Raphael Amuri" checkname="AMURI,RAPHAEL" gp="1" gs="1" pos="*" oncourt="Y" playerId="6yehb3m1sb1wiu40"> 
+      <stats oreb="0" dreb="8" treb="8" pf="2" tf="0" to="4" tp="20" fgm="8" fga="19" fgm3="0" fga3="5" ftm="4" fta="4" blk="1" stl="4" ast="2" min="33"></stats>  
+      <statsbyprd prd="1" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="8" oreb="0" dreb="5" treb="5" pf="0" tf="0" to="1" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="4" fga="7" fgm3="0" fga3="1" ftm="0" fta="0" tp="8" blk="1" stl="2" ast="0" min="8" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="2" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="1" fga="5" fgm3="0" fga3="2" ftm="4" fta="4" tp="6" blk="0" stl="2" ast="0" min="9" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="2" fga="6" fgm3="0" fga3="2" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="1" min="8" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="1" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="08" code="08" name="Christ Emmanuel Dadie" checkname="DADIE,CHRIST EMMANUEL" gp="1" oncourt="Y" playerId="3s7a30hv53opcvwv"> 
+      <stats oreb="3" dreb="6" treb="9" pf="4" tf="0" to="3" tp="6" fgm="3" fga="5" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="2" ast="0" min="20"></stats>  
+      <statsbyprd prd="1" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="1" treb="1" pf="2" tf="0" to="1" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="2" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="0" stl="0" ast="0" min="5" oreb="2" dreb="0" treb="2" pf="0" tf="0" to="1" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="2" ast="0" min="1" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="10" oreb="0" dreb="5" treb="5" pf="2" tf="0" to="1" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="09" code="09" name="Adam El Aslami" checkname="ASLAMI,ADAM EL" gp="1" gs="1" pos="*" playerId="3oq4qqhxlpwb8c4c"> 
+      <stats oreb="1" dreb="4" treb="5" pf="2" tf="0" to="0" tp="4" fgm="2" fga="4" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="1" min="18"></stats>  
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="0" treb="0" pf="2" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="4" oreb="0" dreb="3" treb="3" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="10" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="10" code="10" name="Osazee Joshua Iyamu" checkname="IYAMU,OSAZEE JOSHUA" gp="1" playerId="re8tbc86rjsmd7k7"> 
+      <stats oreb="1" dreb="0" treb="1" pf="1" tf="0" to="1" tp="4" fgm="2" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" blk="2" stl="0" ast="0" min="10"></stats>  
+      <statsbyprd prd="1" fgm="2" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="1" stl="0" ast="0" min="2" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="6" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="1" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="12" code="12" name="Jose Francisco Vilna" checkname="VILNA,JOSE FRANCISCO" gp="1" gs="1" pos="*" oncourt="Y" playerId="g0by11zzojc1tdim"> 
+      <stats oreb="2" dreb="7" treb="9" pf="3" tf="0" to="1" tp="15" fgm="4" fga="11" fgm3="1" fga3="2" ftm="6" fta="7" blk="1" stl="1" ast="1" min="27"></stats>  
+      <statsbyprd prd="1" fgm="2" fga="4" fgm3="1" fga3="2" ftm="1" fta="1" tp="6" blk="1" stl="0" ast="1" min="8" oreb="0" dreb="3" treb="3" pf="0" tf="0" to="1" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="1" fga="2" fgm3="0" fga3="0" ftm="2" fta="2" tp="4" blk="0" stl="1" ast="0" min="6" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="0" fga="3" fgm3="0" fga3="0" ftm="1" fta="2" tp="1" blk="0" stl="0" ast="0" min="6" oreb="1" dreb="0" treb="1" pf="1" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="1" fga="2" fgm3="0" fga3="0" ftm="2" fta="2" tp="4" blk="0" stl="0" ast="0" min="7" oreb="1" dreb="2" treb="3" pf="2" tf="0" to="0" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="13" code="13" name="Chriss-Matteo Anovil" checkname="ANOVIL,CHRISS-MATTEO" gp="1" playerId="234mk84j06vyddze"> 
+      <stats oreb="1" dreb="0" treb="1" pf="2" tf="0" to="2" tp="4" fgm="1" fga="5" fgm3="0" fga3="0" ftm="2" fta="2" blk="0" stl="2" ast="1" min="13"></stats>  
+      <statsbyprd prd="1" fgm="0" fga="1" fgm3="0" fga3="0" ftm="2" fta="2" tp="2" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="1" fga="2" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="5" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="1" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="15" code="15" name="Nicolas Corneau" checkname="CORNEAU,NICOLAS" gp="1" gs="1" pos="*" playerId="nbuv6y8ow0qiiyhv"> 
+      <stats oreb="1" dreb="1" treb="2" pf="1" tf="0" to="2" tp="2" fgm="0" fga="5" fgm3="0" fga3="4" ftm="2" fta="2" blk="0" stl="0" ast="1" min="15"></stats>  
+      <statsbyprd prd="1" fgm="0" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="7" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="1" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="0" fga="3" fgm3="0" fga3="3" ftm="2" fta="2" tp="2" blk="0" stl="0" ast="0" min="4" oreb="1" dreb="0" treb="1" pf="1" tf="0" to="1" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="4" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="16" code="16" name="Alexis Perreault" checkname="PERREAULT,ALEXIS" gp="1" playerId="r4kbr6thkwwvbdl3"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="2" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="4"></stats>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="18" code="18" name="Juvensny Vilaire Michaud" checkname="MICHAUD,JUVENSNY VILAIRE" gp="1" oncourt="Y" playerId="qdp76nm07b5lpnrb"> 
+      <stats oreb="1" dreb="1" treb="2" pf="1" tf="0" to="0" tp="10" fgm="3" fga="6" fgm3="0" fga3="1" ftm="4" fta="6" blk="0" stl="3" ast="1" min="17"></stats>  
+      <statsbyprd prd="1" fgm="0" fga="3" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="2" ast="1" min="4" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="1" fga="1" fgm3="0" fga3="0" ftm="1" fta="2" tp="3" blk="0" stl="0" ast="0" min="4" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="2" fga="2" fgm3="0" fga3="0" ftm="3" fta="4" tp="7" blk="0" stl="1" ast="0" min="6" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="TM" code="TM" name="Team" checkname="TEAM" gp="1" playerId=""> 
+      <stats oreb="3" dreb="4" treb="7" pf="0" tf="0" to="0" tp="0"></stats>  
+      <statsbyprd prd="1" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" tp="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" oreb="2" dreb="0" treb="2" pf="0" tf="0" to="0" tp="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" tp="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" tp="0" dq="0"></statsbyprd> 
+    </player> 
+  </team>  
+  <team vh="H" id="THE" name="Cégep de Thetford" code="CCAA153" record="5-4, 5-4"> 
+    <linescore line="25,19,17,19" score="80"> 
+      <lineprd prd="1" score="25"></lineprd>  
+      <lineprd prd="2" score="19"></lineprd>  
+      <lineprd prd="3" score="17"></lineprd>  
+      <lineprd prd="4" score="19"></lineprd> 
+    </linescore>  
+    <totals> 
+      <stats fgm="27" fga="71" fgm3="10" fga3="34" ftm="16" fta="21" tp="80" blk="3" stl="10" ast="20" min="200" oreb="12" dreb="30" treb="42" pf="21" tf="0" to="22" dq="0" deadball="3,1" fgpct="38.0" fg3pct="29.4" ftpct="76.2"></stats>  
+      <special vh="H" pts_to="17" pts_ch2="2" pts_paint="32" pts_fastb="10" pts_bench="23" ties="3" leads="3" poss_count="0" poss_time="0" score_count="0" score_time="0" large_lead="5" large_lead_t="2nd-08:45"></special> 
+    </totals>  
+    <player uni="02" code="02" name="Belive Zouzou-Mpembe" checkname="ZOUZOU-MPEMBE,BELIVE" gp="1" gs="1" pos="*" oncourt="Y" playerId="4xadgb378idtsqsu"> 
+      <stats oreb="0" dreb="2" treb="2" pf="1" tf="0" to="4" tp="14" fgm="3" fga="12" fgm3="1" fga3="8" ftm="7" fta="7" blk="0" stl="2" ast="4" min="38"></stats>  
+      <statsbyprd prd="1" fgm="0" fga="4" fgm3="0" fga3="2" ftm="6" fta="6" tp="6" blk="0" stl="2" ast="2" min="10" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="1" fga="2" fgm3="0" fga3="1" ftm="1" fta="1" tp="3" blk="0" stl="0" ast="1" min="9" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="3" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="1" fga="3" fgm3="1" fga3="3" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="9" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="1" fga="3" fgm3="0" fga3="2" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="10" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="1" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="05" code="05" name="Gabriel Bouchard" checkname="BOUCHARD,GABRIEL" gp="1" gs="1" pos="*" playerId="e4yeuks6yymqjvj4"> 
+      <stats oreb="0" dreb="2" treb="2" pf="4" tf="0" to="4" tp="8" fgm="4" fga="10" fgm3="0" fga3="4" ftm="0" fta="0" blk="0" stl="0" ast="2" min="19"></stats>  
+      <statsbyprd prd="1" fgm="1" fga="2" fgm3="0" fga3="1" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="1" min="4" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="1" min="8" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="1" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="3" fga="6" fgm3="0" fga3="2" ftm="0" fta="0" tp="6" blk="0" stl="0" ast="0" min="5" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="1" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="1" treb="1" pf="1" tf="0" to="2" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="06" code="06" name="Jeremie Gibon" checkname="GIBON,JEREMIE" gp="1" gs="1" pos="*" oncourt="Y" playerId="owudie3ynsk52fx6"> 
+      <stats oreb="2" dreb="7" treb="9" pf="3" tf="0" to="2" tp="10" fgm="3" fga="8" fgm3="0" fga3="1" ftm="4" fta="5" blk="1" stl="3" ast="8" min="30"></stats>  
+      <statsbyprd prd="1" fgm="2" fga="3" fgm3="0" fga3="0" ftm="0" fta="1" tp="4" blk="0" stl="0" ast="1" min="8" oreb="1" dreb="3" treb="4" pf="1" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="1" stl="1" ast="3" min="7" oreb="0" dreb="2" treb="2" pf="2" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="0" fga="1" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="3" min="6" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="1" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="1" fga="4" fgm3="0" fga3="0" ftm="4" fta="4" tp="6" blk="0" stl="1" ast="1" min="9" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="1" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="07" code="07" name="Ismael Diallo" checkname="DIALLO,ISMAEL" gp="1" gs="1" pos="*" oncourt="Y" playerId="17xoxa216b6vq4iu"> 
+      <stats oreb="0" dreb="0" treb="0" pf="4" tf="0" to="3" tp="9" fgm="3" fga="12" fgm3="3" fga3="9" ftm="0" fta="0" blk="0" stl="1" ast="1" min="35"></stats>  
+      <statsbyprd prd="1" fgm="1" fga="3" fgm3="1" fga3="3" ftm="0" fta="0" tp="3" blk="0" stl="0" ast="0" min="10" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="0" fga="3" fgm3="0" fga3="1" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="6" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="0" fga="2" fgm3="0" fga3="2" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="10" oreb="0" dreb="0" treb="0" pf="1" tf="0" to="2" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="2" fga="4" fgm3="2" fga3="3" ftm="0" fta="0" tp="6" blk="0" stl="1" ast="1" min="9" oreb="0" dreb="0" treb="0" pf="2" tf="0" to="1" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="08" code="08" name="Ismael (II) Diallo" checkname="DIALLO,ISMAEL (II)" gp="1" playerId="iz7lm1dispno6l2r"> 
+      <stats oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="0"></stats>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="1" treb="1" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="11" code="11" name="Malik Amir Nagnin Ou" checkname="OU,MALIK AMIR NAGNIN" gp="1" oncourt="Y" playerId="un03mrt5tuokeb13"> 
+      <stats oreb="2" dreb="6" treb="8" pf="4" tf="0" to="3" tp="23" fgm="7" fga="15" fgm3="6" fga3="11" ftm="3" fta="5" blk="0" stl="2" ast="0" min="36"></stats>  
+      <statsbyprd prd="1" fgm="2" fga="5" fgm3="2" fga3="3" ftm="0" fta="0" tp="6" blk="0" stl="1" ast="0" min="6" oreb="1" dreb="3" treb="4" pf="0" tf="0" to="2" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="3" fga="5" fgm3="2" fga3="4" ftm="2" fta="2" tp="10" blk="0" stl="1" ast="0" min="10" oreb="0" dreb="2" treb="2" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="2" fga="4" fgm3="2" fga3="3" ftm="0" fta="0" tp="6" blk="0" stl="0" ast="0" min="10" oreb="1" dreb="0" treb="1" pf="2" tf="0" to="1" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="0" fga="1" fgm3="0" fga3="1" ftm="1" fta="3" tp="1" blk="0" stl="0" ast="0" min="10" oreb="0" dreb="1" treb="1" pf="2" tf="0" to="0" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="12" code="12" name="L Mogaji" checkname="MOGAJI,L" gp="1" playerId="xmd9xkewq6uxe606"> 
+      <stats oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="0" ast="0" min="2"></stats>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="15" code="15" name="Louis Villiard" checkname="VILLIARD,LOUIS" gp="1" playerId="o7fro9iera5aai41"> 
+      <stats oreb="0" dreb="1" treb="1" pf="2" tf="0" to="0" tp="0" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" blk="0" stl="1" ast="0" min="4"></stats>  
+      <statsbyprd prd="1" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="1" ast="0" min="2" oreb="0" dreb="1" treb="1" pf="2" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="0" fga="0" fgm3="0" fga3="0" ftm="0" fta="0" tp="0" blk="0" stl="0" ast="0" min="0" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="22" code="22" name="Cameron Mekou-Girard" checkname="MEKOU-GIRARD,CAMERON" gp="1" gs="1" pos="*" oncourt="Y" playerId="e2dzfbrp9nhk4d1b"> 
+      <stats oreb="6" dreb="10" treb="16" pf="3" tf="0" to="6" tp="16" fgm="7" fga="14" fgm3="0" fga3="1" ftm="2" fta="4" blk="2" stl="1" ast="5" min="36"></stats>  
+      <statsbyprd prd="1" fgm="2" fga="4" fgm3="0" fga3="0" ftm="0" fta="2" tp="4" blk="0" stl="0" ast="1" min="8" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" fgm="2" fga="4" fgm3="0" fga3="1" ftm="2" fta="2" tp="6" blk="1" stl="0" ast="0" min="8" oreb="2" dreb="3" treb="5" pf="0" tf="0" to="2" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" fgm="1" fga="1" fgm3="0" fga3="0" ftm="0" fta="0" tp="2" blk="0" stl="0" ast="3" min="10" oreb="1" dreb="6" treb="7" pf="2" tf="0" to="2" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" fgm="2" fga="5" fgm3="0" fga3="0" ftm="0" fta="0" tp="4" blk="1" stl="1" ast="1" min="10" oreb="2" dreb="1" treb="3" pf="1" tf="0" to="2" dq="0"></statsbyprd> 
+    </player>  
+    <player uni="TM" code="TM" name="Team" checkname="TEAM" gp="1" playerId=""> 
+      <stats oreb="2" dreb="1" treb="3" pf="0" tf="0" to="0" tp="0"></stats>  
+      <statsbyprd prd="1" oreb="1" dreb="0" treb="1" pf="0" tf="0" to="0" tp="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="2" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="3" oreb="0" dreb="0" treb="0" pf="0" tf="0" to="0" tp="0" dq="0"></statsbyprd>  
+      <statsbyprd prd="4" oreb="1" dreb="1" treb="2" pf="0" tf="0" to="0" tp="0" dq="0"></statsbyprd> 
+    </player> 
+  </team>  
+  <plays format="tokens"> 
+    <period number="1" time="10:00"> 
+      <special vh="V" pts_to="0" pts_ch2="2" pts_paint="16" pts_fastb="2" pts_bench="9" ties="2" leads="2" poss_count="0" poss_time="0" score_count="11" score_time="3077" large_lead="6" large_lead_t="1st-03:21"></special>  
+      <special vh="H" pts_to="4" pts_ch2="0" pts_paint="10" pts_fastb="2" pts_bench="6" ties="2" leads="1" poss_count="0" poss_time="0" score_count="12" score_time="2712" large_lead="2" large_lead_t="1st-09:32"></special>  
+      <summary vh="V" fgm="10" fga="20" fgm3="2" fga3="5" ftm="3" fta="3" blk="2" stl="2" ast="4" oreb="2" dreb="10" treb="12" pf="6" tf="0" to="4"></summary>  
+      <summary vh="H" fgm="8" fga="21" fgm3="3" fga3="9" ftm="6" fta="9" blk="0" stl="3" ast="5" oreb="3" dreb="8" treb="11" pf="2" tf="0" to="2"></summary>  
+      <play vh="V" time="09:47" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="TURNOVER"></play>  
+      <play vh="H" time="09:32" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="GOOD" type="LAYUP" paint="Y" vscore="0" hscore="2"></play>  
+      <play vh="H" time="09:32" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="ASSIST"></play>  
+      <play vh="V" time="09:22" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="GOOD" type="3PTR" vscore="3" hscore="2"></play>  
+      <play vh="V" time="09:22" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="ASSIST"></play>  
+      <play vh="H" time="09:01" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="09:01" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="08:50" uni="09" team="AHU" checkname="ASLAMI,ADAM EL" action="GOOD" type="LAYUP" paint="Y" vscore="5" hscore="2"></play>  
+      <play vh="V" time="08:50" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="ASSIST"></play>  
+      <play vh="H" time="08:35" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="GOOD" type="LAYUP" paint="Y" vscore="5" hscore="4"></play>  
+      <play vh="H" time="08:35" uni="06" team="THE" checkname="GIBON,JEREMIE" action="ASSIST"></play>  
+      <play vh="V" time="08:18" uni="09" team="AHU" checkname="ASLAMI,ADAM EL" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="08:18" uni="06" team="THE" checkname="GIBON,JEREMIE" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="08:12" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="08:12" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="08:04" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="GOOD" type="LAYUP" paint="Y" vscore="7" hscore="4"></play>  
+      <play vh="H" time="07:43" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="GOOD" type="3PTR" vscore="7" hscore="7"></play>  
+      <play vh="H" time="07:43" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="ASSIST"></play>  
+      <play vh="V" time="07:29" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="07:29" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="07:16" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="GOOD" type="DUNK" paint="Y" vscore="7" hscore="9"></play>  
+      <play vh="V" time="07:00" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="TURNOVER"></play>  
+      <play vh="H" time="07:00" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="STEAL"></play>  
+      <play vh="H" time="06:55" uni="06" team="THE" checkname="GIBON,JEREMIE" action="MISS" type="LAYUP"></play>  
+      <play vh="V" time="06:55" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="06:48" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="GOOD" type="LAYUP" paint="Y" vscore="9" hscore="9"></play>  
+      <play vh="H" time="06:34" uni="06" team="THE" checkname="GIBON,JEREMIE" action="GOOD" type="LAYUP" paint="Y" vscore="9" hscore="11"></play>  
+      <play vh="V" time="06:34" uni="09" team="AHU" checkname="ASLAMI,ADAM EL" action="FOUL"></play>  
+      <play vh="H" time="06:34" uni="06" team="THE" checkname="GIBON,JEREMIE" action="MISS" type="FT"></play>  
+      <play vh="V" time="06:34" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="06:28" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="MISS" type="3PTR"></play>  
+      <play vh="H" time="06:28" uni="06" team="THE" checkname="GIBON,JEREMIE" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="06:12" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="06:12" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="OFF"></play>  
+      <play vh="V" time="06:09" uni="09" team="AHU" checkname="ASLAMI,ADAM EL" action="FOUL"></play>  
+      <play vh="H" time="06:09" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="MISS" type="FT"></play>  
+      <play vh="H" time="06:09" uni="TM" team="THE" checkname="TEAM" action="REBOUND" type="DEADB"></play>  
+      <play vh="H" time="06:09" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="MISS" type="FT"></play>  
+      <play vh="V" time="06:09" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="06:09" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="SUB" type="IN"></play>  
+      <play vh="V" time="06:09" uni="09" team="AHU" checkname="ASLAMI,ADAM EL" action="SUB" type="OUT"></play>  
+      <play vh="V" time="06:03" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="GOOD" type="LAYUP" paint="Y" vscore="11" hscore="11"></play>  
+      <play vh="H" time="05:50" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="05:50" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="05:49" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="GOOD" type="LAYUP" paint="Y" vscore="13" hscore="11"></play>  
+      <play vh="H" time="05:43" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="FOUL"></play>  
+      <play vh="V" time="05:43" uni="TM" team="AHU" checkname="TEAM" action="TIMEOUT" type="FULL"></play>  
+      <play vh="V" time="05:43" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="GOOD" type="FT" vscore="14" hscore="11"></play>  
+      <play vh="H" time="05:43" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="SUB" type="IN"></play>  
+      <play vh="H" time="05:43" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="SUB" type="OUT"></play>  
+      <play vh="H" time="05:32" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="MISS" type="LAYUP"></play>  
+      <play vh="V" time="05:32" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="BLOCK"></play>  
+      <play vh="H" time="05:32" uni="TM" team="THE" checkname="TEAM" action="REBOUND" type="OFF"></play>  
+      <play vh="H" time="05:22" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="05:22" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="05:12" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="16" hscore="11"></play>  
+      <play vh="H" time="04:52" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="04:52" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="REBOUND" type="OFF"></play>  
+      <play vh="H" time="04:48" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="MISS" type="LAYUP"></play>  
+      <play vh="V" time="04:48" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="04:39" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="04:39" uni="06" team="THE" checkname="GIBON,JEREMIE" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="04:33" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="04:33" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="04:21" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="04:21" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="04:12" uni="06" team="THE" checkname="GIBON,JEREMIE" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="16" hscore="13"></play>  
+      <play vh="V" time="03:53" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="MISS" type="3PTR"></play>  
+      <play vh="H" time="03:53" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="03:31" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="MISS" type="JUMPER"></play>  
+      <play vh="V" time="03:31" uni="TM" team="AHU" checkname="TEAM" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="03:28" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="SUB" type="IN"></play>  
+      <play vh="V" time="03:28" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="SUB" type="IN"></play>  
+      <play vh="V" time="03:28" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="SUB" type="IN"></play>  
+      <play vh="V" time="03:28" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="SUB" type="OUT"></play>  
+      <play vh="V" time="03:28" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="SUB" type="OUT"></play>  
+      <play vh="V" time="03:28" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="SUB" type="OUT"></play>  
+      <play vh="H" time="03:28" uni="12" team="THE" checkname="MOGAJI,L" action="SUB" type="IN"></play>  
+      <play vh="H" time="03:28" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="SUB" type="OUT"></play>  
+      <play vh="V" time="03:21" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="GOOD" type="3PTR" vscore="19" hscore="13"></play>  
+      <play vh="V" time="03:21" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="ASSIST"></play>  
+      <play vh="H" time="03:08" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="MISS" type="3PTR"></play>  
+      <play vh="H" time="03:08" uni="06" team="THE" checkname="GIBON,JEREMIE" action="REBOUND" type="OFF"></play>  
+      <play vh="H" time="02:57" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="TURNOVER"></play>  
+      <play vh="V" time="02:55" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="STEAL"></play>  
+      <play vh="V" time="02:53" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="02:53" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="02:49" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="TURNOVER"></play>  
+      <play vh="V" time="02:48" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="STEAL"></play>  
+      <play vh="V" time="02:39" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="02:39" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="02:11" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="FOUL"></play>  
+      <play vh="H" time="02:11" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="GOOD" type="FT" vscore="19" hscore="14"></play>  
+      <play vh="H" time="02:11" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="GOOD" type="FT" vscore="19" hscore="15"></play>  
+      <play vh="V" time="02:05" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="02:05" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="REBOUND" type="OFF"></play>  
+      <play vh="V" time="01:57" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="TURNOVER"></play>  
+      <play vh="H" time="01:57" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="STEAL"></play>  
+      <play vh="V" time="01:57" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="FOUL"></play>  
+      <play vh="V" time="01:57" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="SUB" type="IN"></play>  
+      <play vh="V" time="01:57" uni="10" team="AHU" checkname="IYAMU,OSAZEE JOSHUA" action="SUB" type="IN"></play>  
+      <play vh="V" time="01:57" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="SUB" type="OUT"></play>  
+      <play vh="V" time="01:57" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="SUB" type="OUT"></play>  
+      <play vh="H" time="01:46" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="MISS" type="LAYUP"></play>  
+      <play vh="V" time="01:46" uni="10" team="AHU" checkname="IYAMU,OSAZEE JOSHUA" action="BLOCK"></play>  
+      <play vh="V" time="01:46" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="01:39" uni="06" team="THE" checkname="GIBON,JEREMIE" action="FOUL"></play>  
+      <play vh="V" time="01:39" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="GOOD" type="FT" vscore="20" hscore="15"></play>  
+      <play vh="V" time="01:39" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="GOOD" type="FT" vscore="21" hscore="15"></play>  
+      <play vh="H" time="01:39" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="SUB" type="IN"></play>  
+      <play vh="H" time="01:39" uni="15" team="THE" checkname="VILLIARD,LOUIS" action="SUB" type="IN"></play>  
+      <play vh="H" time="01:39" uni="12" team="THE" checkname="MOGAJI,L" action="SUB" type="OUT"></play>  
+      <play vh="H" time="01:39" uni="06" team="THE" checkname="GIBON,JEREMIE" action="SUB" type="OUT"></play>  
+      <play vh="H" time="01:27" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="GOOD" type="3PTR" vscore="21" hscore="18"></play>  
+      <play vh="H" time="01:27" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="ASSIST"></play>  
+      <play vh="V" time="01:14" uni="10" team="AHU" checkname="IYAMU,OSAZEE JOSHUA" action="GOOD" type="JUMPER" paint="Y" vscore="23" hscore="18"></play>  
+      <play vh="V" time="01:14" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="ASSIST"></play>  
+      <play vh="V" time="00:59" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="FOUL"></play>  
+      <play vh="H" time="00:59" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="GOOD" type="FT" vscore="23" hscore="19"></play>  
+      <play vh="H" time="00:59" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="GOOD" type="FT" vscore="23" hscore="20"></play>  
+      <play vh="V" time="00:49" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="TURNOVER"></play>  
+      <play vh="H" time="00:47" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="STEAL"></play>  
+      <play vh="V" time="00:38" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="FOUL"></play>  
+      <play vh="H" time="00:38" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="GOOD" type="FT" vscore="23" hscore="21"></play>  
+      <play vh="H" time="00:38" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="GOOD" type="FT" vscore="23" hscore="22"></play>  
+      <play vh="V" time="00:27" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="MISS" type="LAYUP"></play>  
+      <play vh="V" time="00:27" uni="10" team="AHU" checkname="IYAMU,OSAZEE JOSHUA" action="REBOUND" type="OFF"></play>  
+      <play vh="V" time="00:24" uni="10" team="AHU" checkname="IYAMU,OSAZEE JOSHUA" action="GOOD" type="TIPIN" paint="Y" vscore="25" hscore="22"></play>  
+      <play vh="H" time="00:08" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="GOOD" type="3PTR" vscore="25" hscore="25"></play>  
+      <play vh="H" time="00:08" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="ASSIST"></play>  
+      <clock time="00:00"></clock> 
+    </period>  
+    <period number="2" time="10:00"> 
+      <special vh="V" pts_to="6" pts_ch2="5" pts_paint="10" pts_fastb="6" pts_bench="4" ties="4" leads="2" poss_count="0" poss_time="0" score_count="9" score_time="2506" large_lead="1" large_lead_t="2nd-05:28"></special>  
+      <special vh="H" pts_to="3" pts_ch2="0" pts_paint="6" pts_fastb="4" pts_bench="10" ties="0" leads="2" poss_count="0" poss_time="0" score_count="11" score_time="3476" large_lead="5" large_lead_t="2nd-08:45"></special>  
+      <summary vh="V" fgm="7" fga="19" fgm3="0" fga3="5" ftm="5" fta="6" blk="1" stl="4" ast="3" oreb="3" dreb="7" treb="10" pf="3" tf="0" to="6"></summary>  
+      <summary vh="H" fgm="6" fga="15" fgm3="2" fga3="8" ftm="5" fta="5" blk="2" stl="3" ast="5" oreb="2" dreb="8" treb="10" pf="6" tf="0" to="6"></summary>  
+      <play vh="V" time="10:00" uni="10" team="AHU" checkname="IYAMU,OSAZEE JOSHUA" action="SUB" type="IN"></play>  
+      <play vh="V" time="10:00" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="SUB" type="IN"></play>  
+      <play vh="V" time="10:00" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="SUB" type="IN"></play>  
+      <play vh="V" time="10:00" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="SUB" type="IN"></play>  
+      <play vh="V" time="10:00" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="SUB" type="OUT"></play>  
+      <play vh="V" time="10:00" uni="09" team="AHU" checkname="ASLAMI,ADAM EL" action="SUB" type="OUT"></play>  
+      <play vh="V" time="10:00" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="SUB" type="OUT"></play>  
+      <play vh="V" time="10:00" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="SUB" type="OUT"></play>  
+      <play vh="V" time="09:57" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="09:57" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="REBOUND" type="DEADB"></play>  
+      <play vh="H" time="09:44" uni="15" team="THE" checkname="VILLIARD,LOUIS" action="SUB" type="IN"></play>  
+      <play vh="H" time="09:44" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="SUB" type="IN"></play>  
+      <play vh="H" time="09:44" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="SUB" type="OUT"></play>  
+      <play vh="H" time="09:44" uni="06" team="THE" checkname="GIBON,JEREMIE" action="SUB" type="OUT"></play>  
+      <play vh="H" time="09:34" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="GOOD" type="JUMPER" vscore="25" hscore="27"></play>  
+      <play vh="H" time="09:28" uni="15" team="THE" checkname="VILLIARD,LOUIS" action="FOUL"></play>  
+      <play vh="V" time="09:15" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="MISS" type="JUMPER"></play>  
+      <play vh="H" time="09:15" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="09:12" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="TURNOVER"></play>  
+      <play vh="V" time="09:11" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="STEAL"></play>  
+      <play vh="V" time="09:08" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="09:08" uni="TM" team="AHU" checkname="TEAM" action="REBOUND" type="OFF"></play>  
+      <play vh="H" time="09:06" uni="15" team="THE" checkname="VILLIARD,LOUIS" action="FOUL"></play>  
+      <play vh="V" time="08:56" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="08:56" uni="15" team="THE" checkname="VILLIARD,LOUIS" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="08:45" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="GOOD" type="3PTR" vscore="25" hscore="30"></play>  
+      <play vh="H" time="08:45" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="ASSIST"></play>  
+      <play vh="V" time="08:25" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="TURNOVER"></play>  
+      <play vh="H" time="08:24" uni="15" team="THE" checkname="VILLIARD,LOUIS" action="STEAL"></play>  
+      <play vh="H" time="08:13" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="TURNOVER"></play>  
+      <play vh="V" time="08:13" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="STEAL"></play>  
+      <play vh="V" time="08:11" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="27" hscore="30"></play>  
+      <play vh="H" time="08:00" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="TURNOVER"></play>  
+      <play vh="V" time="08:00" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="SUB" type="IN"></play>  
+      <play vh="V" time="08:00" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="SUB" type="IN"></play>  
+      <play vh="V" time="08:00" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="SUB" type="OUT"></play>  
+      <play vh="V" time="08:00" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="SUB" type="OUT"></play>  
+      <play vh="H" time="08:00" uni="06" team="THE" checkname="GIBON,JEREMIE" action="SUB" type="IN"></play>  
+      <play vh="H" time="08:00" uni="15" team="THE" checkname="VILLIARD,LOUIS" action="SUB" type="OUT"></play>  
+      <play vh="V" time="07:48" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="07:48" uni="06" team="THE" checkname="GIBON,JEREMIE" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="07:29" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="07:29" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="07:17" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="MISS" type="3PTR"></play>  
+      <play vh="H" time="07:17" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="06:54" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="TURNOVER"></play>  
+      <play vh="V" time="06:54" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="SUB" type="IN"></play>  
+      <play vh="V" time="06:54" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="SUB" type="OUT"></play>  
+      <play vh="V" time="06:44" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="GOOD" type="LAYUP" paint="Y" vscore="29" hscore="30"></play>  
+      <play vh="V" time="06:27" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="FOUL"></play>  
+      <play vh="H" time="06:27" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="GOOD" type="FT" vscore="29" hscore="31"></play>  
+      <play vh="H" time="06:27" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="GOOD" type="FT" vscore="29" hscore="32"></play>  
+      <play vh="H" time="06:27" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="SUB" type="IN"></play>  
+      <play vh="H" time="06:27" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="SUB" type="OUT"></play>  
+      <play vh="V" time="06:14" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="TURNOVER"></play>  
+      <play vh="H" time="05:56" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="05:56" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="05:48" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="FOUL"></play>  
+      <play vh="V" time="05:48" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="GOOD" type="FT" vscore="30" hscore="32"></play>  
+      <play vh="V" time="05:48" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="GOOD" type="FT" vscore="31" hscore="32"></play>  
+      <play vh="V" time="05:48" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="SUB" type="IN"></play>  
+      <play vh="V" time="05:48" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="SUB" type="OUT"></play>  
+      <play vh="V" time="05:41" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="TURNOVER"></play>  
+      <play vh="H" time="05:38" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="FOUL"></play>  
+      <play vh="H" time="05:38" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="SUB" type="IN"></play>  
+      <play vh="H" time="05:38" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="SUB" type="OUT"></play>  
+      <play vh="V" time="05:30" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="MISS" type="JUMPER"></play>  
+      <play vh="V" time="05:30" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="REBOUND" type="OFF"></play>  
+      <play vh="V" time="05:28" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="GOOD" type="TIPIN" paint="Y" vscore="33" hscore="32"></play>  
+      <play vh="H" time="05:09" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="GOOD" type="3PTR" vscore="33" hscore="35"></play>  
+      <play vh="H" time="05:09" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="ASSIST"></play>  
+      <play vh="V" time="04:45" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="GOOD" type="JUMPER" vscore="35" hscore="35"></play>  
+      <play vh="V" time="04:45" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="ASSIST"></play>  
+      <play vh="V" time="04:28" uni="10" team="AHU" checkname="IYAMU,OSAZEE JOSHUA" action="FOUL"></play>  
+      <play vh="H" time="04:28" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="GOOD" type="FT" vscore="35" hscore="36"></play>  
+      <play vh="H" time="04:28" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="GOOD" type="FT" vscore="35" hscore="37"></play>  
+      <play vh="V" time="04:28" uni="09" team="AHU" checkname="ASLAMI,ADAM EL" action="SUB" type="IN"></play>  
+      <play vh="V" time="04:28" uni="10" team="AHU" checkname="IYAMU,OSAZEE JOSHUA" action="SUB" type="OUT"></play>  
+      <play vh="H" time="04:28" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="SUB" type="IN"></play>  
+      <play vh="H" time="04:28" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="SUB" type="OUT"></play>  
+      <play vh="V" time="04:17" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="GOOD" type="JUMPER" vscore="37" hscore="37"></play>  
+      <play vh="V" time="04:17" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="ASSIST"></play>  
+      <play vh="H" time="04:04" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="04:04" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="03:59" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="03:59" uni="TM" team="AHU" checkname="TEAM" action="REBOUND" type="OFF"></play>  
+      <play vh="H" time="03:53" uni="06" team="THE" checkname="GIBON,JEREMIE" action="FOUL"></play>  
+      <play vh="V" time="03:53" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="GOOD" type="FT" vscore="38" hscore="37"></play>  
+      <play vh="V" time="03:53" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="MISS" type="FT"></play>  
+      <play vh="V" time="03:53" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="REBOUND" type="OFF"></play>  
+      <play vh="V" time="03:53" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="TURNOVER"></play>  
+      <play vh="H" time="03:53" uni="06" team="THE" checkname="GIBON,JEREMIE" action="STEAL"></play>  
+      <play vh="H" time="03:51" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="38" hscore="39"></play>  
+      <play vh="H" time="03:51" uni="06" team="THE" checkname="GIBON,JEREMIE" action="ASSIST"></play>  
+      <play vh="V" time="03:42" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="FOUL"></play>  
+      <play vh="H" time="03:42" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="GOOD" type="FT" vscore="38" hscore="40"></play>  
+      <play vh="V" time="03:35" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="MISS" type="JUMPER"></play>  
+      <play vh="H" time="03:35" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="BLOCK"></play>  
+      <play vh="H" time="03:35" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="03:22" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="03:22" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="03:14" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="MISS" type="3PTR"></play>  
+      <play vh="H" time="03:14" uni="06" team="THE" checkname="GIBON,JEREMIE" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="03:07" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="38" hscore="42"></play>  
+      <play vh="H" time="03:07" uni="06" team="THE" checkname="GIBON,JEREMIE" action="ASSIST"></play>  
+      <play vh="V" time="02:47" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="TURNOVER"></play>  
+      <play vh="H" time="02:46" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="STEAL"></play>  
+      <play vh="H" time="02:40" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="02:40" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="OFF"></play>  
+      <play vh="H" time="02:31" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="MISS" type="LAYUP"></play>  
+      <play vh="V" time="02:31" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="BLOCK"></play>  
+      <play vh="V" time="02:31" uni="09" team="AHU" checkname="ASLAMI,ADAM EL" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="02:24" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="40" hscore="42"></play>  
+      <play vh="V" time="02:24" uni="09" team="AHU" checkname="ASLAMI,ADAM EL" action="ASSIST"></play>  
+      <play vh="H" time="01:58" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="GOOD" type="LAYUP" paint="Y" vscore="40" hscore="44"></play>  
+      <play vh="H" time="01:58" uni="06" team="THE" checkname="GIBON,JEREMIE" action="ASSIST"></play>  
+      <play vh="V" time="01:51" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="MISS" type="3PTR"></play>  
+      <play vh="H" time="01:51" uni="06" team="THE" checkname="GIBON,JEREMIE" action="BLOCK"></play>  
+      <play vh="V" time="01:51" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="REBOUND" type="OFF"></play>  
+      <play vh="H" time="01:45" uni="06" team="THE" checkname="GIBON,JEREMIE" action="FOUL"></play>  
+      <play vh="V" time="01:45" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="GOOD" type="FT" vscore="41" hscore="44"></play>  
+      <play vh="V" time="01:45" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="GOOD" type="FT" vscore="42" hscore="44"></play>  
+      <play vh="H" time="01:45" uni="TM" team="THE" checkname="TEAM" action="TIMEOUT" type="FULL"></play>  
+      <play vh="V" time="01:45" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="SUB" type="IN"></play>  
+      <play vh="V" time="01:45" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="SUB" type="IN"></play>  
+      <play vh="V" time="01:45" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="SUB" type="OUT"></play>  
+      <play vh="V" time="01:45" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="SUB" type="OUT"></play>  
+      <play vh="H" time="01:45" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="SUB" type="IN"></play>  
+      <play vh="H" time="01:45" uni="08" team="THE" checkname="DIALLO,ISMAEL (II)" action="SUB" type="IN"></play>  
+      <play vh="H" time="01:45" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="SUB" type="IN"></play>  
+      <play vh="H" time="01:45" uni="08" team="THE" checkname="DIALLO,ISMAEL (II)" action="SUB" type="OUT"></play>  
+      <play vh="H" time="01:45" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="SUB" type="OUT"></play>  
+      <play vh="H" time="01:45" uni="06" team="THE" checkname="GIBON,JEREMIE" action="SUB" type="OUT"></play>  
+      <play vh="H" time="01:44" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="TURNOVER"></play>  
+      <play vh="V" time="01:42" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="STEAL"></play>  
+      <play vh="V" time="01:39" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="44" hscore="44"></play>  
+      <play vh="H" time="01:27" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="TURNOVER"></play>  
+      <play vh="V" time="01:26" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="STEAL"></play>  
+      <play vh="V" time="01:22" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="TURNOVER"></play>  
+      <play vh="H" time="01:08" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="MISS" type="3PTR"></play>  
+      <play vh="H" time="01:08" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="OFF"></play>  
+      <play vh="H" time="01:03" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="MISS" type="JUMPER"></play>  
+      <play vh="V" time="01:03" uni="09" team="AHU" checkname="ASLAMI,ADAM EL" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="00:47" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="00:47" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="00:31" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="00:31" uni="09" team="AHU" checkname="ASLAMI,ADAM EL" action="REBOUND" type="DEF"></play>  
+      <clock time="00:00"></clock> 
+    </period>  
+    <period number="3" time="10:00"> 
+      <special vh="V" pts_to="10" pts_ch2="3" pts_paint="14" pts_fastb="2" pts_bench="7" ties="1" leads="1" poss_count="0" poss_time="0" score_count="15" score_time="3506" large_lead="15" large_lead_t="3rd-02:01"></special>  
+      <special vh="H" pts_to="3" pts_ch2="2" pts_paint="8" pts_fastb="2" pts_bench="6" ties="1" leads="0" poss_count="0" poss_time="0" score_count="7" score_time="1628" large_lead="2" large_lead_t="3rd-09:22"></special>  
+      <summary vh="V" fgm="8" fga="19" fgm3="0" fga3="3" ftm="8" fta="10" blk="0" stl="4" ast="3" oreb="4" dreb="5" treb="9" pf="1" tf="0" to="2"></summary>  
+      <summary vh="H" fgm="7" fga="17" fgm3="3" fga3="11" ftm="0" fta="0" blk="0" stl="1" ast="6" oreb="2" dreb="8" treb="10" pf="6" tf="0" to="7"></summary>  
+      <play vh="H" time="10:00" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="SUB" type="IN"></play>  
+      <play vh="H" time="10:00" uni="06" team="THE" checkname="GIBON,JEREMIE" action="SUB" type="OUT"></play>  
+      <play vh="H" time="09:37" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="MISS" type="3PTR"></play>  
+      <play vh="H" time="09:37" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="OFF"></play>  
+      <play vh="H" time="09:31" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="MISS" type="3PTR"></play>  
+      <play vh="H" time="09:31" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="REBOUND" type="OFF"></play>  
+      <play vh="H" time="09:22" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="GOOD" type="LAYUP" paint="Y" vscore="44" hscore="46"></play>  
+      <play vh="V" time="09:04" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="GOOD" type="LAYUP" paint="Y" vscore="46" hscore="46"></play>  
+      <play vh="H" time="08:48" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="TURNOVER"></play>  
+      <play vh="V" time="08:41" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="48" hscore="46"></play>  
+      <play vh="H" time="08:18" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="TURNOVER"></play>  
+      <play vh="V" time="08:05" uni="09" team="AHU" checkname="ASLAMI,ADAM EL" action="MISS" type="JUMPER"></play>  
+      <play vh="H" time="08:05" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="07:54" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="07:54" uni="09" team="AHU" checkname="ASLAMI,ADAM EL" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="07:42" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="MISS" type="JUMPER"></play>  
+      <play vh="H" time="07:42" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="07:32" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="MISS" type="LAYUP"></play>  
+      <play vh="V" time="07:32" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="07:25" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="GOOD" type="LAYUP" paint="Y" vscore="50" hscore="46"></play>  
+      <play vh="V" time="07:25" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="ASSIST"></play>  
+      <play vh="H" time="07:14" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="07:14" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="07:03" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="07:03" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="06:44" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="MISS" type="JUMPER"></play>  
+      <play vh="V" time="06:44" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="06:33" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="GOOD" type="LAYUP" paint="Y" vscore="52" hscore="46"></play>  
+      <play vh="H" time="06:32" uni="TM" team="THE" checkname="TEAM" action="TIMEOUT" type="FULL"></play>  
+      <play vh="H" time="06:19" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="GOOD" type="LAYUP" paint="Y" vscore="52" hscore="48"></play>  
+      <play vh="H" time="06:19" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="ASSIST"></play>  
+      <play vh="V" time="06:09" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="06:09" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="06:05" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="52" hscore="50"></play>  
+      <play vh="H" time="06:05" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="ASSIST"></play>  
+      <play vh="V" time="05:37" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="MISS" type="JUMPER"></play>  
+      <play vh="V" time="05:37" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="REBOUND" type="OFF"></play>  
+      <play vh="H" time="05:34" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="FOUL"></play>  
+      <play vh="V" time="05:34" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="MISS" type="FT"></play>  
+      <play vh="V" time="05:34" uni="TM" team="AHU" checkname="TEAM" action="REBOUND" type="DEADB"></play>  
+      <play vh="V" time="05:34" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="GOOD" type="FT" vscore="53" hscore="50"></play>  
+      <play vh="V" time="05:34" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="SUB" type="IN"></play>  
+      <play vh="V" time="05:34" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="SUB" type="OUT"></play>  
+      <play vh="H" time="05:24" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="TURNOVER"></play>  
+      <play vh="V" time="05:21" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="STEAL"></play>  
+      <play vh="V" time="05:21" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="SUB" type="IN"></play>  
+      <play vh="V" time="05:21" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="SUB" type="OUT"></play>  
+      <play vh="H" time="05:21" uni="06" team="THE" checkname="GIBON,JEREMIE" action="SUB" type="IN"></play>  
+      <play vh="H" time="05:21" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="SUB" type="OUT"></play>  
+      <play vh="V" time="05:16" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="MISS" type="LAYUP"></play>  
+      <play vh="V" time="05:16" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="REBOUND" type="OFF"></play>  
+      <play vh="V" time="05:11" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="MISS" type="3PTR"></play>  
+      <play vh="H" time="05:11" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="04:54" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="04:54" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="04:47" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="FOUL"></play>  
+      <play vh="V" time="04:47" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="GOOD" type="FT" vscore="54" hscore="50"></play>  
+      <play vh="V" time="04:47" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="GOOD" type="FT" vscore="55" hscore="50"></play>  
+      <play vh="V" time="04:47" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="SUB" type="IN"></play>  
+      <play vh="V" time="04:47" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="SUB" type="OUT"></play>  
+      <play vh="H" time="04:47" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="SUB" type="IN"></play>  
+      <play vh="H" time="04:47" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="SUB" type="OUT"></play>  
+      <play vh="V" time="04:25" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="MISS" type="3PTR"></play>  
+      <play vh="H" time="04:25" uni="08" team="THE" checkname="DIALLO,ISMAEL (II)" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="04:17" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="TURNOVER"></play>  
+      <play vh="V" time="04:14" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="STEAL"></play>  
+      <play vh="V" time="04:10" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="STEAL"></play>  
+      <play vh="V" time="04:07" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="MISS" type="LAYUP"></play>  
+      <play vh="V" time="04:07" uni="09" team="AHU" checkname="ASLAMI,ADAM EL" action="REBOUND" type="OFF"></play>  
+      <play vh="V" time="04:04" uni="09" team="AHU" checkname="ASLAMI,ADAM EL" action="GOOD" type="JUMPER" vscore="57" hscore="50"></play>  
+      <play vh="V" time="04:04" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="FOUL"></play>  
+      <play vh="H" time="04:04" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="TURNOVER"></play>  
+      <play vh="V" time="04:04" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="SUB" type="IN"></play>  
+      <play vh="V" time="04:04" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="SUB" type="IN"></play>  
+      <play vh="V" time="04:04" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="SUB" type="OUT"></play>  
+      <play vh="V" time="04:04" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="SUB" type="OUT"></play>  
+      <play vh="V" time="03:57" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="GOOD" type="LAYUP" paint="Y" vscore="59" hscore="50"></play>  
+      <play vh="H" time="03:44" uni="06" team="THE" checkname="GIBON,JEREMIE" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="03:44" uni="TM" team="AHU" checkname="TEAM" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="03:31" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="03:31" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="REBOUND" type="OFF"></play>  
+      <play vh="V" time="03:25" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="TURNOVER"></play>  
+      <play vh="H" time="03:24" uni="06" team="THE" checkname="GIBON,JEREMIE" action="STEAL"></play>  
+      <play vh="H" time="03:16" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="03:16" uni="TM" team="AHU" checkname="TEAM" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="02:36" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="FOUL"></play>  
+      <play vh="V" time="02:36" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="GOOD" type="FT" vscore="60" hscore="50"></play>  
+      <play vh="V" time="02:36" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="GOOD" type="FT" vscore="61" hscore="50"></play>  
+      <play vh="H" time="02:29" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="TURNOVER"></play>  
+      <play vh="H" time="02:29" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="FOUL"></play>  
+      <play vh="V" time="02:17" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="GOOD" type="LAYUP" paint="Y" vscore="63" hscore="50"></play>  
+      <play vh="V" time="02:17" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="ASSIST"></play>  
+      <play vh="H" time="02:04" uni="06" team="THE" checkname="GIBON,JEREMIE" action="TURNOVER"></play>  
+      <play vh="V" time="02:03" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="STEAL"></play>  
+      <play vh="H" time="02:01" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="FOUL"></play>  
+      <play vh="V" time="02:01" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="GOOD" type="FT" vscore="64" hscore="50"></play>  
+      <play vh="V" time="02:01" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="GOOD" type="FT" vscore="65" hscore="50"></play>  
+      <play vh="H" time="01:51" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="GOOD" type="LAYUP" paint="Y" vscore="65" hscore="52"></play>  
+      <play vh="H" time="01:51" uni="06" team="THE" checkname="GIBON,JEREMIE" action="ASSIST"></play>  
+      <play vh="V" time="01:41" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="01:41" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="01:29" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="GOOD" type="3PTR" vscore="65" hscore="55"></play>  
+      <play vh="H" time="01:29" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="ASSIST"></play>  
+      <play vh="H" time="01:05" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="FOUL"></play>  
+      <play vh="V" time="01:05" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="GOOD" type="FT" vscore="66" hscore="55"></play>  
+      <play vh="V" time="01:05" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="MISS" type="FT"></play>  
+      <play vh="H" time="01:05" uni="06" team="THE" checkname="GIBON,JEREMIE" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="01:05" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="GOOD" type="3PTR" vscore="66" hscore="58"></play>  
+      <play vh="H" time="01:05" uni="06" team="THE" checkname="GIBON,JEREMIE" action="ASSIST"></play>  
+      <play vh="V" time="01:04" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="TURNOVER"></play>  
+      <play vh="H" time="00:57" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="GOOD" type="3PTR" vscore="66" hscore="61"></play>  
+      <play vh="H" time="00:57" uni="06" team="THE" checkname="GIBON,JEREMIE" action="ASSIST"></play>  
+      <play vh="V" time="00:02" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="GOOD" type="LAYUP" paint="Y" vscore="68" hscore="61"></play>  
+      <play vh="V" time="00:02" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="ASSIST"></play>  
+      <play vh="H" time="00:01" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="MISS" type="3PTR"></play>  
+      <play vh="H" time="00:00" uni="TM" team="THE" checkname="TEAM" action="REBOUND" type="DEADB"></play>  
+      <clock time="00:00"></clock> 
+    </period>  
+    <period number="4" time="10:00"> 
+      <special vh="V" pts_to="8" pts_ch2="5" pts_paint="16" pts_fastb="8" pts_bench="11" ties="0" leads="0" poss_count="0" poss_time="0" score_count="16" score_time="4647" large_lead="16" large_lead_t="4th-05:11"></special>  
+      <special vh="H" pts_to="7" pts_ch2="0" pts_paint="8" pts_fastb="2" pts_bench="1" ties="0" leads="0" poss_count="0" poss_time="0" score_count="12" score_time="3276" large_lead="0" large_lead_t="-"></special>  
+      <summary vh="V" fgm="8" fga="16" fgm3="0" fga3="3" ftm="8" fta="10" blk="1" stl="4" ast="5" oreb="2" dreb="8" treb="10" pf="7" tf="0" to="5"></summary>  
+      <summary vh="H" fgm="6" fga="18" fgm3="2" fga3="6" ftm="5" fta="7" blk="1" stl="3" ast="4" oreb="3" dreb="5" treb="8" pf="7" tf="0" to="7"></summary>  
+      <play vh="V" time="10:00" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="SUB" type="IN"></play>  
+      <play vh="V" time="10:00" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="SUB" type="IN"></play>  
+      <play vh="V" time="10:00" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="SUB" type="IN"></play>  
+      <play vh="V" time="10:00" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="SUB" type="IN"></play>  
+      <play vh="V" time="10:00" uni="15" team="AHU" checkname="CORNEAU,NICOLAS" action="SUB" type="OUT"></play>  
+      <play vh="V" time="10:00" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="SUB" type="OUT"></play>  
+      <play vh="V" time="10:00" uni="09" team="AHU" checkname="ASLAMI,ADAM EL" action="SUB" type="OUT"></play>  
+      <play vh="V" time="10:00" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="SUB" type="OUT"></play>  
+      <play vh="H" time="10:00" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="SUB" type="IN"></play>  
+      <play vh="H" time="10:00" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="SUB" type="OUT"></play>  
+      <play vh="H" time="09:56" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="TURNOVER"></play>  
+      <play vh="V" time="09:55" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="STEAL"></play>  
+      <play vh="H" time="09:44" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="FOUL"></play>  
+      <play vh="V" time="09:44" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="GOOD" type="FT" vscore="69" hscore="61"></play>  
+      <play vh="V" time="09:44" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="GOOD" type="FT" vscore="70" hscore="61"></play>  
+      <play vh="H" time="09:44" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="SUB" type="IN"></play>  
+      <play vh="H" time="09:44" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="SUB" type="OUT"></play>  
+      <play vh="H" time="09:38" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="TURNOVER"></play>  
+      <play vh="V" time="09:26" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="MISS" type="3PTR"></play>  
+      <play vh="H" time="09:26" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="09:15" uni="06" team="THE" checkname="GIBON,JEREMIE" action="TURNOVER"></play>  
+      <play vh="V" time="09:14" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="STEAL"></play>  
+      <play vh="V" time="09:02" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="09:02" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="BLOCK"></play>  
+      <play vh="V" time="09:02" uni="TM" team="AHU" checkname="TEAM" action="REBOUND" type="OFF"></play>  
+      <play vh="V" time="08:57" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="GOOD" type="LAYUP" paint="Y" vscore="72" hscore="61"></play>  
+      <play vh="V" time="08:57" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="ASSIST"></play>  
+      <play vh="V" time="08:34" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="FOUL"></play>  
+      <play vh="H" time="08:34" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="MISS" type="FT"></play>  
+      <play vh="H" time="08:34" uni="TM" team="THE" checkname="TEAM" action="REBOUND" type="DEADB"></play>  
+      <play vh="H" time="08:34" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="GOOD" type="FT" vscore="72" hscore="62"></play>  
+      <play vh="H" time="08:34" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="MISS" type="FT"></play>  
+      <play vh="V" time="08:34" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="08:22" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="FOUL"></play>  
+      <play vh="H" time="08:22" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="SUB" type="IN"></play>  
+      <play vh="H" time="08:22" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="SUB" type="OUT"></play>  
+      <play vh="V" time="08:20" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="GOOD" type="LAYUP" paint="Y" vscore="74" hscore="62"></play>  
+      <play vh="V" time="08:20" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="ASSIST"></play>  
+      <play vh="H" time="08:03" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="TURNOVER"></play>  
+      <play vh="V" time="08:02" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="STEAL"></play>  
+      <play vh="V" time="07:58" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="76" hscore="62"></play>  
+      <play vh="V" time="07:58" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="ASSIST"></play>  
+      <play vh="H" time="07:46" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="GOOD" type="JUMPER" paint="Y" vscore="76" hscore="64"></play>  
+      <play vh="V" time="07:29" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="MISS" type="JUMPER"></play>  
+      <play vh="H" time="07:29" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="07:18" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="GOOD" type="LAYUP" paint="Y" vscore="76" hscore="66"></play>  
+      <play vh="H" time="07:18" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="ASSIST"></play>  
+      <play vh="V" time="07:01" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="MISS" type="3PTR"></play>  
+      <play vh="H" time="07:01" uni="06" team="THE" checkname="GIBON,JEREMIE" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="06:57" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="FOUL"></play>  
+      <play vh="V" time="06:57" uni="16" team="AHU" checkname="PERREAULT,ALEXIS" action="SUB" type="IN"></play>  
+      <play vh="V" time="06:57" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="SUB" type="IN"></play>  
+      <play vh="V" time="06:57" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="SUB" type="IN"></play>  
+      <play vh="V" time="06:57" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="SUB" type="OUT"></play>  
+      <play vh="V" time="06:57" uni="13" team="AHU" checkname="ANOVIL,CHRISS-MATTEO" action="SUB" type="OUT"></play>  
+      <play vh="V" time="06:57" uni="05" team="AHU" checkname="MWAMBA,DANIEL KALONGA" action="SUB" type="OUT"></play>  
+      <play vh="H" time="06:42" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="MISS" type="3PTR"></play>  
+      <play vh="H" time="06:42" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="OFF"></play>  
+      <play vh="H" time="06:38" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="MISS" type="LAYUP"></play>  
+      <play vh="V" time="06:38" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="06:33" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="TURNOVER"></play>  
+      <play vh="H" time="06:31" uni="06" team="THE" checkname="GIBON,JEREMIE" action="STEAL"></play>  
+      <play vh="H" time="06:27" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="06:27" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="06:19" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="MISS" type="LAYUP"></play>  
+      <play vh="V" time="06:19" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="REBOUND" type="OFF"></play>  
+      <play vh="V" time="06:17" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="78" hscore="66"></play>  
+      <play vh="H" time="06:15" uni="TM" team="THE" checkname="TEAM" action="TIMEOUT" type="FULL"></play>  
+      <play vh="H" time="06:02" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="TURNOVER"></play>  
+      <play vh="H" time="06:02" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="FOUL"></play>  
+      <play vh="V" time="05:49" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="MISS" type="3PTR"></play>  
+      <play vh="H" time="05:49" uni="TM" team="THE" checkname="TEAM" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="05:45" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="FOUL"></play>  
+      <play vh="H" time="05:33" uni="06" team="THE" checkname="GIBON,JEREMIE" action="MISS" type="LAYUP"></play>  
+      <play vh="V" time="05:33" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="05:31" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="FOUL"></play>  
+      <play vh="V" time="05:31" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="GOOD" type="FT" vscore="79" hscore="66"></play>  
+      <play vh="V" time="05:31" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="GOOD" type="FT" vscore="80" hscore="66"></play>  
+      <play vh="V" time="05:31" uni="10" team="AHU" checkname="IYAMU,OSAZEE JOSHUA" action="SUB" type="IN"></play>  
+      <play vh="V" time="05:31" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="SUB" type="OUT"></play>  
+      <play vh="H" time="05:17" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="MISS" type="LAYUP"></play>  
+      <play vh="V" time="05:17" uni="10" team="AHU" checkname="IYAMU,OSAZEE JOSHUA" action="BLOCK"></play>  
+      <play vh="V" time="05:17" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="05:11" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="82" hscore="66"></play>  
+      <play vh="V" time="05:05" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="FOUL"></play>  
+      <play vh="H" time="05:00" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="MISS" type="3PTR"></play>  
+      <play vh="H" time="05:00" uni="06" team="THE" checkname="GIBON,JEREMIE" action="REBOUND" type="OFF"></play>  
+      <play vh="H" time="04:54" uni="06" team="THE" checkname="GIBON,JEREMIE" action="MISS" type="JUMPER"></play>  
+      <play vh="V" time="04:54" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="04:36" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="TURNOVER"></play>  
+      <play vh="H" time="04:36" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="STEAL"></play>  
+      <play vh="H" time="04:32" uni="06" team="THE" checkname="GIBON,JEREMIE" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="82" hscore="68"></play>  
+      <play vh="V" time="04:25" uni="10" team="AHU" checkname="IYAMU,OSAZEE JOSHUA" action="TURNOVER"></play>  
+      <play vh="H" time="04:24" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="STEAL"></play>  
+      <play vh="V" time="04:20" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="FOUL"></play>  
+      <play vh="H" time="04:20" uni="06" team="THE" checkname="GIBON,JEREMIE" action="GOOD" type="FT" vscore="82" hscore="69"></play>  
+      <play vh="H" time="04:20" uni="06" team="THE" checkname="GIBON,JEREMIE" action="GOOD" type="FT" vscore="82" hscore="70"></play>  
+      <play vh="V" time="04:20" uni="TM" team="AHU" checkname="TEAM" action="TIMEOUT" type="FULL"></play>  
+      <play vh="V" time="03:58" uni="16" team="AHU" checkname="PERREAULT,ALEXIS" action="GOOD" type="LAYUP" paint="Y" vscore="84" hscore="70"></play>  
+      <play vh="V" time="03:58" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="ASSIST"></play>  
+      <play vh="H" time="03:39" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="GOOD" type="3PTR" vscore="84" hscore="73"></play>  
+      <play vh="H" time="03:39" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="ASSIST"></play>  
+      <play vh="V" time="03:16" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="TURNOVER"></play>  
+      <play vh="V" time="03:16" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="SUB" type="IN"></play>  
+      <play vh="V" time="03:16" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="SUB" type="IN"></play>  
+      <play vh="V" time="03:16" uni="16" team="AHU" checkname="PERREAULT,ALEXIS" action="SUB" type="OUT"></play>  
+      <play vh="V" time="03:16" uni="10" team="AHU" checkname="IYAMU,OSAZEE JOSHUA" action="SUB" type="OUT"></play>  
+      <play vh="H" time="03:07" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="GOOD" type="3PTR" vscore="84" hscore="76"></play>  
+      <play vh="H" time="03:07" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="ASSIST"></play>  
+      <play vh="V" time="02:57" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="TURNOVER"></play>  
+      <play vh="V" time="02:57" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="FOUL"></play>  
+      <play vh="H" time="02:44" uni="06" team="THE" checkname="GIBON,JEREMIE" action="MISS" type="JUMPER"></play>  
+      <play vh="V" time="02:44" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="02:29" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="02:29" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="02:21" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="02:21" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="REBOUND" type="OFF"></play>  
+      <play vh="H" time="02:18" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="MISS" type="LAYUP"></play>  
+      <play vh="V" time="02:18" uni="TM" team="AHU" checkname="TEAM" action="REBOUND" type="DEF"></play>  
+      <play vh="V" time="01:57" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="GOOD" type="LAYUP" paint="Y" vscore="86" hscore="76"></play>  
+      <play vh="H" time="01:41" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="TURNOVER"></play>  
+      <play vh="V" time="01:40" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="STEAL"></play>  
+      <play vh="H" time="01:38" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="FOUL"></play>  
+      <play vh="V" time="01:38" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="GOOD" type="FT" vscore="87" hscore="76"></play>  
+      <play vh="V" time="01:38" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="MISS" type="FT"></play>  
+      <play vh="H" time="01:38" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="01:38" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="SUB" type="IN"></play>  
+      <play vh="H" time="01:38" uni="06" team="THE" checkname="GIBON,JEREMIE" action="SUB" type="OUT"></play>  
+      <play vh="H" time="01:17" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="MISS" type="LAYUP"></play>  
+      <play vh="H" time="01:17" uni="TM" team="THE" checkname="TEAM" action="REBOUND" type="OFF"></play>  
+      <play vh="H" time="01:17" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="TURNOVER"></play>  
+      <play vh="V" time="00:55" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="MISS" type="JUMPER"></play>  
+      <play vh="V" time="00:55" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="REBOUND" type="OFF"></play>  
+      <play vh="H" time="00:53" uni="11" team="THE" checkname="OU,MALIK AMIR NAGNIN" action="FOUL"></play>  
+      <play vh="V" time="00:53" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="MISS" type="FT"></play>  
+      <play vh="V" time="00:53" uni="TM" team="AHU" checkname="TEAM" action="REBOUND" type="DEADB"></play>  
+      <play vh="V" time="00:53" uni="18" team="AHU" checkname="MICHAUD,JUVENSNY VILAIRE" action="GOOD" type="FT" vscore="88" hscore="76"></play>  
+      <play vh="H" time="00:53" uni="TM" team="THE" checkname="TEAM" action="TIMEOUT" type="FULL"></play>  
+      <play vh="H" time="00:52" uni="06" team="THE" checkname="GIBON,JEREMIE" action="SUB" type="IN"></play>  
+      <play vh="H" time="00:52" uni="05" team="THE" checkname="BOUCHARD,GABRIEL" action="SUB" type="OUT"></play>  
+      <play vh="H" time="00:47" uni="02" team="THE" checkname="ZOUZOU-MPEMBE,BELIVE" action="MISS" type="3PTR"></play>  
+      <play vh="V" time="00:47" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="REBOUND" type="DEF"></play>  
+      <play vh="H" time="00:41" uni="07" team="THE" checkname="DIALLO,ISMAEL" action="FOUL"></play>  
+      <play vh="V" time="00:41" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="GOOD" type="FT" vscore="89" hscore="76"></play>  
+      <play vh="V" time="00:41" uni="12" team="AHU" checkname="VILNA,JOSE FRANCISCO" action="GOOD" type="FT" vscore="90" hscore="76"></play>  
+      <play vh="H" time="00:32" uni="22" team="THE" checkname="MEKOU-GIRARD,CAMERON" action="GOOD" type="JUMPER" paint="Y" vscore="90" hscore="78"></play>  
+      <play vh="H" time="00:32" uni="06" team="THE" checkname="GIBON,JEREMIE" action="ASSIST"></play>  
+      <play vh="V" time="00:26" uni="08" team="AHU" checkname="DADIE,CHRIST EMMANUEL" action="GOOD" type="LAYUP" paint="Y" fastb="Y" vscore="92" hscore="78"></play>  
+      <play vh="V" time="00:26" uni="06" team="AHU" checkname="AMURI,RAPHAEL" action="ASSIST"></play>  
+      <play vh="V" time="00:16" uni="04" team="AHU" checkname="SAMSON,ANTOINE" action="FOUL"></play>  
+      <play vh="H" time="00:16" uni="06" team="THE" checkname="GIBON,JEREMIE" action="GOOD" type="FT" vscore="92" hscore="79"></play>  
+      <play vh="H" time="00:16" uni="06" team="THE" checkname="GIBON,JEREMIE" action="GOOD" type="FT" vscore="92" hscore="80"></play>  
+      <clock time="00:00"></clock> 
+    </period> 
+  </plays> 
+</bbgame>
